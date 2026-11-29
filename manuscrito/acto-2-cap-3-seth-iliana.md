@@ -105,9 +105,13 @@ Seth volvió a mirar, y ahora que ella se lo había señalado, lo vio: los cuell
 
 ---
 
-No dijo *no entremos*. No era de las que daban media vuelta ante el peligro; su misión, por perdida que estuviera, la ataba a Adoral, y además —Seth empezaba a entenderlo— había cosas que Iliana necesitaba terminar aunque le costaran, porque dejarlas a medias le dolía más que el riesgo. Pero sí se quedó un rato largo en la loma, mirando, calculando, con una quietud que a Seth se le contagió sin entenderla del todo.
+No dijo *no entremos*. No era de las que daban media vuelta ante el peligro; su misión, por perdida que estuviera, la ataba a Adoral, y además —Seth empezaba a entenderlo— había cosas que Iliana necesitaba terminar aunque le costaran, porque dejarlas a medias le dolía más que el riesgo. Pero sí se quedó un rato largo en la loma, mirando, sin bajar, con una quietud que a Seth se le contagió sin entenderla del todo.
 
-—Escúchame —dijo ella al fin, y había dejado la sorna; esto era la soldado hablándole al que llevaba semanas enseñando—. Vamos a entrar. Tengo que reportar, tengo que saber qué fue de mi misión, y no he cruzado media Veridia para dar media vuelta a las puertas. Pero ahí dentro pasa algo, y las ciudades donde pasa algo son las peores trampas que hay, peores que un bosque lleno de bandidos, porque en el bosque sabes que el peligro es el bosque, y en una ciudad el peligro tiene la cara de la gente normal hasta que deja de tenerla. Así que, cuando entremos, haz lo que yo haga. No te metas en lo que no es tuyo. —lo miró fijo—. Y ya sé que eso último es como pedirle a un río que no moje. Pero inténtalo. Por una vez, chico, por una sola vez, cuando veas a alguien en apuros ahí dentro, antes de lanzarte, mírame. Solo eso. Mírame primero. Déjame decirte si es una pelea o una trampa. Porque en una ciudad en guerra, la mitad de los que piden ayuda son el cebo, y tú eres exactamente la clase de idiota noble por el que se ponen los cebos.
+—¿Qué pasa? —preguntó.
+
+Iliana no contestó enseguida. Seguía mirando la ciudad, con el ceño un poco fruncido, como quien oye una nota desafinada en una canción que conoce de memoria y no acaba de localizar cuál es.
+
+—No sé —dijo al fin, y era raro oírle eso, porque Iliana casi siempre sabía—. No sé. Algo no está bien ahí abajo. —se encogió de hombros, incómoda con su propia frase, como si no le gustara decir cosas que no podía demostrar—. No sabría decirte qué. A lo mejor no es nada. A lo mejor llevo demasiado tiempo en caminos y ya veo bultos donde solo hay sombras. —pero no se movió—. Vamos a entrar igual, que conste. Tengo que reportar, tengo que saber qué fue de mi misión, y no he cruzado media Veridia para dar media vuelta a las puertas. Solo… —buscó la palabra— solo vamos con los ojos abiertos. Cuando entremos, haz lo que yo haga. No te metas en lo que no es tuyo. —lo miró fijo—. Y ya sé que eso es como pedirle a un río que no moje. Pero inténtalo. Cuando veas a alguien en apuros ahí dentro, antes de lanzarte, mírame. Solo eso. Mírame primero. Déjame decirte si es una pelea o una trampa.
 
 —Te miraré primero —dijo Seth.
 
@@ -119,11 +123,11 @@ Iliana lo miró, y negó con la cabeza, y en el gesto había resignación y algo
 
 —Ese es el problema de enseñarte cosas —murmuró—. Que las aprendes y me las devuelves.
 
-Empezaron a bajar la loma hacia la ciudad, hacia las puertas que no respiraban, hacia el rumor de miles de vidas y el barrio apagado del sur. Y mientras bajaban, Seth sintió otra vez —más fuerte que en semanas, tan fuerte que casi se detuvo— el tirón. El hilo. La certeza muda de que algo suyo estaba ahí delante, en alguna parte de aquella extensión imposible de tejados, más cerca a cada paso. No dijo nada. Iliana ya tenía bastante con lo que olía ella; no iba a cargarla con lo que olía él, que ni siquiera tenía nombre. Pero por primera vez desde Mildraugh, el hilo no tiraba hacia el sur, hacia atrás, hacia lo perdido.
+Empezaron a bajar la loma hacia la ciudad, hacia el rumor de miles de vidas y el barrio apagado del sur. Y mientras bajaban, Seth sintió otra vez —más fuerte que en semanas, tan fuerte que casi se detuvo— el tirón. El hilo. La certeza muda de que algo suyo estaba ahí delante, en alguna parte de aquella extensión imposible de tejados, más cerca a cada paso. No dijo nada. Iliana ya tenía bastante con lo que la inquietaba a ella; no iba a cargarla con lo que sentía él, que ni siquiera tenía nombre. Pero por primera vez desde Mildraugh, el hilo no tiraba hacia el sur, hacia atrás, hacia lo perdido.
 
 Tiraba hacia delante. Hacia Adoral.
 
-Hacia lo que fuera que lo esperaba dentro de aquella ciudad que contenía la respiración.
+Hacia lo que fuera que lo esperaba dentro.
 
 ---
 
@@ -131,9 +135,11 @@ Entraron al caer la tarde, mezclados en el goteo lento de los que esperaban en l
 
 —¿Tan mal está? —le preguntó, bajo, pegado a ella entre la gente.
 
-—No lo sé —dijo Iliana, sin dejar de barrer la calle con la mirada—. Y eso es lo que me da mala espina. Cuando sé cómo de mal está una cosa, la puedo manejar. Lo que no soporto es esto: la víspera. El momento en que todo el mundo hace como que no pasa nada y todo el mundo sabe que pasa. —una madre cruzó deprisa delante de ellos, tirando de dos niños, mirando atrás sin motivo visible—. ¿Ves? Esa mujer no huye de nada. Todavía. Pero ya anda como se anda cuando vas a tener que huir. El cuerpo lo sabe antes que la cabeza. Toda la ciudad anda así, chico. Toda. Y una ciudad entera que anda así solo significa una cosa.
+—No lo sé —dijo Iliana, sin dejar de barrer la calle con la mirada—. Y eso es lo que no me gusta. No el peligro; el peligro lo conozco. Esto otro. —una madre cruzó deprisa delante de ellos, tirando de dos niños, mirando atrás sin motivo visible—. ¿Ves? Esa mujer no huye de nada. Nadie la persigue. Pero anda como se anda cuando algo te persigue. —negó, incómoda—. Y no sé por qué. Eso es lo que me fastidia. Que lo noto y no lo sé.
 
-—No lo sé —dijo Iliana—. Y esa es la parte buena, dentro de lo malo: que todavía no significa nada. Una ciudad puede andar así semanas antes de que pase algo. O no pasar. A veces el miedo se queda en miedo. —se encogió de hombros, aunque a Seth el gesto le pareció más un intento de convencerse a sí misma que una certeza—. Tenemos tiempo. Lo que no tenemos es sitio donde dormir ni nada en el estómago desde esta mañana. Así que lo primero es lo primero: un techo barato, algo de comer, y mañana, con luz y descansados, busco a quién reportar y averiguamos de qué va todo esto. Las cosas se ven mejor por la mañana.
+Se quedó callada un momento, como si quisiera retirar lo dicho.
+
+—A lo mejor no es nada —añadió, y Seth entendió que lo decía más para ella que para él—. A lo mejor es una ciudad que ha pasado un mal invierno y está de los nervios, y mañana amanece y resulta que no era más que eso. No todo lo que huele mal acaba mal. —se encogió de hombros—. Lo que no tenemos es sitio donde dormir ni nada en el estómago desde esta mañana. Así que lo primero es lo primero: un techo barato, algo de comer, y mañana, con luz y descansados, busco a quién reportar y averiguo de qué va todo esto. Las cosas se ven mejor por la mañana.
 
 Lo dijo con la seguridad del veterano que ha entrado en cien ciudades inquietas y ha salido de todas, y Seth le creyó, porque Iliana casi siempre tenía razón y porque, después de semanas de frío y de camino, la idea de un techo y una cama le pareció más urgente que cualquier presentimiento. Los dos cometieron, sin saberlo, el error de los que han sobrevivido a muchas vísperas: dar por hecho que esta sería como las otras, que habría tiempo, que la tormenta avisaría antes de romper. El cuerpo de Iliana le decía otra cosa —seguía caminando recta, con las manos cerca, los ojos nunca quietos—, pero hasta ella, aquella tarde, le ganó la cabeza al cuerpo, y la cabeza decía *tienes tiempo*.
 
@@ -143,7 +149,7 @@ No lo tenían. Pero eso no iban a saberlo hasta que fuera tarde.
 
 La ciudad, por dentro, era peor que desde la loma. Seth nunca había estado en un sitio con tanta gente, y al principio el bullicio lo mareó —los gritos de los vendedores, el barro pisoteado, el olor a mil cosas a la vez, las caras, tantas caras—, pero Iliana le enseñó, a codazos y en susurros, a leer lo que había debajo del bullicio, y una vez que Seth aprendió a verlo ya no pudo dejar de verlo. Las tiendas con la mitad de los estantes vacíos. Los precios cantados a voces que eran el triple de lo que deberían. Los grupos de hombres jóvenes en las esquinas que no hacían nada —y en una ciudad, le dijo Iliana, los hombres jóvenes que no hacen nada en las esquinas son hombres esperando a que les digan qué hacer, y eso nunca es bueno—. Las ventanas de las plantas bajas tapiadas o con tablones nuevos, como quien refuerza la casa antes de una tormenta que todavía no se ve. Y, por todas partes, la mirada. La gente de Adoral miraba. No a ellos en particular: a todos. Se miraban los unos a los otros con esa desconfianza de ciudad asustada, calculando quién era quién, de qué lado, qué escondía, y apartaban los ojos deprisa en cuanto se cruzaban con los de otro.
 
-—Mira a esa gente —murmuró Iliana—. Nadie mira a nadie a los ojos más de un segundo. En una ciudad sana, la gente se mira, se saluda, discute por el precio del pescado. Aquí no. Aquí cada uno hace su recado con la cabeza gacha y vuelve a meterse en su agujero. Eso pasa cuando la gente ya no sabe quién es amigo y quién no. Cuando una ciudad empieza a tenerse miedo a sí misma. —negó despacio—. Y eso, chico, es el último paso antes de que una ciudad se coma a sí misma.
+—Mira a esa gente —murmuró Iliana—. Nadie mira a nadie a los ojos más de un segundo. En una ciudad normal, la gente se mira, se saluda, discute por el precio del pescado. Aquí no. Aquí cada uno hace su recado con la cabeza gacha y vuelve a meterse en su agujero. —negó despacio—. No sé qué les han hecho a estos para que anden así. Pero algo les han hecho.
 
 Metió a Seth de un codazo suave en el hueco de un portal para dejar pasar a una columna de guardias —de Dravon, por los colores; Seth no lo sabía, pero Iliana sí, y no le gustó— que avanzaba calle abajo con un paso que no era de ronda sino de otra cosa. Iban en formación cerrada, con el equipo completo, mirando a la gente como se mira a un enemigo al que todavía no se puede golpear. La gente se apartaba sin que se lo mandaran, pegándose a las paredes, bajando la vista. Nadie protestó. Nadie dijo nada. Y ese silencio —el de una calle entera apartándose en silencio ante unos soldados que no iban a ninguna guerra visible— le dijo a Seth más que cualquier cosa que Iliana pudiera explicarle.
 
@@ -157,6 +163,6 @@ Iliana lo miró, y por un instante —solo uno— la seguridad se le agrietó, p
 
 —Entonces correremos —dijo—. Como corre todo el mundo. Pero no va a pasar hoy, chico. Estas cosas avisan. Siempre avisan. —y echó a andar, buscando posada, convencida a medias de su propia frase.
 
-Se perdieron los dos entre la gente de una ciudad que contenía la respiración, buscando un techo y un plato caliente como dos viajeros cualesquiera, confiados en que tendrían una noche, y después una mañana, y después tiempo —el tiempo que siempre habían tenido—; sin saber, ninguno de los dos, que la ciudad en la que acababan de meterse estaba dormida encima de un barril, y que a pocas calles de allí, al otro lado del río, en un arrabal que no humeaba, alguien a quien no conocían estaba ya inclinado sobre un plano trazando la línea que, en cuestión de horas, iba a prenderlo todo.
+Se perdieron los dos entre la gente, buscando un techo y un plato caliente como dos viajeros cualesquiera, confiados en que tendrían una noche, y después una mañana, y después tiempo —el tiempo que siempre habían tenido—; sin saber, ninguno de los dos, que a pocas calles de allí, al otro lado del río, en un arrabal que no humeaba, alguien a quien no conocían estaba ya inclinado sobre un plano trazando la línea que, en cuestión de horas, iba a prenderlo todo.
 
 Esta vez la víspera no iba a avisar.
