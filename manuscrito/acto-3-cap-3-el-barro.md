@@ -11,142 +11,274 @@ Y dentro de esa cuenta, dentro de la masa que se moría despacio para dar de com
 
 ---
 
-Al muchacho lo había arrastrado la línea hasta un extremo de la ribera, cerca de los tinglados, donde el combate era menos frente y más cacería: allí la Corte Dorada ya no empujaba una línea, sino que se había colado entre las casuchas y hacía lo que las tropas hacen cuando han roto la resistencia por un flanco, que es matar a lo que queda. Y lo que quedaba en aquel rincón no eran combatientes. Eran los que no habían podido cruzar a tiempo, los rezagados, los que cargaban demasiado despacio porque cargaban con lo que de verdad pesa: los viejos, los heridos, las mujeres con críos.
+Al muchacho lo había arrastrado la línea hasta un extremo de la ribera, cerca de los tinglados, donde el combate era menos frente y más cacería: allí la Corte Dorada ya no empujaba una línea, sino que se había colado entre las casuchas y hacía lo que las tropas hacen cuando han roto la resistencia por un flanco, que es matar a lo que queda. Y lo que quedaba en aquel rincón no eran combatientes. Eran los que no habían podido cruzar a tiempo: los viejos, los heridos, las mujeres con críos, los rezagados que cargaban demasiado despacio porque cargaban con lo que de verdad pesa.
 
-Seth —porque el muchacho era Seth, aunque allí nadie supiera su nombre, aunque él mismo fuera aquella madrugada poco más que un par de manos que se ponían en medio— llevaba horas haciendo lo único que sabía hacer, y estaba llegando al final de lo que un cuerpo aguanta. Sangraba por el costado, por la ceja, por el hombro desollado contra la piedra la noche anterior. Había perdido la cuenta de las veces que se había puesto delante de alguien. Le temblaban los brazos. Y aun así, cuando vio lo que vio, no dudó, porque la parte de Seth que decidía aquellas cosas no sabía dudar.
+Seth —porque el muchacho era Seth, aunque allí nadie supiera su nombre— llevaba horas haciendo lo único que sabía hacer, y estaba llegando al final de lo que un cuerpo aguanta. Sangraba por el costado, por la ceja, por el hombro desollado contra la piedra la noche anterior. Había perdido la cuenta de las veces que se había puesto delante de alguien. Le temblaban los brazos. Y aun así, cuando vio lo que vio, no dudó, porque la parte de Seth que decidía aquellas cosas no sabía dudar.
 
-Vio a una mujer. Embarazada —muy embarazada, de esas que ya andan con las dos manos en los riñones, que no corren porque no pueden—, atrapada contra el muro de un tinglado, sin salida. Y vio, frente a ella, a un soldado de la Corte Dorada. No un bruto cualquiera: uno con el uniforme de la corona, el acero bueno, la armadura entera, uno de los mejores soldados del reino; y ese hombre, ese guardián de la ley, ese que durante generaciones había sido lo que las crías de los arrabales soñaban con llegar a ser, levantó la espada sobre una mujer embarazada y desarmada con la misma falta de prisa con que se siega trigo, porque en una noche así el uniforme había descubierto que podía hacer cualquier cosa y nadie se lo iba a reprochar.
+Vio a una mujer. Embarazada —muy embarazada, de esas que ya andan con las dos manos en los riñones, que no corren porque no pueden—, atrapada contra el muro de un tinglado, sin salida. Y vio, frente a ella, a un caballero de la Corte Dorada. No un bruto cualquiera: uno con el uniforme de la corona, el acero bueno, la armadura entera; uno de los mejores soldados del reino, uno de esos que durante generaciones habían sido lo que las crías de los arrabales soñaban con llegar a ser. Y ese hombre, ese guardián de la ley, levantó la espada sobre una mujer embarazada y desarmada con la misma falta de prisa con que se siega trigo.
 
-Seth no llegaba. Esa es la verdad, y hay que decirla porque es lo que vuelve lo que pasó después tan imposible: Seth estaba demasiado lejos. Diez pasos, doce. Ningún hombre cruza doce pasos antes de que una espada baje. Seth lo supo mientras corría —supo que no llegaba, supo que iba a ver morir a la mujer y al hijo que no había nacido a tres zancadas de su mano tendida— y gritó, un grito sin palabras, de pura rabia e impotencia, el grito del que va a llegar tarde otra vez, como llegó tarde la primera noche de su vida que recordaba, sosteniendo un cuerpo entre las ruinas.
+—¡Eh! —gritó Seth, que era lo único que se le ocurría gritar, correr y gritar—. ¡Eh, déjala!
+
+El caballero ni se volvió. ¿Para qué iba a volverse, por un crío que gritaba? La espada ya bajaba.
+
+Y Seth no llegaba. Esa es la verdad, y hay que decirla porque es lo que vuelve lo que pasó después tan imposible: Seth estaba demasiado lejos. Diez pasos, doce. Ningún hombre cruza doce pasos antes de que una espada baje. Seth lo supo mientras corría —supo que no llegaba, supo que iba a ver morir a la mujer y al hijo que no había nacido a tres zancadas de su mano tendida— y gritó otra vez, ya sin palabras, de pura rabia e impotencia, el grito del que va a llegar tarde otra vez, como llegó tarde la primera noche de su vida que recordaba, sosteniendo un cuerpo entre las ruinas.
 
 Y entonces el aire cambió.
 
 ---
 
-Nadie lo vio igual, después, de los que lo vieron; y muchos de los que lo vieron no vivieron para contarlo, y los que vivieron no se ponían de acuerdo. Pero todos coincidían en una cosa: en que el aire de la ribera, que estaba lleno —lleno de humo, de la ceniza fina y gris que llevaba toda la noche cayendo sobre la batalla cada vez que uno de los hechiceros del Barro pagaba su precio, esa ceniza que no era de leña y que nadie miraba porque había cosas peores que mirar—, ese aire cargado se movió. De golpe. Hacia el muchacho. Como si alguien hubiera inhalado, pero el que inhalaba no era un pulmón: era él. Era Seth, sin saberlo, sin quererlo, sin tener la menor idea de lo que hacía, llamando hacia sí toda la ceniza suelta de aquel rincón de la ribera.
+Para entender lo que pasó hay que entender de dónde salió, y de dónde salió fue de los que todavía peleaban.
 
-La ceniza acudió. Se condensó en torno a Seth en el último paso de su carrera imposible, se le juntó en el brazo que llevaba por delante, en la mano abierta, se volvió espesa y gris y de pronto no fue aire sucio sino otra cosa, algo con cuerpo, algo con peso; y cuando la espada del soldado de la Corte Dorada bajó —ya bajaba, ya estaba bajando sobre la mujer, no había tiempo—, Seth, que todavía estaba a dos pasos, extendió esa mano cubierta de ceniza hacia el arma, por puro reflejo, por el gesto inútil del que intenta parar lo imparable con la palma abierta.
+Porque mientras Seth corría, por toda la ribera, los hechiceros del Barro se gastaban. No eran muchos —nunca habían sido muchos, los prohibidos, los del sótano—, pero los pocos que quedaban en pie aquella madrugada hacían, cada uno, lo imposible, y lo pagaban en el acto. Había uno que, con cada palabra que no era una palabra, hacía que la tierra se levantara en púas bajo los pies de la Corte, y escupía un diente por cada púa, y para entonces tenía la boca ya vacía de dientes y llena de sangre. Había otro que tocaba a un hombre del Barro que caía y lo ponía otra vez en pie, le prestaba un vigor que no era suyo, y a cambio envejecía a ojos vista, encanecía, se encorvaba, pagaba con años de su propia vida cada minuto que le regalaba a otro. Y cada vez que uno de ellos hacía lo suyo, de la cosa imposible que hacían quedaba un residuo en el aire: una ceniza fina, gris, que no era de leña ni de fuego, que llevaba toda la noche cayendo sobre la ribera y posándose sobre los vivos y los muertos sin que nadie la mirara, porque en una batalla hay cosas más urgentes que mirar el polvo.
+
+Esa ceniza —la de todos ellos, la de todo lo que se había pagado aquella noche— era lo que llenaba el aire de la ribera. Y esa ceniza, cuando Seth gritó por segunda vez, se movió.
+
+Hacia él. De golpe, de todas partes a la vez, como si alguien hubiera inhalado; solo que el que inhalaba no era un pulmón, era el muchacho, sin saberlo, sin quererlo, sin la menor idea de lo que hacía. La ceniza suelta de media ribera acudió a Seth en el último paso de su carrera imposible, se le juntó en el brazo que llevaba por delante, en la mano abierta, se volvió espesa y gris y de pronto dejó de ser aire sucio y fue otra cosa, algo con cuerpo, algo con peso. Y cuando la espada del caballero bajó sobre la mujer —ya bajaba, no había tiempo—, Seth, que todavía estaba a dos pasos, extendió esa mano cubierta de ceniza, por puro reflejo, por el gesto inútil del que intenta parar lo imparable con la palma abierta.
 
 Y la espada se deshizo.
 
-No se rompió. No rebotó. Se deshizo: donde la ceniza la tocó —y la ceniza la tocó sin que Seth la alcanzara, saltó de su mano al acero como salta una chispa—, el hierro dejó de ser hierro. Se volvió gris, se volvió polvo, se volvió la misma ceniza de la que el aire estaba lleno, y se desmoronó entre los dedos del soldado como si cien años de óxido hubieran caído sobre ella en un parpadeo. El hombre de la Corte Dorada se quedó mirando su propia empuñadura, de la que colgaban cuatro dedos de metal corrompido y nada más, con una cara de incomprensión tan absoluta que, en otro momento, habría dado risa.
+No se rompió. No rebotó. Se deshizo: donde la ceniza la rozó —y la rozó sin que Seth la tocara, saltó de su mano al acero como salta una chispa— el hierro dejó de ser hierro. Se volvió gris, se volvió polvo, se desmoronó entre los dedos del caballero como si cien años de óxido le hubieran caído encima en un parpadeo. El hombre de la Corte Dorada se quedó mirando su propia empuñadura, de la que colgaban cuatro dedos de metal corrompido y nada más, con una cara de incomprensión absoluta.
 
-No le duró la incomprensión. Seth llegó —esos dos pasos sí los cruzó— y lo que le faltaba de arma le sobraba de furia y de fuerza terca, y el soldado desarmado, por muy de la Corte Dorada que fuera, no tuvo nada que hacer contra un chico que se interponía entre él y una madre con el cuerpo lleno de una rabia que acababa de descubrir que el mundo le debía. Lo que pasó entre los dos fue rápido y feo y no importa. Lo que importa es que la mujer vivió. Que el hijo que no había nacido siguió sin nacer, que es como se dice que vivió también. Y que Seth se quedó de pie entre ella y la ribera, jadeando, con la mano todavía cubierta de una ceniza que se le escurría entre los dedos y volvía al aire, mirándose esa mano, sin entender nada, con el terror y el asombro del que acaba de hacer algo que no sabía que podía hacer y que no sabe cómo ha hecho ni cómo volver a hacerlo.
+—¿Qué...? —alcanzó a decir.
 
-No hubo onda. No hubo estallido, ni luz, ni prodigio de los de las canciones. Solo un arma que se volvió polvo y un chico que no entendía por qué. Pero la madre embarazada, que sí lo había visto todo desde un palmo, se lo quedó mirando desde el suelo como se mira a una aparición; y empezó, muy bajo, a decir una palabra que Seth no oyó entre el fragor, una palabra que ella repetiría después, y otros con ella, hasta que dejó de ser una palabra y se volvió el principio de algo mucho más grande y mucho más peligroso que cualquier ceniza.
-
-Pero eso era después. En aquel momento solo había un chico asustado mirándose la mano, y una guerra que no se había detenido a mirar el milagro porque las guerras no miran milagros, y una voz —la de un hombre de las manos marcadas que peleaba a cincuenta pasos y que, entre golpe y golpe, había alcanzado a ver de refilón cómo una espada de la Corte Dorada se volvía polvo en el aire— que se quedó muy quieta un instante en mitad de la batalla, mirando al muchacho, y pensó una sola cosa, fría y exacta: *ahí está. Eso es lo que faltaba. Ese chico no es un chico.*
-
-Magnus no tuvo tiempo de pensar nada más. Porque en ese mismo instante, al otro lado de la ribera, Aldair Dravon llegó hasta él.
+No dijo más. Porque Seth, por fin, llegó.
 
 ---
+
+Lo que pasó entonces no tuvo nada de las canciones, y hay que contarlo como fue, porque fue feo.
+
+Seth no tenía arma —la había perdido hacía rato—, pero tenía las manos, y tenía la ceniza, que no se le iba, que se le quedaba pegada a las manos y a los brazos como un guante gris que no sabía quitarse ni sabía usar. El caballero, desarmado, retrocedió un paso, y fue a sacar la daga del cinto, y Seth se le echó encima antes de que la sacara. No fue un duelo. Fue un chico fuerte y desesperado estrellando a un hombre armado contra el muro del tinglado, agarrándole la muñeca de la daga con una mano que dejaba en el acero manchas de ceniza —y el acero, donde la ceniza lo tocaba, se picaba, se volvía quebradizo, se deshacía—, y golpeándolo con la otra, con el codo, con la frente, con la fuerza terca de partir leña, sin técnica, sin elegancia, con la única ciencia de no parar. El caballero era mejor soldado. No importó. En un palmo de distancia, contra un muro, con el arma pudriéndosele en la mano, el oficio no vale, y lo que vale es quién está dispuesto a seguir golpeando después de que debería haber parado. Seth siguió. El caballero dejó de moverse. Seth siguió un poco más, porque el cuerpo le pedía asegurarse, porque aquel hombre había estado a punto de segar a una mujer embarazada como quien siega trigo, y cuando por fin se detuvo tenía los nudillos abiertos y la respiración rota y una cosa fría y nueva en el pecho que no era la cálida de siempre, la de ayudar, sino otra, más oscura, la del que acaba de descubrir de lo que es capaz.
+
+Se quedó un segundo de rodillas sobre lo que había hecho, jadeando, mirándose las manos grises. No se reconoció. Y esa fue la primera vez —habría más— en que Seth sintió el miedo verdadero de la ceniza: no miedo de lo que le hacía al acero, sino de lo que le facilitaba hacer a él.
+
+La mujer embarazada, en el suelo, a un palmo, lo miraba. No con miedo. Con otra cosa.
+
+—Un santo —dijo ella, muy bajo, con las manos en el vientre—. Eres un santo. Te manda el cielo.
+
+—No —dijo Seth, y le salió casi con angustia, apartando las manos grises para que ella no las viera—. No soy nada. Corre. Vete. Cruza, mientras puedas. —y la ayudó a levantarse, y la empujó suave hacia el río, hacia el paso, hacia la vida, y la mujer se fue mirándolo por encima del hombro, repitiendo aquella palabra que Seth no quería oír y que ella iba a repetir después, y otros con ella, hasta que dejara de ser una palabra y se volviera el principio de algo mucho más grande y mucho más peligroso que cualquier ceniza.
+
+Pero eso era después. En aquel momento solo había un chico asustado de sus propias manos, y una guerra que no se había detenido a mirar el milagro.
+
+---
+
+Y entonces Seth hizo lo que hacía siempre, lo único que sabía: en vez de huir con la ceniza nueva ardiéndole en las manos, se volvió hacia la pelea y se metió más adentro.
+
+Porque había más gente en aquel rincón. Más rezagados, más viejos, más críos a los que la Corte Dorada estaba cazando entre las casuchas. Y Seth, que acababa de descubrir que podía deshacer el acero del reino con las manos, no usó el descubrimiento para salvarse: lo usó para ponerse en medio, igual que se había puesto en medio toda la noche, solo que ahora ponerse en medio servía de algo. Fue de un caído al siguiente, de una familia acorralada a la siguiente, y cada vez que un soldado de la Corte alzaba el acero sobre alguien, Seth se interponía con las manos grises por delante, y el acero se picaba, se corrompía, se deshacía antes de cortar. No mataba a los soldados —no le hacía falta, y además no era eso lo que buscaba—; les quitaba las armas, se las volvía polvo en las manos, los dejaba desarmados y confusos en mitad de una batalla, que para un soldado es casi peor que matarlo.
+
+La ceniza aprendía con él. Esa fue la parte más rara, la que Seth no supo explicar nunca: que al principio tenía que tocar el acero, o casi; y al rato, sin proponérselo, le bastaba con extender la mano hacia un arma a un paso de distancia, y la ceniza saltaba sola, como un perro que aprende lo que su amo quiere antes de que se lo mande. No la controlaba. Nunca la controló, aquella madrugada. Pero la ceniza lo complementaba, se le adelantaba, cubría los huecos que su torpeza dejaba, como si entre el muchacho y el polvo gris hubiera un acuerdo que ninguno de los dos había firmado: él ponía la voluntad —proteger, siempre proteger— y la ceniza ponía el poder, y entre los dos hacían lo que ni el chico solo ni el polvo solo habrían podido.
+
+Y la Corte Dorada, en aquel rincón, empezó a retroceder.
+
+No por miedo a Seth —un chico no asusta a la Corte Dorada—, sino por algo peor que el miedo para un soldado: lo inexplicable. Un hombre sabe pelear contra otro hombre. No sabe pelear contra un crío que le vuelve la espada polvo con la mano abierta. Los soldados de aquel flanco empezaron a dudar, a mirarse, a no querer ser el siguiente que se quedara con cuatro dedos de empuñadura en el puño; y un soldado que duda es un soldado que retrocede, y un flanco que retrocede arrastra al de al lado. Donde Seth peleaba, la marea dorada dejó de avanzar. Por primera vez en toda la noche, en un rincón de la ribera, el Barro ganó terreno en vez de perderlo, y lo ganó detrás de un chico cubierto de ceniza que lo único que quería era que la gente dejara de caer.
+
+—¿Quién es ese? —preguntó un hombre del Barro, peleando al lado de otro, señalando a Seth con la barbilla.
+
+—No sé —dijo el otro—. Pero ponte detrás de él.
+
+Y se pusieron detrás de él. Y así, sin quererlo, sin saberlo, sin pedirlo, el chico que solo sabía ponerse en medio se encontró con gente poniéndose detrás, que es la cosa más parecida a ser un líder que le había pasado nunca, y que lo asustó casi tanto como la ceniza.
+
+---
+
+Todo esto lo vio Magnus de refilón, desde el otro extremo del infierno, y no tuvo tiempo de pensarlo, porque en ese mismo momento Aldair Dravon llegó hasta él.
 
 El duelo entre Aldair y Magnus no fue un duelo. Un duelo es entre iguales, y aquello no lo era.
 
-Aldair avanzaba por la ribera como había avanzado desde el principio, al paso, sin prisa, con el mandoble viejo al hombro, segando lo que se le ponía delante con una economía de movimientos que daba más miedo que cualquier furia. No malgastaba un golpe. No daba un paso de más. Treinta años de guerra habían limado de aquel hombre todo lo que no servía para matar, hasta dejar solo el oficio puro, seco, sin adorno; y el oficio puro, cuando se mueve, no parece violento, parece inevitable, como el agua que encuentra la grieta, como la noche que cae. Los del Barro que se le pusieron delante —y varios se le pusieron, porque eran valientes hasta la estupidez— cayeron sin que Aldair cambiara el paso, uno tras otro, con la misma indiferencia con que un segador no odia al trigo.
+Aldair avanzaba como había avanzado toda la noche, al paso, sin prisa, con el mandoble viejo al hombro, segando lo que se le ponía delante con una economía de movimientos que daba más miedo que cualquier furia. No malgastaba un golpe. Treinta años de guerra habían limado de aquel hombre todo lo que no servía para matar, hasta dejar el oficio puro, seco; y el oficio puro, cuando se mueve, no parece violento, parece inevitable. Los del Barro que se le pusieron delante cayeron sin que cambiara el paso.
 
-Y Magnus le salió al paso, porque alguien tenía que hacerlo y porque él era quien mandaba, y mandar, aquella madrugada, significaba ponerse delante de lo peor.
+Y Magnus le salió al paso, porque alguien tenía que hacerlo y porque mandar, aquella madrugada, significaba ponerse delante de lo peor.
 
-Peleó bien. Hay que decirlo: Magnus peleó mejor de lo que tenía ningún derecho a pelear, con la runa ardiéndole en las palmas, usándola a tirones desesperados —torciendo el mandoble a media bajada, endureciéndose la piel un instante antes de un golpe que le habría partido el brazo, abriéndose un hueco donde no lo había—. Peleó con todo lo que era y todo lo que sabía y todo lo que le quedaba de una runa que, cada vez que la usaba, le abría más hondo aquel vacío por dentro. Pero no bastaba. No podía bastar. Aldair lo leyó en tres intercambios —leyó la runa, leyó de dónde sacaba Magnus lo imposible, leyó el precio que pagaba— y, como el soldado viejo que era, hizo lo único sensato: no luchó contra la magia de Magnus. Luchó contra su cansancio. Alargó. Lo hizo moverse, gastarse, usar la runa una y otra vez, sabiendo que cada milagro le costaba al cabecilla un pedazo de sí mismo, esperando con una paciencia terrible a que el pozo de Magnus se secara. Y el pozo de Magnus empezó a secarse.
+Peleó bien. Mejor de lo que tenía ningún derecho a pelear, con la runa ardiéndole en las palmas, usándola a tirones desesperados: torciendo el mandoble a media bajada, endureciéndose la piel un instante antes de un golpe, abriéndose un hueco donde no lo había. Pero no bastaba. No podía bastar. Aldair lo leyó en tres intercambios —leyó la runa, leyó de dónde sacaba Magnus lo imposible, leyó el precio que pagaba— y, como el soldado viejo que era, hizo lo único sensato: no luchó contra la magia. Luchó contra el cansancio. Alargó. Lo hizo moverse, gastarse, usar la runa una y otra vez, esperando con una paciencia terrible a que el pozo se secara.
 
-Un golpe le pasó cerca. Otro le alcanzó el costado, de plano, y le quitó el aire. Magnus cayó sobre una rodilla, con el mandoble de Aldair ya subiendo para el golpe que no se para con una runa agotada, y supo —con la claridad fría de los que hacen cuentas hasta el final— que la cuenta se le había acabado, que aquel era el precio que le tocaba pagar a él por el grano de su gente, y que no era mal precio, un líder por un invierno de pan, se firmaría mil veces.
+—Te estás vaciando, muchacho —dijo Aldair, sin rencor, casi con lástima profesional, mientras lo acorralaba—. Lo noto. Cada vez que haces eso, te queda menos. Yo tengo toda la noche. ¿Tú?
 
-No llegó a pagarlo. Todavía no. Porque entre el mandoble de Aldair y la cabeza de Magnus se interpuso, de la nada, tambaleándose, medio muerto ya antes de llegar, un viejo con una espada robada.
+Magnus no contestó. Ahorraba el aliento. Pero sabía que el viejo tenía razón, y el viejo sabía que lo sabía, y esa es la peor manera de pelear: contra alguien que te ha hecho las cuentas mejor que tú.
 
----
+Un golpe le pasó cerca. Otro le alcanzó el costado, de plano, y le quitó el aire. Magnus cayó sobre una rodilla, con el mandoble de Aldair ya subiendo para el golpe que no se para con una runa seca, y supo —con la claridad fría de los que hacen cuentas hasta el final— que la cuenta se le había acabado.
 
-Jerah no debería haber llegado. Había cruzado media Adoral en llamas con el costado abierto, perdiéndose en un laberinto que no conocía, cayendo y levantándose, guiado solo por el resplandor y por la terquedad de un juramento; y cuando por fin desembocó en la ribera, lo que le quedaba de fuerzas no daba ni para tenerse en pie, mucho menos para pelear. Pero vio. Vio, en mitad del caos, a un hombre de pelo largo caído sobre una rodilla, con las manos marcadas, con una espada de la Corte Dorada subiendo sobre él; y aunque no lo había visto nunca de cerca, aunque no sabía con certeza que fuera él, el cuerpo de Jerah lo supo antes que la cabeza —*el hijo de Darius, el destinatario, aquel por el que un cuervo me trajo*— y echó a correr sus últimos pasos, los que no le quedaban, y se interpuso.
-
-Paró el golpe de Aldair con la espada robada. Apenas. El impacto le recorrió los brazos rotos como un rayo y le arrancó un gruñido, y las piernas casi le fallaron; pero paró el golpe, y se quedó allí plantado, entre Aldair Dravon y el hijo de su rey, un viejo malherido que se tenía en pie por pura voluntad, temblando, sangrando, mirando a Aldair a los ojos con lo único que le quedaba entero, que era el desafío.
-
-Aldair se detuvo. No por miedo —Aldair no conocía el miedo, aquella madrugada menos que nunca—, sino por algo más raro en él: reconocimiento. Porque Aldair, que había sido durante treinta años el soldado de referencia del reino, conocía a aquel viejo. Lo había visto en mil formaciones, en mil consejos de guerra, en la corte del rey muerto.
-
-—Burdoun —dijo, y en su voz, por primera vez en toda la noche, hubo algo que no era desdén—. Jerah Burdoun. Te hacía muerto.
-
-—Y yo a ti honrado —dijo Jerah, con la voz rota pero el filo entero—. Los dos nos equivocábamos.
-
-Y por un instante, en mitad de la matanza, dos viejos soldados se miraron por encima del acero con el extraño respeto de los que han dedicado la vida al mismo oficio y han terminado en bandos contrarios; y Aldair, que no malgastaba nada, midió al viejo de un vistazo —vio la herida del costado, los brazos que temblaban, la poca vida que le quedaba en el cuerpo— y supo que no tenía ni que molestarse, que aquel hombre se caería solo en un minuto, que bastaba con esperar.
-
-Lo que Aldair no vio —porque estaba mirando a Jerah, porque nadie miraba lo que no parecía una amenaza— fue a la mujer que se arrastraba por el barro hacia ellos.
+No llegó a pagarlo. Porque entre el mandoble de Aldair y su cabeza se interpuso, de la nada, un viejo con una espada robada.
 
 ---
 
-Era la maga. La de la sangre. La que llevaba toda la noche volviendo quebradizo el acero enemigo a cambio de su propia sangre, y que para aquella hora de la madrugada era ya más muerta que viva: se había vaciado tocando filos, escupía rojo a cada paso, se movía con la lentitud de la que ya no tiene casi nada que gastar. Nadie la había mandado. Nadie se fijó en ella. Se arrastró hasta Jerah —hasta aquel viejo desconocido que acababa de ponerse entre Magnus y la muerte— por una decisión que solo ella entendió del todo y que no le dio tiempo a explicar: que el viejo era lo único que mantenía vivo a Magnus, que Magnus era lo único que mantenía viva la esperanza del Barro, y que a ella ya no le quedaba sangre para muchos filos más, pero quizá le quedaba para una cosa mejor.
+Magnus no lo conocía. Esa fue su primera reacción, la que le cruzó la cabeza en el medio segundo en que un desconocido le salvó la vida: *¿quién demonios es este?* Un hombre mayor, sesenta años largos, con pinta de soldado venido a menos, con una herida mal curada en el costado y una espada que no era suya; un hombre al que Magnus no había visto en su vida, que no era del Barro —se le notaba, no llevaba el hambre en la cara—, y que acababa de aparecer de la nada para ponerse entre él y la muerte sin que nadie se lo pidiera.
 
-Le puso las manos encima a Jerah. Las dos, una en el costado abierto, otra en el pecho. Y Jerah sintió —lo contaría después, las pocas veces que lo contó— un calor que le subía por el cuerpo como un trago de aguardiente pero por dentro de las venas, y un dolor que no era dolor sino lo contrario del dolor, el escándalo de la carne que se cierra, del hueso que se suelda, de la fuerza que vuelve a unos músculos que la habían perdido. La magia de sangre podía romper el acero. También podía hacer esto, lo contrario, lo que casi nadie se atrevía a pagar: cerrar a un hombre entero, devolverle toda la vida que la noche le había sacado. Pero cerrar a un hombre entero costaba un hombre entero. Y la maga lo sabía, y lo pagó con los ojos abiertos.
+Magnus llevaba toda la vida desconfiando, y la desconfianza no se apaga ni cuando a uno le salvan el pellejo: lo primero que pensó no fue *gracias*, fue *¿qué quiere este de mí?*. Porque en la experiencia de Magnus, nadie se interponía entre un desconocido y una espada gratis. Todo el mundo cobraba. Y un viejo soldado que se jugaba la vida por un cabecilla del Barro al que no conocía, o era un loco, o quería algo, y las dos cosas, en mitad de una batalla, eran igual de peligrosas.
 
-Se vació. Literalmente, terriblemente, se vació: toda la sangre que le quedaba —la suya, la que la mantenía a ella— se fue por sus manos al cuerpo de Jerah, cerrándole las heridas, llenándole las venas, devolviéndole la vida que a ella se le iba a la misma velocidad. Cuando terminó —y supo terminar justo cuando Jerah estuvo entero, ni un instante antes ni uno después, con la precisión de la que ha decidido exactamente cuánto va a dar— la maga era una cosa seca y gris y pequeña en el barro, sin una gota dentro, con una media sonrisa que nadie entendió y que a lo mejor no significaba nada o a lo mejor significaba que, por una vez, había gastado su magia terrible en hacer en vez de en romper. Se murió así. Nadie supo nunca su nombre. En el Barro, después, cuando se contaba aquella noche, se la llamaba solo «la que curó al viejo», y con eso bastaba, porque en el Barro la gente se ganaba el único nombre que valía algo, que es el de lo que hizo al final.
+Pero no era momento de preguntas. El viejo había parado el golpe de Aldair —apenas, con los brazos temblándole del impacto— y se había quedado plantado entre los dos, un hombre medio muerto sosteniéndose de pie por pura voluntad, mirando a Aldair a los ojos con lo único que le quedaba entero, que era el desafío. Y Aldair se detuvo. No por miedo. Por algo más raro en él: reconocimiento.
 
-Y Jerah se levantó. Entero. Sin una herida. Con sesenta años y treinta de guerra en el cuerpo, pero sin una sola herida, por primera vez en semanas, con la fuerza de un hombre que no debería tenerla, pagada con la vida de una desconocida que se enfriaba a sus pies.
+—Burdoun —dijo Aldair, y en su voz, por primera vez en toda la noche, hubo algo que no era desdén—. Jerah Burdoun. Te hacía muerto.
 
-Miró el cuerpo seco de la maga. Miró sus propias manos, curadas. Y entendió lo que le acababan de dar, y entendió lo que costaba, y supo —con la solemnidad de los viejos soldados que llevan toda la vida sabiendo lo que vale una vida gastada por otro— que aquello no se agradece con palabras ni con lágrimas, que se agradece con lo único que la muerta había querido comprar: con quedarse de pie el tiempo suficiente.
+—Y yo a ti honrado —dijo el viejo, con la voz rota pero el filo entero—. Los dos nos equivocábamos.
 
-Se volvió hacia Aldair. Ya no temblaba.
+Y Magnus, desde el suelo, archivó el nombre a toda prisa —*Burdoun, lo llama Burdoun, se conocen, es de la corte, es de los de arriba*— sin entender todavía nada, sin saber que aquel viejo que acababa de salvarlo llevaba cosida al pecho una carta de un rey muerto que lo buscaba a él, sin sospechar siquiera que la aparición de aquel desconocido no era azar sino el final de un camino de once días. Solo supo dos cosas, y las dos lo desconcertaron: que un extraño se había puesto en medio por él —como el chico de la ceniza se ponía en medio por todos—, y que Aldair Dravon, el que no se detenía ante nada, se había detenido ante aquel viejo. Y cuando el que no se detiene ante nada se detiene, un hombre listo aprovecha.
+
+Magnus se levantó. Le fallaba el costado, la runa estaba casi seca, pero la cabeza —la cabeza no se le secaba nunca— ya estaba trabajando.
+
+---
+
+Lo que el viejo no vio —porque miraba a Aldair, porque nadie mira lo que no parece una amenaza— fue a la mujer que se arrastraba por el barro hacia ellos.
+
+Era la maga. La de la sangre. La que llevaba toda la noche volviendo quebradizo el acero enemigo a cambio de su propia sangre, y que para aquella hora era ya más muerta que viva: se había vaciado tocando filos, escupía rojo a cada paso, se movía con la lentitud de la que ya no tiene casi nada que gastar. Nadie la había mandado. Nadie se fijó en ella. Se arrastró hasta el viejo —hasta aquel desconocido que acababa de ponerse entre Magnus y la muerte— por una decisión que solo ella entendió y que no le dio tiempo a explicar: que el viejo era lo único que mantenía vivo a Magnus, que Magnus era lo único que mantenía viva la esperanza del Barro, y que a ella ya no le quedaba sangre para muchos filos más, pero quizá le quedaba para una cosa mejor.
+
+Le puso las manos encima a Jerah. Las dos: una en el costado abierto, otra en el pecho.
+
+—Quieto, viejo —dijo ella, con un hilo de voz—. Esto te va a doler menos a ti que a mí.
+
+—¿Qué haces? —Jerah intentó apartarse, pero ya no pudo.
+
+—Lo único decente que se puede hacer con lo que me queda.
+
+Y Jerah sintió —lo contaría después, las pocas veces que lo contó— un calor que le subía por las venas como un trago de aguardiente por dentro, y un dolor que no era dolor sino lo contrario: el escándalo de la carne que se cierra, del hueso que se suelda, de la fuerza que vuelve a unos músculos que la habían perdido. La magia de sangre podía romper el acero; también podía hacer esto, lo contrario, lo que casi nadie se atrevía a pagar: cerrar a un hombre entero. Pero cerrar a un hombre entero costaba un hombre entero. Y la maga lo sabía, y lo pagó con los ojos abiertos.
+
+Se vació. Literalmente, terriblemente: toda la sangre que le quedaba se fue por sus manos al cuerpo de Jerah, cerrándole las heridas, llenándole las venas, devolviéndole la vida que a ella se le iba a la misma velocidad. Cuando terminó —y supo terminar justo cuando Jerah estuvo entero, ni un instante antes ni uno después— era una cosa seca y gris y pequeña en el barro, sin una gota dentro, con una media sonrisa que nadie entendió. Se murió así. Nadie supo nunca su nombre. En el Barro, después, cuando se contaba aquella noche, se la llamaba solo «la que curó al viejo», y con eso bastaba, porque en el Barro la gente se ganaba el único nombre que valía algo, que es el de lo que hizo al final.
+
+Jerah se levantó. Entero. Sin una herida. Con sesenta años y treinta de guerra en el cuerpo, pero sin un solo corte, por primera vez en semanas, con la fuerza de un hombre que no debería tenerla, pagada con la vida de una desconocida que se enfriaba a sus pies. Miró el cuerpo seco de la maga. Miró sus propias manos curadas. Y no dijo nada, porque no hay nada que decir ante eso; solo se volvió hacia Aldair, y ya no temblaba.
 
 —Ahora sí —dijo.
+
+Magnus, a su lado, miró al viejo entero, miró el cadáver vaciado de la maga, y entendió a medias lo que acababa de pasar y del todo lo que significaba: que tenía, de pronto, un acero capaz de entretener a Aldair Dravon. Y un acero capaz de entretener a Aldair era tiempo. Y el tiempo era lo único que Magnus necesitaba.
+
+—¿Aguantas? —le preguntó al viejo, rápido, bajo.
+
+—Lo que haga falta —dijo Jerah, sin volverse—. ¿Para qué lo necesitas?
+
+—Para sacar a mi gente.
+
+—Entonces vete a sacarla. Yo te compro el tiempo. —y añadió, ya con la espada en guardia, con un tono que no era de súplica sino de oficio—: Pero no lo malgastes, muchacho. El tiempo que se compra con sangre es el más caro que hay.
 
 ---
 
 Y entonces sí fue un duelo.
 
-Porque Jerah Burdoun, entero, descansado de golpe por una magia imposible, era otra vez lo que había sido durante treinta años antes de que un rey cayera por una escalera que no existía: uno de los mejores aceros del reino. No tan dotado como Aldair, quizá —Aldair era, sencillamente, el mejor, y los dos lo sabían—, pero lo bastante bueno para lo único que hacía falta aquella madrugada, que no era ganar. Era durar.
+Porque Jerah Burdoun, entero, descansado de golpe por una magia imposible, era otra vez lo que había sido durante treinta años: uno de los mejores aceros del reino. No tan dotado como Aldair —Aldair era, sencillamente, el mejor, y los dos lo sabían—, pero lo bastante bueno para lo único que hacía falta, que no era ganar: era durar. Chocaron, y por primera vez en toda la noche Aldair Dravon tuvo que pelear de verdad. Tuvo que emplearse, cambiar el paso, gastar oficio contra alguien que conocía el mismo oficio y lo había aprendido en las mismas guerras. Los dos viejos se midieron en la ribera, acero contra acero, con una técnica seca y sin adornos, dos artesanos haciendo cada uno el trabajo que mejor sabía. No era hermoso. Era preciso, y brutal, y parejo de una manera que empezó a fastidiar a Aldair, porque Aldair no estaba acostumbrado a que nadie le durara.
 
-Chocaron. Y por primera vez en toda la noche, Aldair Dravon tuvo que pelear. Tuvo que cambiar el paso, tuvo que emplearse, tuvo que gastar oficio de verdad contra alguien que conocía el mismo oficio y lo había aprendido en las mismas guerras. Los dos viejos se midieron en la ribera, acero contra acero, con una técnica seca y sin adornos que no tenía nada de las peleas de las canciones y todo de dos artesanos haciendo, cada uno, el trabajo que mejor sabía hacer: matar al otro. Jerah atacaba y Aldair respondía; Aldair presionaba y Jerah cedía el terreno justo, ni un palmo de más, con la cabeza fría del que sabe que no puede ganar pero puede no perder todavía un poco más. No era hermoso. Era preciso, y brutal, y parejo de una manera que a Aldair empezó a fastidiarle, porque Aldair no estaba acostumbrado a que nadie le durara, y aquel viejo le duraba.
+—Peleas por el Barro —dijo Aldair entre intercambios, más extrañado que furioso—. Tú. Un capitán de la Corte Dorada. ¿Por esta gentuza?
 
-No se resolvió. Hay que decirlo así, porque así fue: aquel duelo no tuvo un ganador. Fue unánime, parejo, dos hombres igualados por el oficio y separados solo por un grado de talento que ninguno de los dos consiguió convertir en ventaja decisiva en el tiempo que duró. Y el tiempo que duró fue, exactamente, lo que necesitaba el Barro.
+—Peleo por un rey muerto —dijo Jerah—. Lo demás es casualidad. —y le cerró un ataque que a Aldair le costó más de lo que le habría gustado reconocer.
 
----
-
-Porque mientras los dos viejos se batían —mientras Aldair Dravon, el arma mejor de las tres casas, estaba ocupado, atrapado en un duelo que no podía despachar deprisa—, la Corte Dorada se quedó sin su cabeza. Un ejército que pelea con su general al frente pelea de una manera; ese mismo ejército, cuando ve a su general trabado en un duelo personal del que no puede salir, duda. Pierde el impulso. Deja de empujar con la seguridad de antes, porque la seguridad venía de arriba, y arriba, de pronto, estaba ocupado.
-
-Y Magnus, que se había levantado del barro con el costado dolorido y la runa casi seca pero con la cabeza —la cabeza no se le secaba nunca—, vio el hueco en el acto. Vio que Aldair trabado era una grieta en la marea dorada, y que una grieta, bien usada, es una puerta.
-
-—¡Jerah! —gritó, acercándose cuanto pudo al duelo sin meterse en él—. ¡No tienes que ganarle! ¡Solo tienes que entretenerlo! ¿Me oyes? ¡Dame tiempo, no victorias!
-
-Y Jerah, sin apartar los ojos de Aldair, sin perder un intercambio, le contestó a gritos, y lo que le contestó fue lo que cambió el final de la noche: no una súplica, no un aguanto, sino **órdenes**. Las órdenes de un capitán de treinta años de oficio que, aun batiéndose por su vida, tenía el cerebro libre para ver la batalla entera como la veía Magnus, y que empezó a decirle al cabecilla del Barro, a gritos, entre choque y choque de acero, lo que un soldado de verdad sabe sobre cubrir una retirada.
-
-—¡El flanco del río, Magnus! ¡Repliega por el flanco del río, que es el único que la Corte no ha cerrado porque les parece demasiado estrecho para que quepa un ejército! ¡No metas un ejército, mete a la gente de dos en dos, rápido, y que no paren! —paró un tajo de Aldair, cedió medio paso, siguió—. ¡Los heridos primero, no los últimos! ¡Los últimos que crucen que sean los que todavía pueden pelear, no los que ya no pueden, al revés de lo que te pide el corazón! ¡Y deja una línea fina aquí, en el centro, haciendo ruido, para que parezca que vas a contraatacar por donde no vas a contraatacar!
-
-Magnus escuchó. Y obedeció —él, que no obedecía a nadie, obedeció a un viejo al que acababa de conocer—, porque un líder de verdad conoce la diferencia entre mandar y saber, y sabía que aquel viejo sabía de aquello más que él. Montó la retirada sobre las órdenes de Jerah como quien levanta un andamio sobre un plano ajeno: mandó a los heridos al flanco del río, de dos en dos; dejó una línea de los suyos haciendo ruido en el centro, amagando el contraataque que no existía; mantuvo el paso abierto bajo el agua para el grano, para el último grano, el que todavía cruzaba. Y la Corte Dorada, descabezada, engañada por el amago, dudando, dejó que el Barro se le escurriera entre los dedos por un flanco que había despreciado por estrecho.
-
-Cruzaron. No todos. Nunca cruzan todos. Pero cruzó el grano —la mayoría del grano, que era el objetivo—, y cruzó la gente que podía cruzar, de dos en dos, rápido, por el flanco del río, mientras una línea fina de valientes moría en el centro vendiendo caro el engaño y dos viejos se batían en tablas dando tiempo a todo lo demás.
+No se resolvió. Hay que decirlo así, porque así fue: aquel duelo no tuvo ganador. Fue parejo, unánime, dos hombres igualados por el oficio y separados solo por un grado de talento que ninguno consiguió convertir en ventaja en el tiempo que duró. Y el tiempo que duró fue, exactamente, lo que necesitaba el Barro.
 
 ---
 
-Y al final, cuando el grueso del Barro ya había cruzado, cuando el grano ya estaba al otro lado, cuando quedarse un minuto más era morir sin comprar ya nada, Magnus dio la última orden.
+Porque mientras Aldair estaba trabado, la Corte Dorada se quedó sin cabeza. Un ejército con su general al frente pelea de una manera; ese mismo ejército, cuando ve a su general atrapado en un duelo del que no puede salir, duda. Y entre el flanco que dudaba por Aldair y el flanco que retrocedía por Seth, el centro de la marea dorada perdió, por unos minutos preciosos, el impulso.
 
-—¡Jerah, basta! ¡Rompe y corre, ya está hecho!
+Magnus vio los dos huecos a la vez —el que abría Jerah, el que abría el chico de la ceniza— y entendió que no iba a tener una oportunidad mejor, porque no iba a haber otra. Se subió a lo alto de una barca volcada, donde los suyos pudieran verlo, y dio las órdenes con la voz que sabía sacar cuando hacía falta, la que paraba reyertas y llenaba plazas:
 
-Jerah rompió el duelo del único modo en que se puede romper un duelo con alguien como Aldair sin morir en el intento: no retrocediendo —retroceder ante Aldair era ofrecerle la espalda—, sino con un último intercambio brutal, a la desesperada, que obligó a Aldair a cubrirse en vez de a atacar, y en el medio segundo que eso le compró, Jerah se metió en la riada de los suyos que se replegaban, se dejó tragar por el Barro que corría, desapareció entre cien espaldas antes de que Aldair pudiera elegir a cuál perseguir.
+—¡Todos al paso! ¡Al paso y a los túneles, ya! ¡El grano primero, la gente detrás, los heridos en medio! ¡No corráis, no os amontonéis, de dos en dos, rápido y en orden, que el que se amontona tapona y el que taponea nos mata a todos! —y señaló los dos puntos donde la marea estaba trabada—. ¡El viejo y el chico nos dan el tiempo! ¡No lo desperdiciéis mirando! ¡Cruzad!
 
-Aldair Dravon no lo persiguió. Se quedó en mitad de la ribera, con el mandoble bajado, mirando replegarse al Barro con el grano a cuestas, respirando un poco más fuerte de lo que le habría gustado respirar, con la ribera sembrada de muertos suyos y ajenos y un almacén vacío a su espalda. Había ganado la batalla —el Barro se retiraba, la ciudad era suya— y sabía, con la lucidez amarga del soldado que distingue una victoria de verdad de una en el papel, que había perdido lo que importaba: el grano se había ido, el Barro seguía vivo, y lo peor, lo que se llevó de aquella noche clavado como una esquirla, era que los había subestimado. Había ido a aplastar a una turba hambrienta y se había encontrado con un pueblo que cerraba filas en torno al pan de sus hijos, con hechiceros que se gastaban la vida vela a vela, con un capitán muerto que resucitaba para plantarle cara, y con algo —una espada que se volvió polvo en el aire, un rumor que ya empezaba a correr por la ribera— que Aldair no entendía y que, por no entenderlo, le dio más miedo que todo lo demás junto.
+Y el Barro cruzó.
 
-Guardó aquello. Aldair guardaba las cosas que no entendía, para entenderlas después. Y aquella madrugada guardó tres: que el Barro no era una turba. Que tenía magia de verdad, de la prohibida, peleando de su lado. Y que había un chico, en alguna parte de aquel arrabal, capaz de volver ceniza el acero del reino con la mano abierta.
+Cruzó como cruza un pueblo que lleva toda la noche soñando con cruzar: no en estampida, porque Magnus había metido orden a gritos, sino en una corriente apretada y rápida, de dos en dos, el grano por delante pasando de mano en mano hasta el último saco, los heridos sostenidos por los que podían, la gente metiéndose en los túneles y en el paso bajo el río y desapareciendo hacia el arrabal, hacia el otro lado, hacia la vida. Magnus los contó mientras cruzaban —los contaba siempre—, de pie en la barca, dirigiendo el flujo, tapando con la voz los huecos que el pánico abría, mientras a un lado Jerah se batía con Aldair y al otro Seth deshacía aceros y la Corte Dorada, descabezada y confusa, dejaba escurrirse entre los dedos a la presa que creía tener cerrada.
+
+—¡Chico! —le gritó Magnus a Seth, en algún momento, al verlo pelear—. ¡Tú, el de las manos! ¡Repliégate hacia el paso cuando yo diga, no antes! ¡Cúbrelos mientras cruzan!
+
+Seth lo oyó —lo oyó entre el fragor, aquella voz que mandaba— y, sin saber quién se lo ordenaba ni por qué le obedecía, obedeció, porque la orden era exactamente lo que él ya quería hacer: ponerse en medio mientras la gente cruzaba. Y así, sin haberse hablado nunca, sin conocerse, el hombre de las manos marcadas y el chico de las manos grises empezaron a trabajar juntos, cada uno en su extremo de la ribera, coordinados por una sola voz, como si llevaran toda la vida peleando en el mismo bando.
 
 ---
 
-Del otro lado del río, en el arrabal, el Barro contó sus muertos y contó su grano, y las dos cuentas, por una vez, por primera vez en mucho tiempo, salieron a favor de la vida.
+Cuando el último del Barro cruzó —el último de verdad, un crío que Magnus empujó él mismo al paso con cajas destempladas—, solo quedaban de este lado del río tres hombres y un enemigo: Magnus, Jerah batiéndose con Aldair, y Seth cubriendo el paso.
 
-No fue una victoria. Nadie en el Barro, aquella madrugada, fue tan tonto como para llamarlo victoria: habían muerto demasiados, y la Corte Dorada seguía al otro lado del agua, y la guerra no había hecho más que empezar. Pero había grano. Había pan para semanas, para meses, pan de verdad, cruzado a pulso bajo las flechas por una cadena de hambrientos que se lo habían pasado de mano en mano mientras otros morían para darles tiempo. Y un pueblo que tiene pan después de meses de piedras en la boca es un pueblo que, por primera vez, se atreve a pensar que a lo mejor no se muere del todo. Que a lo mejor esto —lo imposible, plantarle cara a las casas— se puede hacer.
+—¡Jerah, basta! ¡Rompe y cruza! —gritó Magnus—. ¡Chico, tú también! ¡Ya está hecho, al paso!
 
-Magnus los miró repartir el grano en el gris del amanecer, agotado, vaciado por la runa, con el costado roto y la cabeza ya haciendo las cuentas de la siguiente, y sintió las dos cosas que sentía siempre y que nunca se le juntaban bien: el peso de los muertos, que eran suyos, que había mandado él; y la brasa de haberlo conseguido, de haber dado de comer a los suyos, de haber hecho sangrar al que los dejaba morir de hambre. Las dos cosas a la vez. Siempre las dos a la vez.
+Jerah rompió el duelo del único modo en que se puede romper con alguien como Aldair sin morir: no retrocediendo —retroceder ante Aldair era ofrecerle la espalda—, sino con un último intercambio brutal, a la desesperada, que obligó a Aldair a cubrirse en vez de a atacar, y en el medio segundo que eso le compró, se metió hacia el paso. Seth se replegó con él. Y Aldair Dravon, que podría haberlos perseguido, no lo hizo —se quedó en mitad de la ribera, con el mandoble bajado, mirándolos cruzar, respirando más fuerte de lo que le habría gustado, porque había entendido ya lo que Magnus estaba a punto de hacer y sabía que no llegaba a impedirlo.
 
-Y entre la gente, mientras repartían, Magnus buscó con los ojos a dos hombres.
+Los tres cruzaron el umbral del paso, al arrabal, al otro lado. Y Magnus se quedó atrás, solo, en la boca del túnel, de cara a la ribera, de cara a la Corte Dorada que empezaba a reorganizarse, de cara a Aldair.
 
-Al viejo lo encontró enseguida: Jerah, sentado contra un muro, entero y agotado a la vez, mirándose las manos curadas con la cara del que no termina de creerse que sigue vivo ni de perdonarse a costa de quién. Habría tiempo para ese. Jerah tenía algo que decirle a Magnus —se le notaba, llevaba la mano cada poco al pecho, a algo cosido bajo el jubón—, y Magnus tenía mil cosas que preguntarle a él, pero no era el momento, y los dos lo sabían, y se reconocieron de lejos con un gesto de cabeza que valía por un juramento: *después. Tú y yo, después.*
+Y levantó las dos manos.
 
-Y al chico lo encontró por fin en un rincón, apartado de todos, sentado en el suelo con la espalda contra un barril, mirándose una mano como si no fuera suya. El chico que se ponía en medio. El chico que no era un chico. El que había vuelto polvo una espada de la Corte Dorada y no sabía cómo, y a juzgar por su cara, habría dado cualquier cosa por no saber hacerlo.
+---
 
-Magnus se acercó. Se sentó a su lado, en el suelo, sin ceremonia, dos hombres rotos al final de una noche imposible. No le preguntó por la ceniza. No todavía; eso también podía esperar, y además Magnus había aprendido que a la gente no se le pregunta por lo que más la asusta hasta que confía en ti. Le preguntó otra cosa. La única que importaba de momento.
+Lo que Magnus hizo entonces no lo había hecho nunca, ni sabía que podía hacerlo, ni volvería a poder describirlo bien. Hasta aquella madrugada, la runa de sus palmas le había servido para cosas pequeñas y rápidas: torcer un arma, endurecerse la piel, abrir un hueco. Trucos. Lo que necesitaba ahora no era un truco. Era cerrar el río. Era sellar el paso bajo el agua y los túneles del arrabal para que la Corte Dorada no pudiera cruzar detrás del Barro, para que el grano y la gente que acababan de salvar no fueran alcanzados por el otro lado. Era levantar, de la nada, un muro.
 
-—¿Cómo te llamas, chico?
+Y Magnus, que no sabía si podía, apretó las dos palmas contra la piedra de la boca del túnel, y pidió —no supo a qué, a la runa, a lo que fuera que la runa fuese— todo lo que tenía.
 
-El muchacho tardó en contestar. Siguió mirándose la mano un momento más. Y después, con una voz cansada, perdida, de alguien que ni de su propio nombre estaba del todo seguro, dijo lo único que tenía:
+La runa le respondió. El suelo gimió. Y de la tierra misma de la ribera, de la piedra vieja de los túneles, del barro y del lecho del río, empezó a subir algo —una pared, una mole, piedra que se arrancaba a sí misma del suelo y se apilaba y se fundía y crecía—, un muro que cerró la boca de los túneles, que cegó el paso bajo el agua, que se alzó entre el arrabal y la ribera como una costilla gris de la tierra puesta de pronto de pie. Aldair Dravon vio alzarse aquel muro imposible y, por primera vez en toda la noche, retrocedió un paso; y la Corte Dorada entera se detuvo ante una pared que no había estado allí un instante antes y que ahora les cerraba el camino hacia la presa.
 
-—Seth. Me llamo Seth.
+El Barro estaba al otro lado. A salvo. Con el grano. Con la gente. Separados de la Corte Dorada por una mole de piedra que Magnus acababa de arrancarle a la tierra con las manos.
 
-—Seth —repitió Magnus, archivándolo donde archivaba lo que importaba—. Yo soy Magnus. —una pausa—. Peleas por gente que no es tuya, y haces cosas que no sabes hacer. —lo miró, y en la mirada había cálculo, sí, pero también otra cosa, la que no se permitía nombrar—. Me parece que tú y yo vamos a tener mucho de que hablar.
+Pero la runa cobró.
 
-Y así, en el gris sucio de un amanecer sobre un arrabal que acababa de aprender que podía plantar cara, con el grano repartiéndose y los muertos todavía calientes y una ciudad entera partida por un río de sangre, se sentaron juntos por primera vez el hombre de las manos marcadas y el chico de la ceniza, sin saber todavía —ninguno de los dos— lo que iban a ser el uno para el otro, ni lo que aquella guerra recién empezada iba a hacer con ellos antes de terminar.
+---
 
-El Barro había comido. La guerra había empezado. Y el sol, cuando salió por fin sobre Adoral, salió sobre una ciudad que ya nunca volvería a ser la de antes.
+Magnus lo sintió mientras el muro crecía: el vacío familiar abriéndose debajo, solo que esta vez no era un vacío pequeño, no era un bolsillo medio lleno, era un pozo sin fondo que se tragaba algo mucho más grande de lo que había pagado nunca. No supo, en el momento, qué se le iba. Solo supo que se le iba mucho, y que dolía de una manera que no era física, como cuando uno busca una palabra que tenía en la punta de la lengua y descubre, con un escalofrío, que ya no está, que no va a volver, que había un hueco donde antes había algo.
+
+El muro se alzó entero. Magnus cayó de rodillas al otro lado, vaciado, con las palmas humeando ceniza, y se quedó ahí, a cuatro patas, respirando, mientras los suyos —a salvo, gracias a él— empezaban a rodearlo sin atreverse a tocarlo.
+
+Y entonces notó los huecos.
+
+El primero lo notó cuando un hombre del Barro se arrodilló a su lado, le puso una mano en el hombro y le dijo, con la voz rota de gratitud: «Lo hiciste, Magnus. Los salvaste. Mi hermano estaba en la línea del centro, en el amago, murió para que cruzáramos, pero los demás... los demás estamos vivos por ti». Y Magnus fue a decirle algo, a darle el nombre de su hermano, a honrarlo —porque Magnus honraba a sus muertos, se sabía los nombres, no los convertía en números, era lo único que lo separaba de las casas—, y descubrió que no lo tenía. Que no sabía el nombre del hermano. Peor: que no sabía el nombre de ninguno. Buscó dentro, buscó las caras de los dieciocho que habían bajado al paso la primera noche, las caras de los que habían caído en la ribera, los nombres que se había aprendido uno por uno con tanto cuidado, *este tenía dos críos, este perdió a su mujer en el primer asalto, este era tan joven que no debería estar aquí*— y no había nada. Un hueco liso, gris, del tamaño exacto de todos sus muertos. La runa se los había llevado. Para levantar el muro que salvó a los vivos, Magnus había pagado con la memoria de los que murieron para que el muro mereciera la pena.
+
+Se quedó de rodillas, con la boca abierta, buscando una sola cara y no encontrando ninguna, y sintió un horror más hondo que cualquier herida: que se había convertido, de golpe, en lo que había jurado no ser nunca. En alguien para quien los muertos del Barro eran un número. No por crueldad. Por magia. Pero el resultado era el mismo, y a los muertos no les importa la razón por la que los olvidan.
+
+—¿Cómo se llamaba? —le preguntó al hombre, con la voz quebrada—. Tu hermano. Dime cómo se llamaba.
+
+El hombre se lo dijo. Magnus lo repitió, intentando grabarlo, sabiendo que no era lo mismo que recordarlo, que un nombre que te dicen no es un nombre que conoces. Y entendió, de rodillas en el barro, que iba a tener que reconstruir a sus muertos preguntando a los vivos, uno por uno, mendigando los nombres que su propia mano le había robado; y que aunque los reuniera todos, nunca volvería a tener las caras, ni el *este tenía dos críos*, ni nada de lo que de verdad los hacía suyos. Solo una lista. Una lista de nombres prestados por otros.
+
+Ese fue el precio que Magnus supo que había pagado. Hubo otro que tardó más en descubrir.
+
+---
+
+Lo descubrió al día siguiente, cuando quiso apuntar los nombres que iba recogiendo para no volver a perderlos. Pidió algo con que escribir —él, que en la celda había escrito peticiones precisas, párrafos enteros de una letra apretada y firme, el preso que escribía tan bien que los guardias se incomodaban—, y se sentó con un trozo de carbón y una tabla, y fue a trazar la primera letra.
+
+Y no supo.
+
+Miró el carbón en su mano. Miró la tabla. Sabía lo que quería escribir —el nombre del hermano del hombre—, lo tenía entero en la cabeza, lo oía; pero cuando fue a pasarlo a la tabla, los trazos no acudieron. No recordaba cómo se hacía una letra. No recordaba qué forma tenía ninguna. La mano, que durante dieciséis meses había llenado hojas, se quedó quieta sobre la madera, inútil, ajena, como la mano de otro. Lo intentó. Hizo un garabato, otro, formas torpes y rotas de niño que no ha aprendido, y las miró, y entendió lo segundo que la runa se había llevado al levantar el muro: las letras. La escritura. Lo que había sido su orgullo callado, lo que lo hacía más que «un preso más», lo que lo separaba de la gente que las casas despreciaban por bruta — se le había ido con las caras de sus muertos.
+
+No se lo dijo a nadie. Rompió los garabatos. Y a partir de aquel día, cuando había que apuntar algo, Magnus le dictaba a Corm, o a quien supiera, con la excusa de que un líder tiene cosas mejores que hacer que escribir; y solo él sabía que no era excusa, que el hombre que incendiaba Adoral con sus discursos, el que se sabía de memoria cada injusticia de las tres casas, ya no era capaz de trazar su propio nombre. Lo guardó, como guardaba todo lo que dolía. Pero lo supo. Y cada vez que dictaba en vez de escribir, se acordaba —con una amargura seca— de que la primera vez que de verdad había usado su poder para salvar a los suyos, su poder le había cobrado justo las dos cosas que lo hacían a él, y no a cualquier otro cabecilla, digno de salvarlos: la memoria de por quién peleaba, y la mano con que lo había escrito.
+
+---
+
+Del otro lado del muro, en el arrabal, el Barro contó su grano, y la cuenta, por una vez, salió a favor de la vida.
+
+No fue una victoria. Nadie fue tan tonto como para llamarlo victoria: habían muerto demasiados, y la Corte Dorada seguía al otro lado de la piedra, y la guerra no había hecho más que empezar. Pero había grano. Pan para semanas, para meses, cruzado a pulso bajo las flechas por una cadena de hambrientos mientras otros morían para darles tiempo. Y un pueblo que tiene pan después de meses de piedras en la boca es un pueblo que, por primera vez, se atreve a pensar que a lo mejor no se muere del todo.
+
+Magnus buscó entonces a los dos hombres que la noche le había puesto al lado.
+
+Al viejo lo encontró sentado contra el muro nuevo, entero y agotado a la vez, mirándose las manos curadas.
+
+—No me has dicho quién eres —le dijo Magnus, sentándose cerca, con la desconfianza intacta a pesar de todo—. Te has jugado la vida por mí sin conocerme. En mi experiencia, eso lo hace un loco o alguien que quiere algo. ¿Cuál de los dos eres?
+
+Jerah lo miró largo rato. Se llevó la mano al pecho, a algo cosido bajo el jubón, y Magnus vio el gesto y lo archivó.
+
+—Las dos cosas, a lo mejor —dijo el viejo—. Pero lo que quiero no es para mí. —y no dijo más, todavía; miró alrededor, a la gente, a los oídos cerca—. No aquí. Lo que tengo que darte no es para decirlo con gente delante. Cuando estés solo. Cuando confíes en mí lo bastante para oírlo sin matarme por lo que diga. —hizo una pausa—. Puedo esperar. He esperado once días y media Veridia. Un día más no es nada.
+
+Magnus no insistió. Reconoció en el viejo la clase de secreto que no se arranca, solo se gana, y decidió —con el instinto que lo había mantenido vivo— que aquel hombre no era un enemigo, al menos no esa noche, y que lo que llevara cosido al pecho podía esperar a que Magnus decidiera si se fiaba. Le tendió la mano.
+
+—Magnus.
+
+—Jerah. —se la estrechó—. Jerah Burdoun.
+
+—Burdoun —repitió Magnus—. Aldair te llamó Burdoun. Te conocía. Eres de arriba.
+
+—Fui de arriba —dijo Jerah—. Hasta que arriba mató a quien yo servía. Ahora no soy de ninguna parte. —miró el muro de piedra, la gente, el grano—. O a lo mejor empiezo a serlo de aquí. Ya veremos. Es pronto.
+
+---
+
+Y al chico lo encontró por fin en un rincón, apartado de todos, sentado en el suelo con la espalda contra un barril, mirándose las manos como si no fueran suyas. Todavía tenía restos de ceniza en ellas, gris bajo las uñas, en los pliegues, por mucho que se las hubiera frotado.
+
+Magnus se sentó a su lado, sin ceremonia, dos hombres rotos al final de una noche imposible. No le preguntó por la ceniza. Había aprendido que a la gente no se le pregunta por lo que más la asusta hasta que confía en ti, y al chico la ceniza lo aterraba, se le veía.
+
+—Te he visto pelear —dijo Magnus en cambio—. Toda la noche. No ibas a por los soldados. Ibas a por los que iban a caer.
+
+—No sé hacer otra cosa —dijo el chico, sin levantar la vista de las manos.
+
+—Ya. —Magnus dejó pasar un momento—. ¿Y lo otro? ¿Lo de las manos? ¿Sabes hacer eso?
+
+—No. —y lo dijo con una angustia tan limpia que Magnus le creyó del todo—. No sé qué es. No sé cómo lo hice. No quiero volver a hacerlo. —por fin levantó la cara, y Magnus le vio en los ojos el miedo del que ha descubierto que lleva algo dentro que no entiende—. ¿Tú sabes qué es?
+
+—No —dijo Magnus, y era verdad—. Pero conozco a alguien que a lo mejor sí. —pensó, sin decirlo, en la Ciudadela, en los hechiceros, en las cosas que no se nombran—. Y sé otra cosa: que lo que llevas en las manos ha hecho esta noche que retroceda la Corte Dorada. Eso no lo había conseguido nadie del Barro en toda la guerra. —lo miró—. No sé qué eres, chico. Pero sé que no deberías estar solo con eso. ¿Tienes adónde ir?
+
+El chico negó con la cabeza, despacio.
+
+—Perdí a alguien esta noche. En la ciudad. La única persona que... —se le quebró, no terminó—. No sé dónde está. No sé si está viva.
+
+—Entonces te quedas —dijo Magnus, y no fue una oferta, fue una de esas cosas que Magnus decía y que se volvían ciertas porque las decía él—. Con nosotros. Hasta que sepas adónde ir, o hasta que encuentres a quien has perdido. El Barro no deja tirado a nadie que haya sangrado por él, y tú has sangrado más que la mayoría. —se levantó, le tendió la mano para ayudarlo a levantarse—. ¿Cómo te llamas?
+
+El chico miró la mano tendida. Después la tomó.
+
+—Seth.
+
+—Magnus. —lo puso en pie—. Ven. Come algo. Has ayudado a traer el grano; lo justo es que lo pruebes.
+
+Y el chico de la ceniza se dejó llevar hacia las hogueras del arrabal, donde el Barro, al otro lado de un muro de piedra que no estaba allí la noche anterior, repartía por fin el pan que había ido a buscar; y comió con ellos, entre desconocidos que empezaban a mirarlo como se mira al que ha hecho algo que no tiene explicación, con las manos todavía grises y el corazón todavía partido por una soldado perdida en una ciudad en llamas, sin saber que acababa de entrar, por la puerta de atrás, por la única puerta por la que entraba él a todas partes —la de ponerse en medio—, en la guerra que iba a hacerlo todo lo que iba a ser.
+
+Fuera, sobre Adoral, salió el sol. Alumbró un río partido por un muro nuevo, una ribera sembrada de muertos de los dos bandos, un arrabal que comía y una ciudad alta que se preguntaba, por primera vez con miedo de verdad, qué era exactamente lo que se le había despertado al otro lado del agua.
