@@ -10,7 +10,7 @@ Y Corm, desde el arrabal, tocó. Llamó al Barro entero.
 
 El pueblo cruzó. Por el puente bajo que Dravon creía cortado. A nado, los que sabían, en el agua negra que mató a algunos antes de llegar. Por el paso, en fila, los que no. El arrabal del sur, la mancha negra y callada que Misael había mirado con desprecio desde su ventana unas horas antes, se vació hacia el norte con una sola idea repartida entre miles de cabezas: *si vamos a morir, que sea con el estómago lleno y de pie.*
 
-Adoral despertó a la vez, de un tirón, sin aviso, descubriendo en mitad de la noche que la víspera se había acabado mientras dormía. Y en los cuatro rincones de la ciudad donde dormían —o velaban— los que esta historia venía siguiendo, el estruendo entró a la vez: una soldado y un chico sin memoria en una posada del sur; dos huérfanos y un viejo con fiebre a tres calles de allí; un capitán leal, atado contra una pared del arrabal, esperando entregar la carta de un rey muerto. Todos confiaban, de un modo u otro, en tener un mañana. A ninguno se lo iba a dar la noche como lo esperaba.
+Adoral despertó a la vez, de un tirón. Las campanas de un barrio contagiaron a las del siguiente, y a las del siguiente, hasta que no quedó una torre callada en toda la ciudad; se encendieron luces en ventanas que llevaban una semana a oscuras; se atrancaron puertas, se descolgaron viejas armas de las paredes, se asomó la gente a la calle en camisón a preguntar qué pasaba y volvió a meterse al oír la respuesta. El estruendo del río llegaba a todas partes, igual de lejano y de cercano en cada esquina, y en cada esquina la gente lo entendió a su manera y a la vez de la única manera posible: que lo que llevaban semanas temiendo había dejado de ser un temor.
 
 ---
 
