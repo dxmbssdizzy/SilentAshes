@@ -1,6 +1,24 @@
 # ELOY
 
 
+La subida hasta la Ciudadela fue la parte más larga de la noche, y la más silenciosa, y Eloy la recordaría siempre como el último trozo de su vida en que todavía tuvo a alguien.
+
+Dorn abría camino. Eso hacía el viejo desde que salieron del barrio bajo: ir delante, elegir las calles, leer la ciudad. Y cuanto más subían, más cambiaba Adoral a su alrededor, de un modo que a Eloy le habría parecido fascinante si no hubiera tenido el corazón en un puño: abajo, el arrabal y los barrios pobres ardían, gritaban, se vaciaban en estampida; pero a medida que trepaban hacia la ciudad alta, el fuego se quedaba atrás y lo reemplazaba otra cosa, peor a su manera. Orden. Un orden armado y frío. Los barrios de los ricos no habían huido: se habían cerrado sobre sí mismos como se cierra un puño. Ventanas tapiadas con tablones nuevos. Portones con hombres delante. Y en las bocacalles que daban a las plazas buenas, piquetes de guardias —de casa, de las menores, de Cendrel— que no dejaban subir a nadie que oliera a abajo.
+
+Eloy olía a abajo. Dorn también. Y aun así subieron, porque Dorn tenía una habilidad que Eloy no le había visto nunca en Mildraugh, donde el viejo no era más que el leñador callado que partía troncos: sabía mentir con el cuerpo entero. En el primer piquete, Dorn no se escondió ni suplicó; se irguió, cambió el paso, cambió hasta la voz —se le puso un acento de ciudad que Eloy no le conocía—, y le soltó al cabo de guardia una historia de aprendiz esperado en la Ciudadela, un maestre que respondería por ellos, un salvoconducto perdido en el caos de la noche, todo dicho con el fastidio tranquilo de quien está acostumbrado a que lo obedezcan y encuentra molesto tener que explicarse. Coló. En el segundo piquete no coló, y entonces Dorn no insistió: dio media vuelta sin prisa, como quien se lo piensa mejor, y los metió por un callejón lateral, por un patio trasero, por un pasadizo entre dos casas que solo alguien que sabe mirar encuentra. Leía el barrio rico igual que leía el bosque de Mildraugh. Eloy, siguiéndolo, entendió por primera vez del todo que el viejo que les había partido leña durante años había sido antes otra cosa, algo con callejones y salvoconductos y acentos de ciudad guardados en la memoria; y que nunca se lo había contado, y que probablemente ya nunca se lo contaría.
+
+—¿Quién fuiste? —le preguntó, en uno de los patios, mientras esperaban a que pasara una ronda—. Antes. Antes de Mildraugh.
+
+Dorn tardó en contestar. Cuando lo hizo, no lo miró.
+
+—Alguien que aprendió a hacer esto —dijo— en sitios peores que este. —y no dijo más, y Eloy entendió que esa también era una de las puertas que el viejo no abría, como Iliana tenía las suyas, como las tenía todo el mundo que había vivido lo bastante; y respetó el silencio, porque también eso lo había aprendido en el camino: que a la gente hay que dejarle sus puertas cerradas hasta que decide abrirlas, si es que las abre.
+
+Siguieron subiendo. Y en algún punto de aquella subida, Eloy se descubrió pensando una cosa de la que se avergonzó tanto que no la dijo en voz alta ni se la perdonó en mucho tiempo: que, por debajo del miedo y de la culpa por Hope y del horror de la ciudad, había en él una brasa pequeña, terca, que no era ninguna de esas cosas. Era emoción. Estaba subiendo a la Ciudadela. Al sitio con el que llevaba soñando medio invierno, a la casa de todos los libros, al lugar donde quizá —quizá— estuviera la respuesta a la grieta que había encontrado en el cuaderno de Gareth. El mundo ardía, Hope estaba perdida, y una parte de Eloy, la peor y la más honesta, tenía ganas de llegar. Gareth lo había visto. *No te acomodes*, le había dicho; pero el peligro de Eloy, descubría aquella noche subiendo entre patios, no era acomodarse. Era lo contrario. Era querer tanto una respuesta que estaba dispuesto a subir hacia ella por encima de una ciudad en llamas, dejándose atrás, de paso, un poco de sí mismo en cada escalón.
+
+Cuando por fin salieron al descampado y la vio, se detuvo en seco.
+
+---
+
 La Ciudadela no ardía.
 
 Fue lo primero que Eloy notó al salir por fin, tras Dorn, al descampado que separaba la ciudad alta de la torre: que allá arriba, en lo más alto de Adoral, mientras todo lo demás se desmoronaba, la Ciudadela seguía en pie, entera, oscura, indiferente, como llevaba siglos siendo indiferente a todo lo que no fuera su propio secreto. No había una luz en sus ventanas. No había guardias en su puerta. No había nada que dijera que dentro vivía gente; y sin embargo Eloy supo, con el cuerpo, que dentro había alguien despierto, mirando, porque una torre que no se molesta en cerrar sus puertas la noche en que arde la ciudad es una torre que no teme nada de lo que hay ahí fuera.
@@ -75,6 +93,18 @@ Pero no era muerto lo que había visto. Eloy lo sabía también, debajo del llan
 
 ---
 
+El interior de la Ciudadela no se parecía a nada que Eloy hubiera imaginado, y Eloy había imaginado mucho.
+
+Había imaginado bibliotecas enormes, de techos altos, con miles de tomos alineados y escaleras de caracol y maestres de barba blanca inclinados sobre pupitres a la luz de cien velas. Había imaginado calor, murmullo de estudio, el olor del pergamino y la tinta. Había imaginado, en el fondo, una versión grande y solemne del taller de Gareth. No era nada de eso. Lo que le abrieron, al meterlo dentro, fue un lugar de piedra desnuda, frío, en penumbra, más parecido a una cripta o a una fortaleza que a una escuela. Pasillos largos sin ventanas. Puertas cerradas a los lados, muchas, todas iguales, sin indicación de lo que había detrás. Y un silencio que no era el silencio del estudio —el silencio lleno de una biblioteca donde mucha gente lee callada—, sino un silencio vacío, de sitio donde casi no vive nadie, o donde los que viven han aprendido a no hacer ruido.
+
+Las figuras encapuchadas que lo habían metido lo guiaban sin tocarlo, caminando delante y a los lados, y Eloy las contó —tres, cuatro, nunca estaba seguro, porque se movían de un modo que costaba seguir— e intentó verles la cara bajo las capuchas y no pudo. No le hablaban entre ellas. No le hablaban a él. Lo conducían por aquel laberinto de piedra con la naturalidad de quien recorre su propia casa a oscuras, y Eloy, siguiéndolos, iba registrándolo todo con esa parte suya que no paraba nunca: que no había polvo, pese a la sensación de sitio deshabitado; que las velas de los nichos no humeaban ni goteaban, como si ardieran sin gastarse; que de algunas puertas cerradas salía, muy bajo, un sonido que no supo identificar, un zumbido que estaba más cerca de sentirse en los dientes que de oírse con los oídos. Lo registró todo. No entendió nada. Y la mezcla de las dos cosas —ver mucho, entender poco— le produjo, por debajo del duelo, por debajo del miedo, aquel viejo hormigueo suyo, el peor y el mejor, el que lo había metido en líos toda la vida: las ganas de saber.
+
+En las paredes, de trecho en trecho, había grabados. Y Eloy, al pasar junto al primero, se paró en seco sin querer, porque lo reconoció. Eran los mismos signos. Los del tomo de Gareth. Los del sello de su carta. Los que rimaban con la espiral de la torre. Allí, tallados en la piedra de los pasillos, repetidos, enlazados, formando largas cadenas que subían y bajaban por los muros y que Eloy, por un instante, antes de que una de las figuras le pusiera una mano en el hombro para que siguiera andando, creyó estar a punto de *leer* —no de entender, pero sí de leer, como quien reconoce el ritmo de una lengua que no habla—. Fue solo un instante. La mano lo empujó. Siguió. Pero el instante se le quedó dentro, ardiendo: la sensación de que en aquellos muros estaba escrito algo, algo largo, algo verdadero, algo que llevaba siglos a la vista de todos los que pasaban por allí y que nadie —ni los encapuchados, ni los maestres, quizá ni la propia Ciudadela— se molestaba ya en leer.
+
+*La casa más grande de libros del reino*, pensó Eloy, *y a lo mejor nadie de aquí sabe leer lo único que de verdad importa que hay escrito en ella.* No supo de dónde le vino el pensamiento. Pero no se le fue.
+
+---
+
 No lo llevaron a ninguna sala solemne, ni a ninguna biblioteca de las que había imaginado. Lo llevaron por pasillos de piedra desnuda, en penumbra, en silencio, hasta un cuarto pequeño con un camastro, una jofaina, una vela, y nada más; y la figura encapuchada que lo guiaba le dijo, antes de dejarlo solo, dos cosas, y solo dos.
 
 La primera: que descansara, porque al día siguiente empezaría a aprender, y que lo que iba a aprender no se aprendía cansado.
@@ -92,3 +122,31 @@ Y en algún momento de aquella noche en vela, mientras afuera la ciudad ardía s
 No iba a preguntarlo en voz alta. Le habían avisado: nadie le respondería, y pasarse la vida haciendo a aquella casa una pregunta que no contestaba era volverse loco despacio. Muy bien. No la preguntaría. La *averiguaría*. Había venido a la Ciudadela a aprender magia, y pensaba aprenderla; pero no como la aprendían los demás, no para memorizar fórmulas sin entenderlas y repetirlas sin preguntar, no para dejarse *acomodar* como Gareth le había advertido que acomodaban a los que hacían las preguntas peligrosas. Él iba a aprenderla para entenderla. Para deshilarla hasta el fondo, hasta debajo de la ley que enseñaban, hasta donde de verdad se decidía adónde iba la gente que se borraba del mundo. Gareth le había dado el cuaderno y una sola orden —*no te acomodes*—, y Dorn, lo último que le dijo con sentido, antes de desaparecer en el umbral, había repetido sin saberlo la misma palabra del maestro muerto: *no te acomodes, que eso te lo dijo otro más listo que yo.*
 
 Dos muertos —o un muerto y un desaparecido— le habían dejado la misma herencia, la misma orden, el mismo camino. Eloy cerró el cuaderno, sopló la vela, y se quedó a oscuras en la celda con los ojos abiertos, ya sin llorar, empezando, sin saberlo del todo, el trabajo que le iba a costar y a dar la vida entera: el de ser, en una casa construida entera para que nadie comprendiera demasiado, el único que se propuso comprenderlo todo.
+
+Y fue entonces, en la oscuridad de la celda, cuando la voz le habló.
+
+No la voz de la puerta, ni la de la figura encapuchada. Otra. Una voz vieja, muy vieja, que no venía de ningún sitio del cuarto —Eloy se incorporó de golpe, buscó en la negrura, no había nadie, la puerta seguía cerrada— y que, sin embargo, sonaba tan clara y tan cerca como si hablara desde dentro de su propia cabeza, o desde justo detrás de su oreja, o desde el otro lado de una pared que no era de piedra. Una voz que no gritaba, que no amenazaba, que hablaba con la calma inmensa y un poco triste del que ha esperado algo durante mucho, mucho tiempo, y por fin lo ve llegar.
+
+—Lo harás —dijo la voz—. Comprenderlo todo. Lo harás, Eloy de Mildraugh, porque para eso te he traído, cruzando medio mundo, moviendo soldados y cuervos y cartas y reyes para ponerte esta noche al pie de esta torre. No llegaste aquí por azar. Nadie llega aquí por azar. Llegaste porque yo te vi llegar hace mucho, antes de que nacieras, y he pasado todo lo que me queda de vida asegurándome de que el camino siguiera abierto hasta ti.
+
+Eloy no pudo hablar. Tenía el corazón desbocado y el cuaderno de Gareth apretado contra el pecho como un escudo que no servía de nada.
+
+—¿Quién... quién eres? —consiguió decir al fin, a la oscuridad, al aire, a nadie.
+
+—Alguien que ve —dijo la voz, y en esas tres palabras había siglos—. Poco más puedo decirte todavía; no porque no quiera, sino porque las cosas dichas antes de tiempo se tuercen, y tú y yo no podemos permitirnos que esto se tuerza. Ya se torció una vez. —una pausa, larga, en la que a Eloy le pareció oír, muy lejos, algo parecido a un suspiro—. Tu amigo. El viejo. Sé que lo lloras, y sé que no te vale que te diga que no llores, así que no te lo diré. Solo te diré esto, y guárdalo, porque es lo más cierto que vas a oír esta noche: no está muerto. Lo que le ha pasado no tiene el nombre que tú le has puesto para poder soportarlo. Y el día que comprendas lo bastante para entender qué le pasó de verdad, será también el día en que puedas hacer algo al respecto. Las dos cosas llegan juntas. El entender y el poder. Nunca una sin la otra.
+
+—Entonces dime qué le pasó —dijo Eloy, y la voz le salió rota, suplicante, muy de niño—. Si lo sabes, dímelo. Por favor.
+
+—No —dijo la voz, sin crueldad, con una pena que la hacía peor—. Porque si te lo digo, lo sabrás sin haberlo comprendido, y lo que se sabe sin comprender no sirve, y además te rompería, y te necesito entero. Lo que puedo darte no es la respuesta. Es el camino hacia ella. Y el camino empieza con una prueba, porque todo lo que vale empieza con una prueba, y porque yo necesito saber —antes de abrirte lo que voy a tener que abrirte— si eres digno de cruzarlo, o si eres solo un niño listo con hambre de saber, que de esos el mundo está lleno y ninguno sirve.
+
+Eloy se quedó muy quieto en la oscuridad.
+
+—¿Una prueba —dijo—. ¿Qué prueba? ¿Cuándo?
+
+Y la voz, que ya empezaba a alejarse, a adelgazarse, a volverse otra vez el silencio vacío de los pasillos de piedra, le dijo lo último, y se lo dijo casi con ternura, como se le da a alguien una noticia que va a cambiarle la vida y que uno sabe que no está preparado para recibir:
+
+—¿Cuándo? —y Eloy habría jurado que la voz, por primera vez, sonreía—. Ya ha empezado, muchacho. La primera prueba empezó en el instante en que cruzaste esa puerta y dejaste a un hombre en el umbral. Lleva empezada toda la noche. Duerme, si puedes. Mañana sabrás un poco más de lo que no sabes, que es la única manera honrada de empezar a saber.
+
+Y se fue. No hubo transición, no hubo despedida: simplemente, de un instante al siguiente, la voz ya no estaba, y Eloy supo que no estaba del modo en que se sabe que una habitación ha quedado vacía, por el peso del aire. Se quedó solo otra vez, a oscuras, en una celda de piedra, en lo alto de una torre que no se cerraba. Pero ya no era el mismo solo de antes. Antes estaba solo con su duelo. Ahora estaba solo con una prueba empezada que no entendía, un camino prometido que no veía, y la certeza, nueva y terrible y emocionante a partes iguales, de que había alguien —algo— que lo había estado esperando desde antes de que naciera, y que acababa de empezar a jugar con él una partida cuyas reglas no conocía y cuyo premio, si lo ganaba, era lo único que Eloy había querido siempre: comprenderlo todo.
+
+No durmió. Claro que no durmió. Se quedó mirando la oscuridad con los ojos muy abiertos, apretando el cuaderno de un muerto, pensando en un viejo que no estaba muerto, oyendo arder a lo lejos una ciudad que ya no le parecía lo más importante que pasaba aquella noche. Porque lo más importante, lo supo con todo el cuerpo, estaba pasando allí dentro, en la oscuridad de aquella celda, en silencio, sin que nadie en el mundo lo viera: que un niño de Mildraugh acababa de entrar en una partida con algo mucho más viejo y más grande que él, y que había decidido, con la terquedad que lo iba a salvar y a condenar, jugar a ganar.
