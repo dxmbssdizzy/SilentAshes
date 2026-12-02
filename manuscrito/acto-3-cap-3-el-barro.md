@@ -213,18 +213,6 @@ Se quedó de rodillas, con la boca abierta, buscando una sola cara y no encontra
 
 El hombre se lo dijo. Magnus lo repitió, intentando grabarlo, sabiendo que no era lo mismo que recordarlo, que un nombre que te dicen no es un nombre que conoces. Y entendió, de rodillas en el barro, que iba a tener que reconstruir a sus muertos preguntando a los vivos, uno por uno, mendigando los nombres que su propia mano le había robado; y que aunque los reuniera todos, nunca volvería a tener las caras, ni el *este tenía dos críos*, ni nada de lo que de verdad los hacía suyos. Solo una lista. Una lista de nombres prestados por otros.
 
-Ese fue el precio que Magnus supo que había pagado. Hubo otro que tardó más en descubrir.
-
----
-
-Lo descubrió al día siguiente, cuando quiso apuntar los nombres que iba recogiendo para no volver a perderlos. Pidió algo con que escribir —él, que en la celda había escrito peticiones precisas, párrafos enteros de una letra apretada y firme, el preso que escribía tan bien que los guardias se incomodaban—, y se sentó con un trozo de carbón y una tabla, y fue a trazar la primera letra.
-
-Y no supo.
-
-Miró el carbón en su mano. Miró la tabla. Sabía lo que quería escribir —el nombre del hermano del hombre—, lo tenía entero en la cabeza, lo oía; pero cuando fue a pasarlo a la tabla, los trazos no acudieron. No recordaba cómo se hacía una letra. No recordaba qué forma tenía ninguna. La mano, que durante dieciséis meses había llenado hojas, se quedó quieta sobre la madera, inútil, ajena, como la mano de otro. Lo intentó. Hizo un garabato, otro, formas torpes y rotas de niño que no ha aprendido, y las miró, y entendió lo segundo que la runa se había llevado al levantar el muro: las letras. La escritura. Lo que había sido su orgullo callado, lo que lo hacía más que «un preso más», lo que lo separaba de la gente que las casas despreciaban por bruta — se le había ido con las caras de sus muertos.
-
-No se lo dijo a nadie. Rompió los garabatos. Y a partir de aquel día, cuando había que apuntar algo, Magnus le dictaba a Corm, o a quien supiera, con la excusa de que un líder tiene cosas mejores que hacer que escribir; y solo él sabía que no era excusa, que el hombre que incendiaba Adoral con sus discursos, el que se sabía de memoria cada injusticia de las tres casas, ya no era capaz de trazar su propio nombre. Lo guardó, como guardaba todo lo que dolía. Pero lo supo. Y cada vez que dictaba en vez de escribir, se acordaba —con una amargura seca— de que la primera vez que de verdad había usado su poder para salvar a los suyos, su poder le había cobrado justo las dos cosas que lo hacían a él, y no a cualquier otro cabecilla, digno de salvarlos: la memoria de por quién peleaba, y la mano con que lo había escrito.
-
 ---
 
 Del otro lado del muro, en el arrabal, el Barro contó su grano, y la cuenta, por una vez, salió a favor de la vida.
