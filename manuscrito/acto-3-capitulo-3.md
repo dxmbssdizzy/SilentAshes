@@ -287,7 +287,21 @@ El chico negó con la cabeza, despacio.
 
 —Perdí a alguien esta noche. En la ciudad. La única persona que... —se le quebró, no terminó—. No sé dónde está. No sé si está viva.
 
-—Entonces te quedas —dijo Magnus, y no fue una oferta, fue una de esas cosas que Magnus decía y que se volvían ciertas porque las decía él—. Con nosotros. Hasta que sepas adónde ir, o hasta que encuentres a quien has perdido. El Barro no deja tirado a nadie que haya sangrado por él, y tú has sangrado más que la mayoría. —se levantó, le tendió la mano para ayudarlo a levantarse—. ¿Cómo te llamas?
+Y entonces, como si nombrar lo perdido le hubiera abierto la lista entera de todo lo que la noche le había quitado, a Seth se le encendió de golpe otra cosa en la cara —algo entre la esperanza y el pánico— y se puso en pie de un salto, tambaleándose, con las heridas recién vendadas tirándole.
+
+—Turpín —dijo—. Mi caballo. Lo dejé en un establo, al entrar, del lado de acá del río, antes de que... —ya se iba, ya daba un paso hacia las calles del arrabal, hacia el caos, con la cabeza en una sola cosa—. Tengo que ir a por él. Si sigue ahí, si no se ha espantado con el fuego, le aterra el fuego, tengo que...
+
+Magnus lo agarró del brazo. Firme, sin brusquedad, pero sin soltar.
+
+—Quieto. —Seth tiró, Magnus no cedió—. Chico. Quieto. Mírame. —esperó a que Seth lo mirara—. No vas a ir ahora. Estás abierto por tres sitios, te acaban de coser, y ahí fuera todavía hay patrullas de las casas cazando rezagados. Si sales ahora, no salvas a tu caballo: te mueres tú, y entonces ni tú ni él. —aflojó la mano, pero no del todo—. ¿Un establo de este lado, dices? De este lado está el Barro ahora. Mandaré a alguien que conozca las cuadras. Si tu caballo está vivo, lo encontramos y te lo traen. Tienes mi palabra, y mi palabra en el Barro vale. Pero tú no te mueves de aquí hasta que puedas andar sin dejar un reguero.
+
+Seth lo miró, con los ojos llenos, debatiéndose entre el instinto de ir y la razón de un hombre que acababa de conocer. Y cedió —se dejó caer otra vez, agotado, vencido por el cuerpo más que por el argumento—, pero murmuró, con una terquedad de crío:
+
+—Se llama Turpín. Es pardo, con una estrella blanca. Y es un poco torpe. Díselo a quien mandes: que es torpe, que no se asuste si tropieza, que no es mañoso, es que es torpe. —y se le quebró otra vez la voz, porque hablar de lo torpe que era su caballo era lo más cerca que podía estar, en aquel momento, de hablar de la mujer que le había puesto aquel caballo entre las piernas y le había enseñado a montarlo.
+
+Magnus no entendió del todo por qué al chico se le rompía la voz por un caballo torpe. Pero entendió lo que importaba: que aquel crío se aferraba a un animal como se aferra uno a lo último que le queda de una vida que acaba de perder, y que quitarle eso sería una crueldad que no hacía falta. Así que no se rió, ni le quitó importancia. Asintió, serio, como si recoger un caballo torpe fuera asunto de Estado.
+
+—Pardo, estrella blanca, torpe —repitió—. Lo encontraremos. —y, más bajo, casi para sí—: en el Barro sabemos lo que es aferrarse a poco. —después le tendió otra vez la mano—. Pero primero come y duerme. Turpín te va a necesitar entero, y tú a él. ¿Cómo te llamas?
 
 El chico miró la mano tendida. Después la tomó.
 
