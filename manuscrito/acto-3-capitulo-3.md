@@ -311,4 +311,32 @@ El chico miró la mano tendida. Después la tomó.
 
 Y el chico de la ceniza se dejó llevar hacia las hogueras del arrabal, donde el Barro, al otro lado de un muro de piedra que no estaba allí la noche anterior, repartía por fin el pan que había ido a buscar; y comió con ellos, entre desconocidos que le dejaban sitio, que le acercaban lo mejor, que lo miraban como se mira al que ha hecho algo que no tiene explicación. Con las manos todavía grises. Con el corazón todavía partido por una soldado perdida en una ciudad en llamas. Sin entender nada de lo que le había pasado aquella noche —ni la ceniza, ni el santo, ni la guerra en la que acababa de meterse sin elegirla—, mirándose las manos a la luz de las hogueras cada poco, como quien se asoma a un pozo del que no sabe lo hondo que es.
 
-Fuera, sobre Adoral, salió el sol. Alumbró un río partido por un muro nuevo, una ribera sembrada de muertos de los dos bandos, un arrabal que comía y una ciudad alta que se preguntaba, por primera vez con miedo de verdad, qué era exactamente lo que se le había despertado al otro lado del agua.
+---
+
+Magnus no comió. Los líderes no comen las noches de victoria; las noches de victoria los líderes cuentan.
+
+Se apartó de las hogueras, al pie del muro nuevo, con la cabeza ya en la cuenta de siempre, y Corm lo encontró allí, como lo encontraba siempre, porque Corm tenía el don de aparecer justo cuando a Magnus se le empezaba a torcer el gesto.
+
+—Lo hemos conseguido —dijo Corm, y no era del todo una pregunta.
+
+—Hemos conseguido comer este invierno —dijo Magnus—. No es lo mismo. —miró el grano que se repartía, la gente, las hogueras, y después, más allá, el muro, y más allá del muro la ciudad entera erizada contra ellos—. Cuenta conmigo, Corm. Tres casas. La Corte Dorada. El ejército de un reino. Y nosotros, un arrabal con un muro, cuatro hechiceros que se mueren cada vez que hacen algo, y grano para unos meses. —negó despacio—. Esta noche los hemos hecho sangrar. Me ha gustado hacerlos sangrar, no te voy a mentir. Pero hacer sangrar a un gigante no es matarlo. Es enseñarle dónde estás. Mañana se levantan, se lamen la herida, y vienen con todo, y el muro aguantará una vez, dos, y a la tercera ya no. —se pasó la mano por la cara, agotado—. No ganamos esta guerra desde dentro de un arrabal, por muchos muros que levante. No nos llega. Nunca nos ha llegado.
+
+Corm lo dejó terminar. Y después dijo, despacio, con el acento que se le espesaba cuando hablaba de lejos —un acento que Magnus llevaba meses oyéndole sin pararse a pensar de dónde venía—:
+
+—Entonces habrá que buscar lo que nos llegue en otra parte. —miró hacia el sur, hacia donde la ciudad daba la espalda al mar, hacia el agua que ninguno de los dos veía desde allí pero que los dos sabían que estaba—. Yo no soy de aquí, Magnus. Eso lo sabes. Y de donde yo vengo, al otro lado del agua, hay gente que no le teme a Adoral, porque ya la quemó una vez. Gente que vende su acero al que paga, o al que les cae bien, o al que les trae una buena pelea. —se encogió de hombros—. No son buena gente. Son la peor gente que vas a conocer. Pero tienen barcos, y tienen hombres, y odian a este reino casi tanto como tú.
+
+Magnus lo miró un buen rato. No dijo que sí. No dijo que no. Pero algo se le había encendido detrás de los ojos, la cosa fría que se le encendía cuando una idea imposible empezaba a parecerle, de pronto, solo muy difícil; y Corm lo conocía lo bastante para saber que acababa de plantar una semilla que ya no iba a poder arrancar.
+
+—Duerme —dijo Magnus al fin—. Mañana me cuentas más de esa gente tuya del otro lado del agua.
+
+Y no dijo más, y Corm no insistió, porque las dos cosas más peligrosas del mundo —una guerra que no se puede ganar y un hombre que no acepta perderla— acababan de encontrarse, de madrugada, al pie de un muro, y las cosas así es mejor dejarlas crecer en silencio.
+
+---
+
+Fuera, sobre Adoral, salió el sol.
+
+Alumbró un río partido por un muro que no estaba allí el día antes. Una ribera sembrada de muertos de los dos bandos, que nadie había empezado a recoger. Un arrabal donde subía, por primera vez en meses, el humo de la gente cocinando. Y una ciudad alta, al otro lado del agua, con las ventanas enteras y los canalones sin gotear y el pan oliendo por las calles como siempre, que miraba hacia el sur —hacia el muro, hacia el humo del Barro, hacia lo que fuera que se le había despertado al otro lado— con un miedo que no había sentido en veinte años.
+
+Al pie del muro, un hombre de las manos marcadas seguía despierto, mirando en la dirección en que quedaba un mar que desde allí no se veía.
+
+El Barro había comido. Y eso, que la noche antes habría parecido un milagro, a Magnus ya le sabía a poco, porque un hombre que ha hecho sangrar a un gigante duerme mal el resto de su vida: sabe que el gigante también duerme mal, y que se despierta antes.
