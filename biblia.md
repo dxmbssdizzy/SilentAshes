@@ -62,7 +62,7 @@ El tema no exige que el amor sea falso ni que los personajes sean incapaces de a
 
 ### Tono y progresión de género — DIRECCIÓN PREFERIDA
 
-Escalada tardía con transformación de género en los actos IV y V: las primeras partes priorizan fantasía oscura, política, aventura y guerra; la aparición formal del Clérigo desplaza la narración hacia el horror y el misterio metafísico. El cambio de tono debe sentirse preparado por consecuencias materiales visibles, no depender solo de rumores.
+Escalada tardía con transformación de género en los Actos III y IV (estructura v0.12 de 4 actos): las primeras partes (Actos I–II) priorizan fantasía oscura, política, aventura y guerra; la aparición formal del Clérigo (fin del Acto III) desplaza la narración hacia el horror y el misterio metafísico. El cambio de tono debe sentirse preparado por consecuencias materiales visibles, no depender solo de rumores.
 
 ### Estética: GRIMDARK + HOPEPUNK — CANON (v0.11)
 
@@ -429,7 +429,7 @@ Seth es genuinamente, incluso de forma imprudente, bondadoso: «demasiado blando
 7. **Captura.** Tras la victoria, élites ligadas a un culto lo capturan.
 8. **Experimentación.** Magia oscura. Contribuye al nacimiento del Clérigo de la Ceniza.
 9. **Desaparición.** Nadie sabe qué le ocurrió; se observan sus consecuencias.
-10. **Aparición del Clérigo** (acto IV).
+10. **Aparición del Clérigo** (fin del Acto III, estructura v0.12 de 4 actos).
 
 ### Turpín, el caballo de Seth — CANON (v0.10)
 
@@ -830,7 +830,7 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 - **Conexión (deliberadamente sin cerrar) con los Vigilantes:** encaja con la teoría de §14 de que los Vigilantes podrían ser «manifestaciones mal interpretadas» — entidades que la creencia o el trauma humano **solidificaron** a lo largo de los ciclos. No se confirma.
 - **Semilla del villano post-guerra civil — DIRECCIÓN PREFERIDA:** tras el fin de la guerra civil se introducirá un **villano nacido de este principio** — algo creado por la fe/el miedo/el dolor colectivo de un mundo roto por la guerra. *Nota de coherencia:* debe distinguirse del **Clérigo** (que es la transformación de Seth): el Clérigo es el antagonista de *la caída de Seth*; este villano es una amenaza **de otra naturaleza** (entidad engendrada por la creencia), que entra en escena más tarde. Relación entre ambos: PREGUNTA ABIERTA.
 
-> **NOTA ESTRUCTURAL (v0.7) — la obra crecerá más allá de 5 actos.** El autor prevé que *Silent Ashes* supere los **5 actos** originales: entre el inicio de la guerra civil (final del Acto I) y su clímax mediará un **salto temporal considerable** y más capítulos de los previstos. El **arco guerrero-santo de Hope** (bendición, dolor cargado, milagro del campo de batalla) y el **villano creado por la fe** son material de esa fase tardía («casi el clímax de la guerra»). **La macroestructura de §16 (5×3) queda BAJO REVISIÓN**; no se reestructura todavía: el Acto I (Caps. 1–3) no se ve afectado y se sigue escribiendo. El número real de actos se fijará al diseñar en detalle el Acto II/III.
+> **NOTA ESTRUCTURAL (SUPERADA — ver §16 v0.12).** Versiones viejas hablaron de 5 actos y luego de ~10 actos y de un «salto temporal considerable»/«periodo de paz». **Todo eso queda OBSOLETO.** La estructura vigente es de **4 ACTOS** (§16 v0.12), y **NO hay periodo de paz** (de la coronación de Seth a su captura casi sin respiro). El arco guerrero-santo de Hope y el villano creado por la fe (Idea del Mal) siguen siendo material válido, remapeados: la Idea del Mal y el Clérigo son el **Acto III nuevo**; la resolución, el **Acto IV**.
 
 ---
 
@@ -868,26 +868,36 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 
 ---
 
-## 16. Estructura macro — REESTRUCTURADA A 10 ACTOS (v0.11)
+## 16. Estructura macro — REESTRUCTURADA A 4 ACTOS (v0.12 — VIGENTE)
 
-> **NUEVA MACROESTRUCTURA (v0.11): la obra tiene ~10 ACTOS.** La vieja estructura de 5 actos × 3 capítulos queda **obsoleta** como mapa completo (se conserva abajo solo como referencia histórica de hitos). Escala objetivo revisada: ~10 actos × ~3 caps. × ~20k ≈ **~600.000 palabras** (alta fantasía de gran extensión; magnitud asumida conscientemente — vigilar ritmo, nº de POV por capítulo y no inflar).
+> **MACROESTRUCTURA VIGENTE (v0.12): la obra tiene 4 ACTOS/PARTES grandes.** Reemplaza a las versiones anteriores (5 actos, luego 10 actos), que quedan **OBSOLETAS**. El contenido de hitos de abajo sigue siendo válido; solo cambia **cómo se agrupan en actos**.
 >
-> **Anclas fijadas (v0.11):**
-> - **Acto I:** introducción coral; cierra con magnicidio + Mildraugh + fuga de Magnus. *(NO cambia; escrito.)*
-> - **Acto II:** maduración y convergencia hacia Adoral (sin gran batalla). *(En escritura.)*
-> - **Acto III:** **arranca con el asalto fallido al Barro** (evento-prisma que reparte a todos en grupos) y despliega la guerra civil.
-> - **Actos III → V:** la guerra civil. Las cinco piezas (Aura, Hope, Jerah+casas menores, piratas, + la ceniza de Seth) van cayendo en su sitio.
-> - **Final del Acto V:** **asalto final / liberación de Adoral**, exitoso. **Muere Magnus** y transfiere el «Barro» a Seth (Rey del Barro). Fin de la guerra civil.
-> - **Actos VI → X:** segunda mitad. **Salto temporal considerable.** Aquí flotan (sin numeración fija todavía) los hitos tardíos: captura y experimentación de Seth → **Clérigo**; arco guerrero-santo de **Hope** (bendición, dolor cargado, milagro, «Santa Hope»); **villano creado por la fe** (§14); la amenaza «unidos por el miedo» (§15); tragedia final y **reinicio**.
+> ⚠️ **AVISO DE NUMERACIÓN (leer siempre antes de trabajar):** existe un desfase entre la **numeración de REDACCIÓN** (los archivos ya escritos: `acto-1-*`, `acto-2-*`, `acto-3-*`) y la **numeración NARRATIVA nueva (v0.12)**. Los archivos NO se renombran (riesgo alto); la estructura de 4 actos es el mapa de publicación. Equivalencia:
+> - **ACTO I nuevo** = Actos I + II + III de redacción (origen → convergencia → **Guerra del Grano**). *(Todo escrito.)*
+> - **ACTO II nuevo** = el viaje al viejo continente → toda la guerra civil → captura de Seth. *(Planeado; aún sin redactar.)*
+> - **ACTO III nuevo** = experimentación/caída de Seth + la Idea del Mal → aparición del Clérigo. *(Planeado.)*
+> - **ACTO IV nuevo (final)** = resolución del libro (el Clérigo, la batalla final, la ceniza, el reinicio). *(Planeado.)*
 >
-> **Las cinco piezas que vuelven exitoso el asalto final (Acto V) — CANON (v0.11):**
+> ### Los 4 actos (v0.12):
+>
+> **ACTO I — El origen y la Guerra del Grano.** *(ESCRITO.)* El mundo y los cinco; la ruptura (Mildraugh + magnicidio + fuga de Magnus); la convergencia a Adoral; la **Guerra del Grano** (el Barro saquea el grano de Aurelvar, despierta la guerra abierta, Seth despierta la ceniza, Magnus alza el muro, primera victoria del Barro).
+>
+> **ACTO II — El viejo continente y la guerra civil.** Desde el **viaje al viejo continente** (Seth+Magnus+Corm; Jerah al mando del Barro; los hermanos Harkon y Vortan; las Islas de las Sombras; «el que domó el sol»; Magnus pierde el rostro de su padre) → vuelta con las tropas piratas → **toda la guerra civil**: Aldair/Estado militar, Aura filtrando, **el casamiento de Aura con Sherly (Belcaro/Veldris) y el suicidio de Sherly**, el clímax (ejecución de Aura → carta → sismo → **muerte de Magnus** → explosión de las alcantarillas → **Seth la contiene (pierde brazo y pierna)** → duelo por Adoral → Hope lo cura/consagra Santa → Seth perdona a Aldair → **coronación: Rey del Barro**). **CIERRA con la CAPTURA/SECUESTRO de Seth** por el culto (§15). **NO hay periodo de paz** (eliminado): de la coronación a la captura casi sin respiro.
+>
+> **ACTO III — La experimentación, la Idea del Mal y el Clérigo.** Dos líneas **simultáneas**: (1) **Seth secuestrado** → experimentación/tortura del culto → transformación (§8); durante ella, Seth **ve a Eloy en una realidad alterna**. (2) **Eloy** deshila la magia en la Ciudadela, combate la **Idea del Mal** (§14, entidad del dolor/miedo colectivo), y en **su viaje a la otra dimensión** (recurso «Jayce», guiado por el Vidente que se sacrifica) **descubre que Seth es el Clérigo de la Ceniza**. La amistad Seth↔Eloy se teje así, **a distancia, por visiones cruzadas entre realidades** (no en convivencia). Culmina con la **aparición del Clérigo** (derrotada/comprendida la Idea del Mal → entra el horror verdadero).
+>
+> **ACTO IV — La resolución.** El cierre del libro: el Clérigo de la Ceniza, la batalla final (Eloy + Iliana + Vortan lideran; Harkon del lado del Clérigo), Hope (la Santa) frente al Clérigo, la ceniza, el **reinicio/ciclo**. (Final NO cerrado — ver abajo.)
+>
+> **El culto / la Idea del Mal:** el mismo culto infiltrado en las casas (§15) que **secuestra a Seth** al final del Acto II es el ligado a la **Idea del Mal** del Acto III.
+>
+> **Las piezas que vuelven exitoso el clímax de la guerra civil (Acto II nuevo) — CANON:**
 > - **Aura:** información privilegiada que pone en jaque a la corona (y delata la infiltración → su ejecución).
-> - **Hope:** negocia con la Madre de los Caminos y **sana un batallón entero** a punto de caer, salvando el flanco que iba a desestabilizar el asalto (= su milagro de campo de batalla / consagración como Santa).
-> - **Jerah + casas menores:** Jerah las convierte con el argumento «la sangre de Darius vive en la revolución»; aparecen como refuerzos.
-> - **Hermanos piratas:** aportan las **tropas** que el Barro vulnerable no tiene.
+> - **Hope:** sana un batallón a punto de caer, salvando el flanco (milagro de campo = consagración como Santa).
+> - **Jerah + casas menores / pueblos menores:** refuerzos («la sangre de Darius vive en la revolución»; el hambre levanta ejércitos, §5).
+> - **Hermanos piratas (Harkon y Vortan):** aportan las **tropas** que el Barro no tiene (conseguidas en el viaje del Acto II).
 > - **(Seth:** su ceniza, hilo propio.)
 >
-> **El Acto I (Caps. 1–3) NO cambia.** La redistribución fina de los Actos VI–X se diseñará cuando lleguemos; por ahora son brújula, no canon duro.
+> **El ACTO I nuevo (todo lo escrito) NO cambia.** La redistribución fina de los Actos III–IV nuevos se diseñará al llegar; por ahora son brújula. *(Nota: abajo, el contenido conserva etiquetas viejas tipo «Actos III–V» o «Actos VI–X»; entiéndanse remapeadas a esta estructura de 4.)*
 
 ### La Guerra del Grano (clímax de la guerra civil, Actos III–V) — CANON (v0.11)
 
