@@ -880,7 +880,10 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 >
 > ### Los 4 actos (v0.12):
 >
-> **ACTO I — El origen y la Guerra del Grano.** *(ESCRITO.)* El mundo y los cinco; la ruptura (Mildraugh + magnicidio + fuga de Magnus); la convergencia a Adoral; la **Guerra del Grano** (el Barro saquea el grano de Aurelvar, despierta la guerra abierta, Seth despierta la ceniza, Magnus alza el muro, primera victoria del Barro).
+> **ACTO I — El origen y la Guerra del Grano.** *(ESCRITO.)* El mundo y los cinco; la ruptura (Mildraugh + magnicidio + fuga de Magnus); la convergencia a Adoral; la **Guerra del Grano** (el Barro saquea el grano de Aurelvar, despierta la guerra abierta, Seth despierta la ceniza, Magnus alza el muro, primera victoria del Barro). **= 3 capítulos (agrupación 3-3-3 de los 9 bloques de redacción):**
+>   - **Cap. 1 — «Cenizas y coronas»:** el origen (los 3 bloques del Acto I de redacción).
+>   - **Cap. 2 — «El hambre que enseña»:** los caminos a Adoral / cerco / convergencia (los 3 bloques del Acto II de redacción). *(El título interno «Todos los caminos llevan a Adoral» queda como sección dentro de este capítulo.)*
+>   - **Cap. 3 — «Hasta que el cuerpo aguante»:** la Guerra del Grano (los 3 bloques del Acto III de redacción).
 >
 > **ACTO II — El viejo continente y la guerra civil.** Desde el **viaje al viejo continente** (Seth+Magnus+Corm; Jerah al mando del Barro; los hermanos Harkon y Vortan; las Islas de las Sombras; «el que domó el sol»; Magnus pierde el rostro de su padre) → vuelta con las tropas piratas → **toda la guerra civil**: Aldair/Estado militar, Aura filtrando, **el casamiento de Aura con Sherly (Belcaro/Veldris) y el suicidio de Sherly**, el clímax (ejecución de Aura → carta → sismo → **muerte de Magnus** → explosión de las alcantarillas → **Seth la contiene (pierde brazo y pierna)** → duelo por Adoral → Hope lo cura/consagra Santa → Seth perdona a Aldair → **coronación: Rey del Barro**). **CIERRA con la CAPTURA/SECUESTRO de Seth** por el culto (§15). **NO hay periodo de paz** (eliminado): de la coronación a la captura casi sin respiro.
 >
