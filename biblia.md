@@ -1224,6 +1224,7 @@ Reglas de prioridad al retomar el proyecto:
 | **4 nov 2026 (v0.10)** | **Piratas del viejo continente (ref. hermanos tipo Harald/Halfdan):** saqueadores/mercenarios, resaca de la Guerra del Estrecho. **Magnus los recluta para derrocar a las casas.** POV de dos hermanos caudillos = DIRECCIÓN PREFERIDA para más adelante; en el Cap. 1 solo se **siembra** su existencia. | **§5 bis (nueva sección).** |
 | **4 nov 2026 (v0.10)** | **El culto infiltrado en las grandes casas:** ya está dentro (consejeros, alquimistas, etc.) sin que las casas lo sepan; ellas creen usarlo y las usa a ellas. Es lo que hace posible la **captura de Seth** tras la liberación (la estructura que la victoria no desmanteló). Semilla plantada desde el Acto II. Relación con los Hijos de la Horca = PREGUNTA ABIERTA. | **§15 (nueva subsección «El culto infiltrado»).** |
 | **4 nov 2026 (v0.10)** | **Amenaza «unidos por el miedo» (ref. Halo):** cuando la guerra civil esté enconada, irrumpe una amenaza de otra escala que fuerza a cooperar a los enemigos. **Identidad PREGUNTA ABIERTA:** el propio Seth→Mago del Cataclismo **o** el villano creado por la fe (§14), o ambos fundidos/escalonados. | **§15 (nueva subsección «La amenaza mayor»).** |
+| **4 nov 2026 (v0.13)** | **La profecía del VARÛNK — el rey que no arde:** una **sola** profecía en toda la obra (texto fijo e idéntico en todos los reinos; el viejo continente añade una coletilla de boca en boca). Habla **de Seth** (secreto de autor, nunca enunciado); la ambigüedad vive en las **citas de personajes** que la malinterpretan (cero narrador). Señuelos/conejillos de indias: Magnus, el hijo de Aura, Harkon. | **§23 (nueva sección); A91.** |
 
 ---
 
@@ -1236,3 +1237,49 @@ Seth puede empezar queriendo salvar a todos y terminar convencido de que el fin 
 La historia será más fuerte si ninguno de estos caminos cancela a los demás: la política sigue siendo política, la ciencia no resuelve el sentido de la existencia, la fe no garantiza la verdad y el amor no convierte una atrocidad en justicia.
 
 > **RECORDATORIO DE TRABAJO.** Todo lo que no esté marcado como CANON CONFIRMADO permanece abierto a revisión. Esta biblia es un mapa para seguir creando, no una jaula para la historia.
+
+---
+
+## 23. La profecía del VARÛNK — el rey que no arde — CANON (v0.13)
+
+> **Una sola profecía en toda la obra.** No hay profecías rivales ni versiones por reino con textos distintos. El texto es **uno, fijo, idéntico** en Ciudadela, Veldris, Adoral y el Barro: lo recitan igual. La ambigüedad **no vive en el texto** —vive en las **bocas de los personajes**, en lo poco que cada uno entiende y en a quién cada uno decide que señala. **El narrador nunca la explica.** Solo hay citas: gente creyendo que habla de otro.
+
+### El texto (CANON — literal, no reescribir)
+
+> «Vendrá un rey que el fuego no toque, y bajo su mano las islas y la tierra firme serán una sola, pues unificará las naciones bajo una sola nube. Dichosa la casa que lo engendre; dichosa la sangre que lo lleve; desafortunado quien lo enfrente.»
+
+### La coletilla del viejo continente (CANON — añadido de boca en boca)
+
+> El viejo continente comparte la profecía principal (la misma de arriba) pero le **añade**, de boca en boca, una segunda parte que los demás reinos no conocen:
+>
+> «Cuando el mar se trague el sol y no lo devuelva, vendrá el que se lo arranque de vuelta a la oscuridad. Seguidlo, porque adonde él vaya, vuelve la luz; y temedlo, porque la luz que trae no es la que se fue ni la que será.»
+
+### De quién habla de verdad — CANON (secreto de autor, nunca enunciado en el texto)
+
+- **Es de Seth.** La profecía del VARÛNK apunta a Seth y a nadie más. Lo cumple todo: el fuego no lo toca (literal — §8, Turpín; §13), unificará las naciones (Rey del Barro → «El que domó el sol», A86), trae de vuelta el sol del viejo continente (A86), y la coletilla del viejo continente —«la luz que trae no es la que se fue ni la que será»— es su caída (Seth → Mago del Cataclismo) y el ciclo (§14) escritos sin spoiler.
+- **El lector no debe saberlo pronto.** Se revela por acumulación de hechos, no por boca de nadie. Ningún personaje dentro de la historia lo entiende completo (ni Seth). Regla del don-bucle (A90): Seth nunca comprende; el Mago del Cataclismo destapa al final.
+
+### Los conejillos de indias — CANON (la trampa)
+
+> La gracia *ice and fire*: la profecía está escrita de forma que **varios personajes puedan creer que habla de ellos** (o que otros lo crean por ellos). Cada uno cumple **algún** verso, ninguno los cumple **todos**. Mueren, se arruinan o se condenan apostando por el candidato equivocado.
+
+- **Magnus** — *«Dichosa la casa que lo engendre; dichosa la sangre que lo lleve.»* Sangre real de Darius (bastardo), lidera sin corona, incendia el viejo orden. Candidato perfecto para quien busque sangre legítima. No cumple «el fuego no lo toca» (la runa lo quema por dentro — §9).
+- **El hijo de Aura** (nasciturus, A83) — el candidato que **Veldris querría**: sangre que une casas (Aurelvar + Belcaro), «la casa que lo engendre». Nace de la jugada dinástica misma. Señuelo perfecto para la lectura de Veldris, que solo quiere un rey de sangre.
+- **Harkon** (A87) — si se corona a sí mismo en el viejo continente, «un rey que el fuego no toque» le cuadra al que no teme nada; «unificar bajo una sola nube» cuadra al conquistador. El «Euron» que se cree el elegido y se alía con el Mago del Cataclismo sin saber que sirve al verdadero VARÛNK.
+- **Otros señuelos posibles** (abiertos): Iliana (la que acaba al mando de la institución que la excluyó), el alquimista-anomalía de Aurelvar (§5). Dejar abierto quién más muerde el cebo.
+
+### Las citas (así se USA en el texto — ejemplos de registro, no canon literal)
+
+> Modelo de cómo aparece la profecía en la novela: **nunca el narrador, siempre personajes**, y siempre señalando mal o a medias. Afinar en redacción.
+
+- Un maestre de Veldris, sobre el hijo de Aura: *«Sangre de dos casas bajo un mismo techo. Si el verso no habla de este niño, no habla de nadie.»*
+- Un capitán de la Corte Dorada, con desprecio, sobre Magnus: *«Un bastardo que quema establos y a eso lo llaman "la sangre que lo lleve". Cualquiera es rey si se le reza bastante.»*
+- Harkon, para sí: *«Las naciones bajo una nube. Mi nube.»*
+- Alguien del Barro, mirando a Seth sin reconocer el verso que tiene delante: *«Dicen que viene un rey al que el fuego no toca. Yo solo vi a un crío apagarle el miedo a un caballo.»* *(La única cita que acierta sin saber que acierta.)*
+
+### Reglas de oficio para la profecía (CANON)
+
+1. **Texto intocable.** Los dos bloques de arriba no se reescriben ni se parafrasean en el manuscrito; se citan literales.
+2. **Cero narrador.** Prohibido que la voz narrativa diga de quién habla, por qué, o qué significa. Solo personajes interpretándola, siempre con comprensión parcial o errónea.
+3. **Sin elemento-muleta.** No apoyarse en «ceniza» como pista de la profecía ni repetir la fórmula del fuego fuera del verso. La única mención del fuego es la del texto literal.
+4. **Ambigüedad activa.** Cada vez que un personaje la cite, que sea para señalar a un candidato distinto. El lector arma la verdad por descarte, con el tiempo.
