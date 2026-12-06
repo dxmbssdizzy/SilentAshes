@@ -62,7 +62,7 @@ El tema no exige que el amor sea falso ni que los personajes sean incapaces de a
 
 ### Tono y progresión de género — DIRECCIÓN PREFERIDA
 
-Escalada tardía con transformación de género en los Actos III y IV (estructura v0.12 de 4 actos): las primeras partes (Actos I–II) priorizan fantasía oscura, política, aventura y guerra; la aparición formal del Clérigo (fin del Acto III) desplaza la narración hacia el horror y el misterio metafísico. El cambio de tono debe sentirse preparado por consecuencias materiales visibles, no depender solo de rumores.
+Escalada tardía con transformación de género en los Actos III y IV (estructura v0.12 de 4 actos): las primeras partes (Actos I–II) priorizan fantasía oscura, política, aventura y guerra; la aparición formal del Mago del Cataclismo (fin del Acto III) desplaza la narración hacia el horror y el misterio metafísico. El cambio de tono debe sentirse preparado por consecuencias materiales visibles, no depender solo de rumores.
 
 ### Estética: GRIMDARK + HOPEPUNK — CANON (v0.11)
 
@@ -160,7 +160,7 @@ Ejecutar un hechizo **consume aquello que el mago comprende.** No borra recuerdo
 | Hechizo de guerra / escala masiva | **Las razones.** Los principios se vuelven reflejos sin fundamento: se conserva el impulso, se pierde el juicio que lo frenaba. | Seth: ver §8. |
 
 **Por qué este sistema sostiene todo el libro:**
-- **Es la tesis encarnada.** Seth usa la ceniza para «salvar a todos»; cada uso le borra las razones morales que lo hacían bueno, hasta que solo queda el impulso de salvar, sin el juicio moral. **El Clérigo de la Ceniza = Seth que ha olvidado por qué le importaba la gente, pero no que debe “salvarla”.** Atrocidades en nombre de un amor cuyo origen ya no recuerda.
+- **Es la tesis encarnada.** Seth usa la ceniza para «salvar a todos»; cada uso le borra las razones morales que lo hacían bueno, hasta que solo queda el impulso de salvar, sin el juicio moral. **El Mago del Cataclismo = Seth que ha olvidado por qué le importaba la gente, pero no que debe “salvarla”.** Atrocidades en nombre de un amor cuyo origen ya no recuerda.
 - **Conecta con el olvido y los ciclos.** El «olvido» colectivo del mundo (§14) y el precio de la magia son **la misma fuerza a dos escalas** — personal y civilizatoria. *(DIRECCIÓN PREFERIDA: la ceniza es lo que queda cuando algo se comprende hasta consumirse.)*
 - **La magia no es escalera de poder.** Cada uso te hace **menos de lo que eras**. Nadie «sube de nivel»; se vacía.
 
@@ -376,10 +376,10 @@ Partida/secta que opera en los caminos y pueblos del interior. **No son mercenar
 
 | Protagonista(s) | Dimensión que revelan | Función dramática |
 |---|---|---|
-| **Seth** (+ Iliana) | Política, guerra, fuerza militar, desigualdad, estructura social. | La trayectoria hacia el Clérigo y las consecuencias de la liberación de Adoral. |
+| **Seth** (+ Iliana) | Política, guerra, fuerza militar, desigualdad, estructura social. | La trayectoria hacia el Mago del Cataclismo y las consecuencias de la liberación de Adoral. |
 | **Magnus** | Poder, legitimidad, cárcel, origen; la chispa política del Barro. | Enciende el conflicto; su muerte transfiere a Seth el encargo de liberar Adoral. |
-| **Hope** | Religión, fe, sentido, comunidad, autoridad espiritual. | Crisis de fe que desemboca en una decisión trágica respecto al Clérigo. |
-| **Eloy** | Ciencia, investigación, magia, descubrimiento de la ceniza. | Descubre el peligro, sospecha de Seth, organiza la resistencia al Clérigo. |
+| **Hope** | Religión, fe, sentido, comunidad, autoridad espiritual. | Crisis de fe que desemboca en una decisión trágica respecto al Mago del Cataclismo. |
+| **Eloy** | Ciencia, investigación, magia, descubrimiento de la ceniza. | Descubre el peligro, sospecha de Seth, organiza la resistencia al Mago del Cataclismo. |
 
 La ceniza conecta las dimensiones: objeto de investigación para Eloy, amenaza social, problema religioso para Hope, herramienta/transformación para Seth; Iliana afronta sus consecuencias políticas y militares; Magnus es la mecha política que pone todo en marcha.
 
@@ -388,14 +388,14 @@ La ceniza conecta las dimensiones: objeto de investigación para Eloy, amenaza s
 - Cinco protagonistas con historias inicialmente separadas: Seth, Iliana, Hope, Eloy, Magnus.
 - **Hope y Eloy ya se conocen y son amigos antes del primer acto** (viven en **Mildraugh**, pueblo minero invernal; Eloy es aprendiz del maestre Gareth, Hope vive en el convento).
 - Hope y Eloy deben estar juntos en Adoral cuando empiece el asalto a la ciudad.
-- Hope conoce al Seth bueno antes de la transformación; no debe conocerlo solo como Clérigo.
+- Hope conoce al Seth bueno antes de la transformación; no debe conocerlo solo como el Mago del Cataclismo.
 - El momento exacto en que los cinco convergen debe fijarse en la escaleta.
 
 > **ACTUALIZACIÓN.** En v0.1 el encuentro Hope–Eloy se situaba en el acto II; queda desplazado: ya son amigos antes del acto I. El manuscrito lo confirma (capítulos «Eloy» y «Hope»).
 
 ---
 
-## 8. Seth: del bondadoso al Clérigo de la Ceniza
+## 8. Seth: del bondadoso al Mago del Cataclismo
 
 ### Núcleo
 
@@ -427,15 +427,15 @@ Seth es genuinamente, incluso de forma imprudente, bondadoso: «demasiado blando
 5. **El encargo de Magnus.** *(NUEVO.)* El Príncipe del Barro, antes de morir, le encarga liberar Adoral. De ahí el título **Rey del Barro**.
 6. **Rey del Barro.** Protector del pueblo marginado; el título nace como burla oligárquica y se reclama como símbolo de pertenencia.
 7. **Captura.** Tras la victoria, élites ligadas a un culto lo capturan.
-8. **Experimentación.** Magia oscura. Contribuye al nacimiento del Clérigo de la Ceniza.
+8. **Experimentación.** Magia oscura. Contribuye al nacimiento del Mago del Cataclismo.
 9. **Desaparición.** Nadie sabe qué le ocurrió; se observan sus consecuencias.
-10. **Aparición del Clérigo** (fin del Acto III, estructura v0.12 de 4 actos).
+10. **Aparición del Mago del Cataclismo** (fin del Acto III, estructura v0.12 de 4 actos).
 
 ### Turpín, el caballo de Seth — CANON (v0.10)
 
 - En Mildraugh arrasado (Acto II, Cap. 1), Seth consigue su montura: un caballo grande y oscuro, superviviente del fuego pero **aterrado por él**. Iliana lo intenta montar primero y el animal la tira (lo da por «roto de la cabeza»); **Seth comprende que solo teme al fuego**, apaga/aparta las brasas a su alrededor y entonces el caballo lo acepta. Lo monta sin que nadie le enseñe (su cuerpo recuerda — §8 amnesia).
 - **El nombre:** el caballo trastabilla, torpe, y a Seth se le escapa: *«Eres un poco torpe… Turpín.»* Así lo bautiza. **Turpín.**
-- **Pago futuro — DIRECCIÓN PREFERIDA:** cuando Turpín muera, Seth —ya coronado **Rey del Barro**— **levantará / fundará la ciudad de Turpín** en su honor. Semilla de largo recorrido (una ciudad del Barro con nombre de caballo muerto: la ternura del Rey del Barro antes de la caída; candidata a objeto-eco con el Clérigo). Momento y circunstancias de la muerte de Turpín: PREGUNTA ABIERTA.
+- **Pago futuro — DIRECCIÓN PREFERIDA:** cuando Turpín muera, Seth —ya coronado **Rey del Barro**— **levantará / fundará la ciudad de Turpín** en su honor. Semilla de largo recorrido (una ciudad del Barro con nombre de caballo muerto: la ternura del Rey del Barro antes de la caída; candidata a objeto-eco con el Mago del Cataclismo). Momento y circunstancias de la muerte de Turpín: PREGUNTA ABIERTA.
 
 ### Rey del Barro: origen del título — CANON CONFIRMADO (reformulado)
 
@@ -445,7 +445,7 @@ Seth es genuinamente, incluso de forma imprudente, bondadoso: «demasiado blando
 
 ### El ascenso moral y la caída
 
-Seth no se convierte en el Clérigo solo por sufrir. La tortura y la magia oscura son causas decisivas, pero también lo son sus decisiones. Puede seguir creyendo que protege a la gente y, aun así, cometer atrocidades en su nombre. No se absuelve diciendo «sufrí».
+Seth no se convierte en el Mago del Cataclismo solo por sufrir. La tortura y la magia oscura son causas decisivas, pero también lo son sus decisiones. Puede seguir creyendo que protege a la gente y, aun así, cometer atrocidades en su nombre. No se absuelve diciendo «sufrí».
 
 > **CONTRADICCIÓN DRAMÁTICA A EXPLORAR.** Seth puede confundir el deseo de ayudar con la obligación de salvar a todos, y concluir que esa responsabilidad le da derecho a decidir por los demás. Línea interpretativa sugerida, no canon.
 
@@ -453,15 +453,15 @@ Seth no se convierte en el Clérigo solo por sufrir. La tortura y la magia oscur
 
 Recuperar recuerdos trata de descubrir quién era antes de la amnesia, no de comprender el ciclo ni a los Vigilantes. La recuperación de identidad no debe resolver pronto el misterio cósmico.
 
-### La tortura y la transformación en el Clérigo — DIRECCIÓN PREFERIDA (v0.10)
+### La tortura y la transformación en el Mago del Cataclismo — DIRECCIÓN PREFERIDA (v0.10)
 
 > Referencias de arco: **Veigar** (League of Legends) y **Shockwave / Senador Shockwave** (Transformers). Ambos empiezan siendo figuras altruistas, queridas o inofensivas, y una intervención externa sobre su mente los convierte en el monstruo que luego encarnan. Se usan como **cualidad de arco**, no como plantilla de sucesos.
 
-- **Qué se toma de Veigar:** un ser **curioso e inofensivo** al que el aislamiento y la exposición prolongada a una magia/poder que no comprende del todo le **deforman la identidad** hasta volverlo exactamente el villano que los demás proyectaban sobre él. Clave: *se convierte en el monstruo que el mundo ya esperaba que fuera.* Encaja con que las élites **necesiten** que el Clérigo exista (ver §15): no capturan a un monstruo, **fabrican** uno a partir de un buen chico.
+- **Qué se toma de Veigar:** un ser **curioso e inofensivo** al que el aislamiento y la exposición prolongada a una magia/poder que no comprende del todo le **deforman la identidad** hasta volverlo exactamente el villano que los demás proyectaban sobre él. Clave: *se convierte en el monstruo que el mundo ya esperaba que fuera.* Encaja con que las élites **necesiten** que el Mago del Cataclismo exista (ver §15): no capturan a un monstruo, **fabrican** uno a partir de un buen chico.
 - **Qué se toma de Shockwave:** un **idealista** (el Senador que quería reformar el sistema desde dentro) al que, tras capturarlo, le practican una **mutilación de lo que sentía** y sale convertido en lógica fría, sin la empatía que lo hacía él. Conserva capacidad e intención; pierde el afecto que las modulaba.
 - **Fusión con el sistema de magia ya canon (§4):** este arco **no requiere inventar un mecanismo nuevo** — ya existe. Usar magia **consume la comprensión**: las razones, el «porqué», el juicio moral; deja intacto y en bruto el impulso. La tortura/experimentación del culto (§15) **no es solo dolor**: es un procedimiento que fuerza a Seth a usar/canalizar la ceniza hasta **arrancarle, capa a capa, las razones por las que quería salvar a la gente**, dejándole amplificado el puro «debo salvarlos». El resultado es, a la vez, la lobotomía emocional de Shockwave y el monstruo-que-se-esperaba de Veigar, **hechos con la propia física mágica del libro**.
-- **El Clérigo, en una frase:** *Seth al que le han extirpado el porqué y le han dejado el deber.* Ama todavía —o cree amar—, pero ya no recuerda a quién ni por qué; solo le queda la certeza de que tiene que salvarlos a todos, y nada que le frene la mano.
-- **Salvaguarda temática (coherente con §8 y §20):** la tortura y la magia **explican** la caída, no la **absuelven**. El sufrimiento deforma; no borra la responsabilidad. El Clérigo debe seguir siendo legible como deformación de Seth, no como un ser ajeno que lo sustituye.
+- **El Mago del Cataclismo, en una frase:** *Seth al que le han extirpado el porqué y le han dejado el deber.* Ama todavía —o cree amar—, pero ya no recuerda a quién ni por qué; solo le queda la certeza de que tiene que salvarlos a todos, y nada que le frene la mano.
+- **Salvaguarda temática (coherente con §8 y §20):** la tortura y la magia **explican** la caída, no la **absuelven**. El sufrimiento deforma; no borra la responsabilidad. El Mago del Cataclismo debe seguir siendo legible como deformación de Seth, no como un ser ajeno que lo sustituye.
 - PREGUNTA ABIERTA: qué parte del proceso es magia, qué parte es tortura física y qué parte es manipulación/relato (que Seth *crea* que sigue siendo bueno); grado de conciencia que conserva de su yo anterior.
 
 ---
@@ -664,7 +664,7 @@ La fe puede ser hogar, comunidad, identidad, obediencia, memoria o modo de inter
   - Produce **el milagro del campo de batalla** (gran victoria) y su consagración como **Santa Hope de Mildraugh** (ver arco guerrero).
 - **El coste de la bendición — CANON CONFIRMADO (v0.7): Hope carga el dolor ajeno.** Cada persona que salva le transfiere **una fracción de su dolor**. El don se paga con la misma materia que produce: para salvar, Hope **absorbe el sufrimiento**. Con el don ya consolidado puede obrar cosas **abiertamente antinaturales** (mantener vivo a un empalado, calmar a un agonizante) — intervención mágica **evidente**, ya no ambigua.
 - **La progresión del arco (material del Acto III — ver nota estructural):** al volverse **conducto de la magia mística**, Hope va **ganando resistencia al dolor** hasta un punto en que **ya no se sabe si se acostumbró o si simplemente dejó de inmutarse**. Tragedia escondida: para seguir salvando, tiene que dejar de *sentir*. La santa que carga todo el dolor del mundo acaba **anestesiada** — perdiendo la compasión viva de la muchacha que salvó un pájaro a escondidas. Lo que la hace santa es lo que la vacía.
-- **Paralelismo Hope ↔ Seth (eje temático — CANON):** los dos son **altruistas extremos que se deforman en direcciones opuestas**. Seth **lucha por** el dolor de la gente (liberar Adoral → el impulso de salvar que se vuelve atrocidad → el Clérigo). Hope **carga** el dolor de la gente (absorbe el sufrimiento → se anestesia → la Santa que ya no siente). Misma raíz —el que no puede dejar de salvar— en dos monstruosidades distintas. Cuando se reencuentren serán **dos potencias equivalentes** (paralelismo de poder: la Santa frente al Clérigo), no un poder y una víctima: el final (ella acompañándolo a volverse ceniza) es un **choque entre iguales**, no un rescate.
+- **Paralelismo Hope ↔ Seth (eje temático — CANON):** los dos son **altruistas extremos que se deforman en direcciones opuestas**. Seth **lucha por** el dolor de la gente (liberar Adoral → el impulso de salvar que se vuelve atrocidad → el Mago del Cataclismo). Hope **carga** el dolor de la gente (absorbe el sufrimiento → se anestesia → la Santa que ya no siente). Misma raíz —el que no puede dejar de salvar— en dos monstruosidades distintas. Cuando se reencuentren serán **dos potencias equivalentes** (paralelismo de poder: la Santa frente al Mago del Cataclismo), no un poder y una víctima: el final (ella acompañándolo a volverse ceniza) es un **choque entre iguales**, no un rescate.
 - **Conexión con la ceniza / los Vigilantes — PREGUNTA ABIERTA (deliberada):** no decidir todavía si esta diosa antigua es de la misma naturaleza que lo que hay detrás de la ceniza o de los Vigilantes (§14). **Puerta abierta**: podría ser *una* de esas entidades antiguas mal interpretadas, sin confirmarlo. No cerrar el misterio mayor.
 - **Contraste con la tentación antigua (Seth petrifica a la diosa):** sigue sin ser canon. Si llega a ocurrir, ahora tiene más sentido: petrificar a una diosa ya **agonizante y mortal** no demuestra el poder de Seth, sino la insuficiencia de la idea humana de divinidad — y sería el golpe final a algo que Hope mantenía vivo casi sola.
 
@@ -685,9 +685,9 @@ La fe puede ser hogar, comunidad, identidad, obediencia, memoria o modo de inter
 
 ### Destino trágico — DECISIÓN NARRATIVA (reciente)
 
-> Hope acompañará al Clérigo e intentará sacrificarse para que **ambos se vuelvan ceniza**. No significa que su única función sea morir: su arco, sus creencias y sus decisiones previas deben hacer comprensible esa elección.
+> Hope acompañará al Mago del Cataclismo e intentará sacrificarse para que **ambos se vuelvan ceniza**. No significa que su única función sea morir: su arco, sus creencias y sus decisiones previas deben hacer comprensible esa elección.
 
-Su intención no debe volverse una obligación de salvar a Seth. Puede amarlo y, a la vez, reconocer el daño que causa. El sacrificio necesita lógica propia, ligada a su trayectoria espiritual y moral. **Coherencia del arco:** la guerrera que salva «a uno más» termina queriendo salvar al que ya no puede salvarse (Seth/Clérigo); su último acto es el «salvar a uno más» definitivo, vuelto del revés.
+Su intención no debe volverse una obligación de salvar a Seth. Puede amarlo y, a la vez, reconocer el daño que causa. El sacrificio necesita lógica propia, ligada a su trayectoria espiritual y moral. **Coherencia del arco:** la guerrera que salva «a uno más» termina queriendo salvar al que ya no puede salvarse (Seth→Mago del Cataclismo); su último acto es el «salvar a uno más» definitivo, vuelto del revés.
 
 ### Dorn, el leñador — CANON (v0.6)
 
@@ -702,7 +702,7 @@ Su intención no debe volverse una obligación de salvar a Seth. Puede amarlo y,
 - Objetivo personal al comienzo, separado de su fe y de Seth.
 - Cómo evoluciona su crisis de fe antes de conocer el destino de Seth (el ave es el primer paso; la trata del convento, el segundo).
 - ✅ *Resuelto (v0.6):* **conoce a la diosa en sueños** tras la masacre del convento, con su fe ya quebrada; la diosa le ruega y pactan (ver «La diosa y el problema de la divinidad»).
-- ¿Qué cree lograr al acompañar al Clérigo? ¿Redención, liberación, expiación, unión?
+- ¿Qué cree lograr al acompañar al Mago del Cataclismo? ¿Redención, liberación, expiación, unión?
 - ¿Cuánto hay de lucidez y cuánto de desesperación o idealización en su decisión final?
 - Relación de su sacrificio con el reinicio y con la imagen inicial de Seth.
 - **Nuevas (v0.6):** nombre definitivo de la diosa (trabajo: «Madre de los Caminos»); naturaleza exacta del **coste** de la bendición; si la diosa conecta con la ceniza/los Vigilantes; cómo se difunde la religión (¿Hope predicadora, o su leyenda de santa difunde la fe por ella?); qué queda de la diosa si Hope muere.
@@ -735,9 +735,9 @@ Investigador/erudito. Curiosidad insaciable; quiere **comprender** la magia, no 
 
 - Eloy encamina el descubrimiento de la ceniza y su relación con la magia.
 - Las manifestaciones de ceniza y magia oscura lo hacen sospechar de Seth.
-- Cuando los indicios se acumulan, pasa de la investigación a enfrentar al Clérigo.
+- Cuando los indicios se acumulan, pasa de la investigación a enfrentar al Mago del Cataclismo.
 - La **muerte de Hope** funciona como ultimátum que precipita su lucha abierta, pero su oposición debe tener fundamento propio: la amenaza de la ceniza importa aunque Hope no estuviera en peligro.
-- Eloy encabezará el combate contra el Clérigo y se reunirá con Iliana y Aldoria.
+- Eloy encabezará el combate contra el Mago del Cataclismo y se reunirá con Iliana y Aldoria.
 
 > **NO CONFUNDIR.** «La muerte de Hope es el ultimátum» no fija quién la causa ni cómo. Ese mecanismo sigue abierto.
 
@@ -748,8 +748,8 @@ Investigador/erudito. Curiosidad insaciable; quiere **comprender** la magia, no 
 - **El plano de los padres — CANON (v0.11):** Eloy aprende (de la mano del jefe de la Ciudadela) a **visitar a Bron y Yiel en otro plano**. No es metáfora: es un lugar al que accede. Allí están sus padres, de algún modo, y de ahí saca lo que anima su magia (su amor, su calor, su recuerdo hecho materia).
 - **Golems de sentimiento — CANON (v0.11):** Eloy anima cuerpos de materia transmutada con **emoción/sentimiento** (no con mecanismos). Un golem «vive» mientras le dura la emoción que lo anima; al agotarse, se desploma. Son la **forma visible de un precio invisible**: p. ej. un golem animado con «el recuerdo del abrazo de su madre» — y cuando cae, Eloy ya no recuerda ese abrazo. (Evita el riesgo «ejército de autómatas que gana solo»: cada golem cuesta un pedazo irrecuperable de sus padres.)
 - **El precio, atado a la ley mágica (CANON v0.11):** rige la equivalencia del libro — **la materia se transforma, no se destruye… pero transformarla sin fin la reduce, al final, a CENIZA** (§4). Por tanto: cada vez que Eloy usa lo que sus padres le dan, **los transforma, y nada vuelve a ser lo que era**; uso tras uso, Bron y Yiel se van **consumiendo hasta la ceniza**, hasta desaparecer. Eloy, para poder luchar, **convierte a sus padres en ceniza, despacio, hasta perderlos del todo** — una segunda muerte, esta a sus propias manos. Conecta su arco con el núcleo de la ceniza (§4) y con la tesis del libro.
-- **Eloy, primera línea contra el Clérigo — sentido temático:** Eloy puede enfrentar al Clérigo porque **hablan el mismo idioma maldito**: ambos usan magia-que-consume. Seth se vació a sí mismo; Eloy se vacía a sus muertos. El horror de su arco es que, al combatir al monstruo, **se va pareciendo a él**.
-- **Los sentimientos, más poderosos que los recuerdos — CANON (v0.11):** el descubrimiento central de Eloy sobre la magia: el **sentimiento genuino** es un combustible aún más poderoso que el recuerdo/la comprensión, y **solo quien siente de forma determinada, emocional y descarnada puede canalizarlo**. Esto no es solo teoría de su propio poder: es la **llave que explica a Magnus** (el sismo que provoca al leer la carta — §16 — es sentimiento en bruto canalizado sin runa ni tomo) y, más tarde, al Clérigo (Seth usando la ceniza movido por un «salvar» sin juicio). El estudio de Eloy y el cataclismo de Magnus se iluminan mutuamente en el clímax (POV de Eloy intercalado que explica el sismo).
+- **Eloy, primera línea contra el Mago del Cataclismo — sentido temático:** Eloy puede enfrentar al Mago del Cataclismo porque **hablan el mismo idioma maldito**: ambos usan magia-que-consume. Seth se vació a sí mismo; Eloy se vacía a sus muertos. El horror de su arco es que, al combatir al monstruo, **se va pareciendo a él**.
+- **Los sentimientos, más poderosos que los recuerdos — CANON (v0.11):** el descubrimiento central de Eloy sobre la magia: el **sentimiento genuino** es un combustible aún más poderoso que el recuerdo/la comprensión, y **solo quien siente de forma determinada, emocional y descarnada puede canalizarlo**. Esto no es solo teoría de su propio poder: es la **llave que explica a Magnus** (el sismo que provoca al leer la carta — §16 — es sentimiento en bruto canalizado sin runa ni tomo) y, más tarde, al Mago del Cataclismo (Seth usando la ceniza movido por un «salvar» sin juicio). El estudio de Eloy y el cataclismo de Magnus se iluminan mutuamente en el clímax (POV de Eloy intercalado que explica el sismo).
 - **PREGUNTA MUY ABIERTA (sin cerrar, el autor NO está convencido):** la idea de que Eloy «pague con lo ajeno» (sentimientos de otros, no solo de sus padres). **No canonizar.** Por ahora el único «combustible ajeno» confirmado son **sus padres, en el plano, y se gastan**; si el mecanismo se extiende o no a otras fuentes, queda abierto.
 - **Dosificación (Acto II, Cap. 2):** Eloy solo **estudia el cuaderno de Gareth** y comprende el **principio** (magia = comprensión; usarla cuesta comprensión). Semilla mínima: topa con la **pregunta herética** —*¿se podría pagar el precio con algo que no fueras tú?*— mirando la anomalía del relicario que reparó. No la resuelve; lo asusta y lo fascina. Todo el poder real (plano, golems) es descubrimiento posterior en la Ciudadela.
 
@@ -828,22 +828,22 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 - **Existieron muchos dioses antiguos; varios murieron.** El panteón es una **especie en decadencia**: divinidades que la fe humana sostuvo y que, al perder creyentes, se extinguieron. La diosa de Hope (la **Madre de los Caminos**) es una de las últimas supervivientes, agonizante (ver §11).
 - **La fe crea — DIRECCIÓN PREFERIDA (ref. Berserk / «Idea del Mal»):** si la creencia colectiva es **lo bastante intensa**, puede **dar existencia a algo**. La fe no solo sostiene a los dioses: pudo **originarlos**, y puede originar cosas nuevas. El deseo, el miedo o el dolor de multitudes, concentrados, **solidifican** en entidad.
 - **Conexión (deliberadamente sin cerrar) con los Vigilantes:** encaja con la teoría de §14 de que los Vigilantes podrían ser «manifestaciones mal interpretadas» — entidades que la creencia o el trauma humano **solidificaron** a lo largo de los ciclos. No se confirma.
-- **Semilla del villano post-guerra civil — DIRECCIÓN PREFERIDA:** tras el fin de la guerra civil se introducirá un **villano nacido de este principio** — algo creado por la fe/el miedo/el dolor colectivo de un mundo roto por la guerra. *Nota de coherencia:* debe distinguirse del **Clérigo** (que es la transformación de Seth): el Clérigo es el antagonista de *la caída de Seth*; este villano es una amenaza **de otra naturaleza** (entidad engendrada por la creencia), que entra en escena más tarde. Relación entre ambos: PREGUNTA ABIERTA.
+- **Semilla del villano post-guerra civil — DIRECCIÓN PREFERIDA:** tras el fin de la guerra civil se introducirá un **villano nacido de este principio** — algo creado por la fe/el miedo/el dolor colectivo de un mundo roto por la guerra. *Nota de coherencia:* debe distinguirse del **Mago del Cataclismo** (que es la transformación de Seth): el Mago del Cataclismo es el antagonista de *la caída de Seth*; este villano es una amenaza **de otra naturaleza** (entidad engendrada por la creencia), que entra en escena más tarde. Relación entre ambos: PREGUNTA ABIERTA.
 
-> **NOTA ESTRUCTURAL (SUPERADA — ver §16 v0.12).** Versiones viejas hablaron de 5 actos y luego de ~10 actos y de un «salto temporal considerable»/«periodo de paz». **Todo eso queda OBSOLETO.** La estructura vigente es de **4 ACTOS** (§16 v0.12), y **NO hay periodo de paz** (de la coronación de Seth a su captura casi sin respiro). El arco guerrero-santo de Hope y el villano creado por la fe (Idea del Mal) siguen siendo material válido, remapeados: la Idea del Mal y el Clérigo son el **Acto III nuevo**; la resolución, el **Acto IV**.
+> **NOTA ESTRUCTURAL (SUPERADA — ver §16 v0.12).** Versiones viejas hablaron de 5 actos y luego de ~10 actos y de un «salto temporal considerable»/«periodo de paz». **Todo eso queda OBSOLETO.** La estructura vigente es de **4 ACTOS** (§16 v0.12), y **NO hay periodo de paz** (de la coronación de Seth a su captura casi sin respiro). El arco guerrero-santo de Hope y el villano creado por la fe (Idea del Mal) siguen siendo material válido, remapeados: la Idea del Mal y el Mago del Cataclismo son el **Acto III nuevo**; la resolución, el **Acto IV**.
 
 ---
 
-## 15. El culto, la captura y la aparición del Clérigo
+## 15. El culto, la captura y la aparición del Mago del Cataclismo
 
 - La captura de Seth tras liberar Adoral es la bisagra entre su trayectoria política y el horror posterior. Mientras desaparece, las otras historias avanzan.
 - El culto se liga a élites: conecta los experimentos con la estructura política que la liberación no desmanteló.
 
-> **CANON DE PERSPECTIVA.** Nadie sabe qué le ocurrió a Seth. Desaparece parcialmente de la perspectiva del lector; los demás observan actos, declaraciones y consecuencias que indican que el Clérigo ha aparecido.
+> **CANON DE PERSPECTIVA.** Nadie sabe qué le ocurrió a Seth. Desaparece parcialmente de la perspectiva del lector; los demás observan actos, declaraciones y consecuencias que indican que el Mago del Cataclismo ha aparecido.
 
-- Indicios materiales preferidos: zonas petrificadas, objetos alterados, desapariciones, rastros. No todo es obra directa del Clérigo.
-- Los indicios crecen en gravedad en los actos III–IV. La aparición formal del Clérigo es el acto IV.
-- **El horror como cambio de lenguaje narrativo:** a partir del Clérigo, el mundo muestra consecuencias que las herramientas humanas no bastan para comprender. El horror no anula lo político: lo vuelve más difícil, urgente e incontrolable.
+- Indicios materiales preferidos: zonas petrificadas, objetos alterados, desapariciones, rastros. No todo es obra directa del Mago del Cataclismo.
+- Los indicios crecen en gravedad en los actos III–IV. La aparición formal del Mago del Cataclismo es el acto IV.
+- **El horror como cambio de lenguaje narrativo:** a partir del Mago del Cataclismo, el mundo muestra consecuencias que las herramientas humanas no bastan para comprender. El horror no anula lo político: lo vuelve más difícil, urgente e incontrolable.
 
 ### El culto infiltrado en las grandes casas — BASE DE TRABAJO (v0.10)
 
@@ -853,7 +853,7 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 - **La infiltración es invisible para las casas.** Cendrel, Aurelvar y Dravon creen que **usan** a ciertos aliados, especialistas o sectas (p. ej. la relación Aurelvar ↔ secta compradora de personas, §6 bis); en realidad **el culto las usa a ellas**. Las casas aportan recursos, cobertura política, acceso a la ceniza y a los presos, convencidas de servir a sus propios intereses. Ironía temática: el poder que quedó en pie tras la liberación —las casas, que la guerra no desmanteló— es precisamente el que el culto tenía ya colonizado.
 - **Por qué esto hace posible la captura (§15 raíz):** cuando Seth libera Adoral y es nombrado Rey del Barro, **no destruye la estructura profunda**: deja intactas unas casas que el culto manejaba desde dentro. Por eso «élites ligadas a un culto» pueden capturarlo tras la victoria sin que parezca llegado de la nada: estaban ahí todo el tiempo, esperando.
 - **Relación con los Hijos de la Horca — CANON (v0.10): son organizaciones DISTINTAS.** El culto infiltrado en las casas **no es** los Hijos de la Horca (§6 bis), ni una rama suya. No mezclar: los Hijos de la Horca son la secta ritual de los caminos (estandarte del ahorcado, trata, masacre de Mildraugh); el culto de las casas es otra cosa, ligada al poder y a la eventual captura de Seth. Pueden compartir, a lo sumo, el **eco temático** (fe/rito que justifica la atrocidad), pero son grupos separados con agendas separadas.
-- PREGUNTA ABIERTA: qué quiere el culto exactamente (¿el Clérigo como objetivo buscado, o un subproducto de otra meta?), desde cuándo está infiltrado, en cuántas casas, y si alguno de los líderes de casa llega a intuirlo.
+- PREGUNTA ABIERTA: qué quiere el culto exactamente (¿el Mago del Cataclismo como objetivo buscado, o un subproducto de otra meta?), desde cuándo está infiltrado, en cuántas casas, y si alguno de los líderes de casa llega a intuirlo.
 
 ### La amenaza mayor: «unidos por el miedo» — DIRECCIÓN PREFERIDA (v0.10)
 
@@ -861,10 +861,10 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 
 - **Función narrativa:** cuando la guerra civil (las tres casas entre sí, el Barro, la Corte Dorada, y los aliados externos como los piratas del viejo continente — ver §5 bis) esté en su punto más enconado, irrumpe una **amenaza de otra escala** que vuelve pequeñas todas esas enemistades y **fuerza a cooperar a quienes se mataban entre sí**. El cambio de lenguaje narrativo hacia el horror (arriba) se vive como ese giro: de «todos contra todos» a «todos contra lo que viene».
 - **Identidad de esa amenaza — PREGUNTA ABIERTA (clave).** Dos candidatos, sin decidir:
-  1. **El propio Seth / el Clérigo.** La amenaza que une a los enemigos sería la transformación de Seth: el hombre que liberó Adoral regresa convertido en algo que ni amigos ni enemigos saben combatir. Encaja con que el Clérigo sea el antagonista central del tramo (§8, §15) y con la lobotomía/Veigar-Shockwave.
-  2. **El villano creado por la fe** (§14): una entidad engendrada por el miedo/el dolor/la creencia colectiva de un mundo roto por la guerra, **distinta** del Clérigo.
-  - También queda abierta la opción de **fundir ambos** en una sola fuerza, o de escalonarlos (primero el Clérigo; después, o por detrás, la entidad de la fe).
-- **Coherencia a vigilar (§14, §15, §20):** si la amenaza es el Clérigo, no debe «comerse la novela» ni borrar lo político; si es el villano de la fe, debe distinguirse con claridad del Clérigo. En ambos casos, la cooperación forzada **no** debe disolver las tensiones previas: los enemigos cooperan **sin dejar de ser enemigos**, y eso es parte del drama.
+  1. **El propio Seth / el Mago del Cataclismo.** La amenaza que une a los enemigos sería la transformación de Seth: el hombre que liberó Adoral regresa convertido en algo que ni amigos ni enemigos saben combatir. Encaja con que el Mago del Cataclismo sea el antagonista central del tramo (§8, §15) y con la lobotomía/Veigar-Shockwave.
+  2. **El villano creado por la fe** (§14): una entidad engendrada por el miedo/el dolor/la creencia colectiva de un mundo roto por la guerra, **distinta** del Mago del Cataclismo.
+  - También queda abierta la opción de **fundir ambos** en una sola fuerza, o de escalonarlos (primero el Mago del Cataclismo; después, o por detrás, la entidad de la fe).
+- **Coherencia a vigilar (§14, §15, §20):** si la amenaza es el Mago del Cataclismo, no debe «comerse la novela» ni borrar lo político; si es el villano de la fe, debe distinguirse con claridad del Mago del Cataclismo. En ambos casos, la cooperación forzada **no** debe disolver las tensiones previas: los enemigos cooperan **sin dejar de ser enemigos**, y eso es parte del drama.
 
 ---
 
@@ -875,8 +875,8 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 > ⚠️ **AVISO DE NUMERACIÓN (leer siempre antes de trabajar):** existe un desfase entre la **numeración de REDACCIÓN** (los archivos ya escritos: `acto-1-*`, `acto-2-*`, `acto-3-*`) y la **numeración NARRATIVA nueva (v0.12)**. Los archivos NO se renombran (riesgo alto); la estructura de 4 actos es el mapa de publicación. Equivalencia:
 > - **ACTO I nuevo** = Actos I + II + III de redacción (origen → convergencia → **Guerra del Grano**). *(Todo escrito.)*
 > - **ACTO II nuevo** = el viaje al viejo continente → toda la guerra civil → captura de Seth. *(Planeado; aún sin redactar.)*
-> - **ACTO III nuevo** = experimentación/caída de Seth + la Idea del Mal → aparición del Clérigo. *(Planeado.)*
-> - **ACTO IV nuevo (final)** = resolución del libro (el Clérigo, la batalla final, la ceniza, el reinicio). *(Planeado.)*
+> - **ACTO III nuevo** = experimentación/caída de Seth + la Idea del Mal → aparición del Mago del Cataclismo. *(Planeado.)*
+> - **ACTO IV nuevo (final)** = resolución del libro (el Mago del Cataclismo, la batalla final, la ceniza, el reinicio). *(Planeado.)*
 >
 > ### Los 4 actos (v0.12):
 >
@@ -887,9 +887,9 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 >
 > **ACTO II — El viejo continente y la guerra civil.** Desde el **viaje al viejo continente** (Seth+Magnus+Corm; Jerah al mando del Barro; los hermanos Harkon y Vortan; las Islas de las Sombras; «el que domó el sol»; Magnus pierde el rostro de su padre) → vuelta con las tropas piratas → **toda la guerra civil**: Aldair/Estado militar, Aura filtrando, **el casamiento de Aura con Sherly (Belcaro/Veldris) y el suicidio de Sherly**, el clímax (ejecución de Aura → carta → sismo → **muerte de Magnus** → explosión de las alcantarillas → **Seth la contiene (pierde brazo y pierna)** → duelo por Adoral → Hope lo cura/consagra Santa → Seth perdona a Aldair → **coronación: Rey del Barro**). **CIERRA con la CAPTURA/SECUESTRO de Seth** por el culto (§15). **NO hay periodo de paz** (eliminado): de la coronación a la captura casi sin respiro.
 >
-> **ACTO III — La experimentación, la Idea del Mal y el Clérigo.** Dos líneas **simultáneas**: (1) **Seth secuestrado** → experimentación/tortura del culto → transformación (§8); durante ella, Seth **ve a Eloy en una realidad alterna**. (2) **Eloy** deshila la magia en la Ciudadela, combate la **Idea del Mal** (§14, entidad del dolor/miedo colectivo), y en **su viaje a la otra dimensión** (recurso «Jayce», guiado por el Vidente que se sacrifica) **descubre que Seth es el Clérigo de la Ceniza**. La amistad Seth↔Eloy se teje así, **a distancia, por visiones cruzadas entre realidades** (no en convivencia). Culmina con la **aparición del Clérigo** (derrotada/comprendida la Idea del Mal → entra el horror verdadero).
+> **ACTO III — La experimentación, la Idea del Mal y el Mago del Cataclismo.** Dos líneas **simultáneas**: (1) **Seth secuestrado** → experimentación/tortura del culto → transformación (§8); durante ella, Seth **ve a Eloy en una realidad alterna**. (2) **Eloy** deshila la magia en la Ciudadela, combate la **Idea del Mal** (§14, entidad del dolor/miedo colectivo), y en **su viaje a la otra dimensión** (recurso «Jayce», guiado por el Vidente que se sacrifica) **descubre que Seth es el Mago del Cataclismo**. La amistad Seth↔Eloy se teje así, **a distancia, por visiones cruzadas entre realidades** (no en convivencia). Culmina con la **aparición del Mago del Cataclismo** (derrotada/comprendida la Idea del Mal → entra el horror verdadero).
 >
-> **ACTO IV — La resolución.** El cierre del libro: el Clérigo de la Ceniza, la batalla final (Eloy + Iliana + Vortan lideran; Harkon del lado del Clérigo), Hope (la Santa) frente al Clérigo, la ceniza, el **reinicio/ciclo**. (Final NO cerrado — ver abajo.)
+> **ACTO IV — La resolución.** El cierre del libro: el Mago del Cataclismo, la batalla final (Eloy + Iliana + Vortan lideran; Harkon del lado del Mago del Cataclismo), Hope (la Santa) frente al Mago del Cataclismo, la ceniza, el **reinicio/ciclo**. (Final NO cerrado — ver abajo.)
 >
 > **El culto / la Idea del Mal:** el mismo culto infiltrado en las casas (§15) que **secuestra a Seth** al final del Acto II es el ligado a la **Idea del Mal** del Acto III.
 >
@@ -926,29 +926,29 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
   5. **Seth exige un duelo** que decida el destino de Adoral y el Barro — cansado de la masacre, del hambre, de la muerte. **Aldair le dice que no está en posición de exigir nada** (un manco sin pierna, medio muerto).
   6. **Hope aparece.** Le dice —frase ancla—: **«Camina. Camina por todos. Camina otra vez.»** (eco del alma de Seth y del cierre del Acto I). Y lo **cura / le regenera el brazo y la pierna** a la vista de todos → su consagración pública como Santa, el milagro de batalla (§11).
   7. **El duelo:** **Aldair es superior en todo** (el mejor soldado de Veridia frente a un chico). Pero **se deja llevar** — al ver al Barro mirándolo, a la corona dudar, el peso de todos los ojos — y empieza a **cometer errores**, a impacientarse. Y **Seth gana**. Su combate **muestra todo lo que aprendió de quienes lo quisieron**: la economía y el no-malgastar-gestos de **Iliana**, la furia útil y el leer al rival de **Magnus**, algo de **Jerah**. Su victoria es, literalmente, toda su gente hecha técnica.
-  8. **Seth PERDONA a Aldair** (no lo mata — el que podría matar y no lo hace; refuerza que es distinto, y hace más trágico que acabe siendo el Clérigo que sí mata a todos). *(Aldair sobrevive: hay planes futuros para él.)*
+  8. **Seth PERDONA a Aldair** (no lo mata — el que podría matar y no lo hace; refuerza que es distinto, y hace más trágico que acabe siendo el Mago del Cataclismo que sí mata a todos). *(Aldair sobrevive: hay planes futuros para él.)*
   9. **La imagen:** Seth, al caer agotado tras vencer, ve a **Hope con el sol a su espalda** — aureola, santa, la idealización purísima. *(Pago del hilo mudo del Acto I; imagen-tesis de los dos altruistas deformándose en direcciones opuestas.)*
   10. **Coronación de facto:** todo Adoral y todo el Barro **ven por fin su valor**. Magnus muerto + antorcha + el Barro que ya lo seguía + Adoral que ve al que los salvó de volar por los aires y del duelo → lo hacen **Rey del Barro**. *«El Príncipe del Barro murió; el Rey del Barro reinará.»* *(Eco estructural de Mildraugh: otra explosión subterránea, pero esta vez Seth llega a tiempo.)*
 
-### La segunda mitad (Actos VI–X): paz, la Idea del Mal y el regreso del Clérigo — DIRECCIÓN PREFERIDA (v0.11)
+### La segunda mitad (Actos VI–X): paz, la Idea del Mal y el regreso del Mago del Cataclismo — DIRECCIÓN PREFERIDA (v0.11)
 
 > Tras la coronación, la estructura da un giro de dos capas (misdirection). Refs. de recurso: **Jayce regresando de la línea donde Viktor ganó** / **Bran vs. el Rey de la Noche** (un combatiente que llega desde fuera del conflicto principal con la perspectiva de un horror mayor).
 
 - **Periodo de paz** tras la Guerra del Grano, con Seth reinando. La paz es el antecedente necesario: da el tiempo para lo que viene.
 - **El enemigo nuevo — la Idea del Mal — CANON (v0.11, cumple §14 «la fe crea»):** una **entidad engendrada por el sentimiento/el miedo/el dolor colectivo** de un mundo roto — la guerra civil, los Hijos de la Horca, todo el mal acumulado se concentró y **solidificó** en un ente (ref. directa: la Idea del Mal de *Berserk*). No es un ejército ni un hombre: es sentimiento colectivo hecho entidad.
 - **Eloy frente a la Idea del Mal:** Eloy **no pelea en la Guerra del Grano**; su frente es la **Ciudadela**, y después, **la Idea del Mal**, que combate desde allí. Su descubrimiento —que los **sentimientos** son tan poderosos como los recuerdos como combustible mágico (§12)— es justo la llave para comprender y combatir a un enemigo hecho de sentimiento colectivo. La narración monta a la Idea del Mal como **el antagonista final aparente**.
-- **La misdirection / el golpe real:** Eloy **sabe todo el tiempo que Seth es el peor de todos los males** — pero eso **solo se menciona al final, cuando acaban con la Idea del Mal y aparece el Clérigo.** Justo cuando el lector cree ganada la guerra definitiva, se revela que el horror verdadero —el Clérigo, Seth transformado— acaba de entrar. **El Clérigo es el antagonista final-final.** Tesis: el mal abstracto/externo (la Idea del Mal) da menos miedo que el mal íntimo nacido del amor y la bondad (el Clérigo). El amor que justifica atrocidades es peor que el mal puro.
-- **La caída al Clérigo** (captura por el culto, §15 → experimentación → transformación, §8) ocurre **en este tramo, después de la coronación y la paz** — no antes. El Acto V termina con Seth **coronado y vivo**.
+- **La misdirection / el golpe real:** Eloy **sabe todo el tiempo que Seth es el peor de todos los males** — pero eso **solo se menciona al final, cuando acaban con la Idea del Mal y aparece el Mago del Cataclismo.** Justo cuando el lector cree ganada la guerra definitiva, se revela que el horror verdadero —el Mago del Cataclismo, Seth transformado— acaba de entrar. **El Mago del Cataclismo es el antagonista final-final.** Tesis: el mal abstracto/externo (la Idea del Mal) da menos miedo que el mal íntimo nacido del amor y la bondad (el Mago del Cataclismo). El amor que justifica atrocidades es peor que el mal puro.
+- **La caída al Mago del Cataclismo** (captura por el culto, §15 → experimentación → transformación, §8) ocurre **en este tramo, después de la coronación y la paz** — no antes. El Acto V termina con Seth **coronado y vivo**.
 
-- **«La otra realidad» de Eloy — CANON (v0.11):** Eloy accede a **otra realidad/línea** principalmente para **derrotar a la Idea del Mal**. El puente lo abre el **Vidente** (el anciano que mueve los hilos de la Ciudadela, §4), que **se sacrifica** para abrirlo — cierre de su arco: todo lo que movió «por Eloy» (la runa de Magnus, el cuervo de Jerah, guiar a Eloy) culmina en este sacrificio. Allí Eloy descubre, además de lo que buscaba, que **Seth/el Clérigo es el verdadero enemigo final** — y vuelve sabiéndolo (recurso Jayce / la línea donde Viktor ganó). Explica por qué Eloy sabe desde temprano que «Seth es el peor de los males».
-- **La amistad Seth↔Eloy (CANON v0.11, resuelve el problema de tiempo):** se **siembra durante la Guerra del Grano**, por la **investigación de Eloy sobre la ceniza** (persigue el fenómeno → el que lo encarna es Seth; el erudito y el fenómeno que estudia se cruzan por necesidad). Esa misma investigación es la que luego **culmina en «la otra realidad»**. La amistad **florece en el periodo de paz** (ver abajo). Trágico: el mejor amigo de Seth será quien deba enfrentar al Clérigo (§12).
-- **El periodo de paz = al menos 3 años (CANON v0.11):** NO un salto temporal brusco, sino un **transcurrir visible** de ~3 años tras la coronación. Descongestiona los vínculos: da tiempo a que **la amistad Seth↔Eloy** (sembrada en la guerra) y **el amor Seth↔Hope** (flechazo en el reencuentro del clímax → amor construido en la paz) echen raíces de verdad. Cuanto más sólidos el amor y la amistad, más trágica la caída al Clérigo.
-- **La batalla final contra el Clérigo — DIRECCIÓN PREFERIDA (v0.11):**
-  - **El objetivo del Clérigo:** esparcir la ceniza por el mundo para **«salvar a todos de los Vigilantes»** — su lógica de salvación pura, sin el juicio moral que la frenaba (§8: el que olvidó el porqué y conservó el deber). Cree que volver el mundo ceniza es salvarlo.
+- **«La otra realidad» de Eloy — CANON (v0.11):** Eloy accede a **otra realidad/línea** principalmente para **derrotar a la Idea del Mal**. El puente lo abre el **Vidente** (el anciano que mueve los hilos de la Ciudadela, §4), que **se sacrifica** para abrirlo — cierre de su arco: todo lo que movió «por Eloy» (la runa de Magnus, el cuervo de Jerah, guiar a Eloy) culmina en este sacrificio. Allí Eloy descubre, además de lo que buscaba, que **Seth/el Mago del Cataclismo es el verdadero enemigo final** — y vuelve sabiéndolo (recurso Jayce / la línea donde Viktor ganó). Explica por qué Eloy sabe desde temprano que «Seth es el peor de los males».
+- **La amistad Seth↔Eloy (CANON v0.11, resuelve el problema de tiempo):** se **siembra durante la Guerra del Grano**, por la **investigación de Eloy sobre la ceniza** (persigue el fenómeno → el que lo encarna es Seth; el erudito y el fenómeno que estudia se cruzan por necesidad). Esa misma investigación es la que luego **culmina en «la otra realidad»**. La amistad **florece en el periodo de paz** (ver abajo). Trágico: el mejor amigo de Seth será quien deba enfrentar al Mago del Cataclismo (§12).
+- **El periodo de paz = al menos 3 años (CANON v0.11):** NO un salto temporal brusco, sino un **transcurrir visible** de ~3 años tras la coronación. Descongestiona los vínculos: da tiempo a que **la amistad Seth↔Eloy** (sembrada en la guerra) y **el amor Seth↔Hope** (flechazo en el reencuentro del clímax → amor construido en la paz) echen raíces de verdad. Cuanto más sólidos el amor y la amistad, más trágica la caída al Mago del Cataclismo.
+- **La batalla final contra el Mago del Cataclismo — DIRECCIÓN PREFERIDA (v0.11):**
+  - **El objetivo del Mago del Cataclismo:** esparcir la ceniza por el mundo para **«salvar a todos de los Vigilantes»** — su lógica de salvación pura, sin el juicio moral que la frenaba (§8: el que olvidó el porqué y conservó el deber). Cree que volver el mundo ceniza es salvarlo.
   - **Eloy intenta convencerlo primero** (ya vio los efectos de la ceniza en «la otra realidad»): el conocimiento y la amistad intentando lo que las armas no pueden. **Falla.** Ese fracaso justifica que después tome las armas.
-  - **Eloy + Iliana + uno de los hermanos piratas lideran la batalla final** contra el Clérigo. (Iliana encaja con su mando de la Fuerza Dorada; el pirata paga la semilla de los piratas hasta el final.)
+  - **Eloy + Iliana + uno de los hermanos piratas lideran la batalla final** contra el Mago del Cataclismo. (Iliana encaja con su mando de la Fuerza Dorada; el pirata paga la semilla de los piratas hasta el final.)
   - **PREGUNTA ABIERTA (sin decidir — el final NO se cierra todavía): cómo muere Hope y quién da el golpe final a Seth.** Dos opciones vivas:
-    1. **Hope muere antes** (a manos del Clérigo) → su muerte da a Eloy el motivo para acabar con Seth. *(Riesgo: no paga la imagen de apertura.)*
+    1. **Hope muere antes** (a manos del Mago del Cataclismo) → su muerte da a Eloy el motivo para acabar con Seth. *(Riesgo: no paga la imagen de apertura.)*
     2. **Hope da el golpe final / se sacrifica volviéndose ceniza con él** → **cumple el ciclo**: el cuerpo de ceniza que Seth sostenía al despertar (Acto I) ERA Hope; Seth vuelve a despertar sosteniéndola, y el ciclo recomienza. *(Paga §8, §11, §14, §17; es el final circular que la obra lleva pidiendo. Eloy cierra su arco comprendiendo el ciclo y permitiéndolo.)*
     - NO decidir todavía. Sembrar las bases de ambas sin cerrar.
 
@@ -1029,8 +1029,8 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 - Tras la victoria, el culto captura a Seth y lo experimenta con magia oscura.
 - Nadie conoce su destino; empiezan consecuencias materiales.
 
-### Acto IV — Aparición formal del Clérigo
-- El Clérigo se convierte en amenaza central.
+### Acto IV — Aparición formal del Mago del Cataclismo
+- El Mago del Cataclismo se convierte en amenaza central.
 - Iliana ya es comandante de la Fuerza Dorada.
 - Eloy sospecha de Seth y pasa de la investigación a la confrontación.
 - Hope se enfrenta a la transformación de Seth; su amor y su fe se ponen a prueba.
@@ -1038,13 +1038,13 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 - La narración adopta con fuerza el horror sin abandonar lo político-militar.
 
 ### Acto V — Tragedia y reinicio
-- Hope acompaña al Clérigo e intenta que ambos se vuelvan ceniza.
+- Hope acompaña al Mago del Cataclismo e intenta que ambos se vuelvan ceniza.
 - Su muerte es esencial, pero no la reduce a un personaje cuyo único fin era morir.
 - Resolución emocional del conflicto principal; quedan preguntas metafísicas abiertas.
 - El reinicio se sugiere con una imagen/frase que haga eco de la apertura.
 - Los Vigilantes y la arquitectura del ciclo quedan sin explicación definitiva.
 
-> **RIESGO A EVITAR.** El Clérigo no debe comerse la novela. Hope, Eloy, Iliana (y el legado de Magnus) necesitan decisiones y transformaciones propias durante la ausencia de Seth.
+> **RIESGO A EVITAR.** El Mago del Cataclismo no debe comerse la novela. Hope, Eloy, Iliana (y el legado de Magnus) necesitan decisiones y transformaciones propias durante la ausencia de Seth.
 
 ---
 
@@ -1102,9 +1102,9 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 | Protagonistas | **Cinco:** Seth, Iliana, Hope, Eloy, Magnus. |
 | Continente / capital | **Veridia** (continente) · **Adoral** (capital). Confirmado. |
 | Magnus | Príncipe bastardo, encarcelado; «Príncipe del Barro»; muere y encarga a Seth liberar Adoral. |
-| Seth | Amnesia; bondad real; ceniza; liberador de Adoral; Rey del Barro; capturado y experimentado; Clérigo. ~16 años. |
+| Seth | Amnesia; bondad real; ceniza; liberador de Adoral; Rey del Barro; capturado y experimentado; Mago del Cataclismo. ~16 años. |
 | Iliana | Noble caída, esclavizada, escapada; identidad como motivación; Corte Dorada → Fuerza Dorada → toda la Corte. (Sin capítulo aún.) |
-| Hope | Fe y desarrollo propios; relicario vacío; ave muerta (primera grieta); conoce al Seth bueno; al final acompaña al Clérigo para volverse ceniza. |
+| Hope | Fe y desarrollo propios; relicario vacío; ave muerta (primera grieta); conoce al Seth bueno; al final acompaña al Mago del Cataclismo para volverse ceniza. |
 | Eloy | Erudito; aprendiz de Gareth; padres Bron y Yiel; descubre la ceniza; sospecha de Seth; encabeza la lucha, con Iliana y Aldoria. |
 | Casas | Cendrel (político), Aurelvar (económico, elefante), Dravon (militar). |
 | Corona | Rey Darius; capitán Jerah Burdoun (Corte Dorada). En el Cap. 2 el rey aprieta a las casas → acelera el magnicidio (Cap. 3) y el repliegue de Aurelvar. |
@@ -1113,7 +1113,7 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 | Encuentro Seth–Iliana | Adelantado al Acto I Cap. 2. Iliana se lo lleva por incomprensión (no lástima). Nombre de Seth revelado aquí. Masacre de Mildraugh = arranque Acto II. |
 | Zortash | Primer humano que estudió/documentó la magia; histórico, hoy irrelevante. |
 | Ciudadela | Cuerpo de eruditos en Adoral: estudia la magia, preserva su historia, forma maestres. Eloy es trasladado allí (carta en Acto I, cap. 2). |
-| Precio de la magia | Se paga con la **comprensión**: menor = datos/fórmulas; guerra = las razones morales. Motor de la caída de Seth → Clérigo. |
+| Precio de la magia | Se paga con la **comprensión**: menor = datos/fórmulas; guerra = las razones morales. Motor de la caída de Seth → Mago del Cataclismo. |
 | «Equivalencia» | Ley que enseñan los tomos (simplificación). La anomalía del relicario de Eloy es la primera grieta de que no es la ley real. |
 | Ceniza | Parece inocua; poderes de Seth y petrificación; reglas y costes abiertos. |
 | Culto | Ligado a élites; captura y experimenta con Seth (magia oscura). |
@@ -1145,7 +1145,7 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 - Objetivos independientes de Hope y Eloy al comienzo.
 
 **Prioridad de continuidad — versiones antiguas**
-- La v0.1 contemplaba que Seth estrangulara a su pareja tras la tortura; en tensión con la dirección vigente (Hope acompaña al Clérigo para que ambos se vuelvan ceniza). Decidir si se descarta, transforma o describe otra etapa.
+- La v0.1 contemplaba que Seth estrangulara a su pareja tras la tortura; en tensión con la dirección vigente (Hope acompaña al Mago del Cataclismo para que ambos se vuelvan ceniza). Decidir si se descarta, transforma o describe otra etapa.
 - La v0.1 situaba al príncipe como Seth; ahora el príncipe es Magnus. **Resuelto en v0.2**, pero toda la cadena del golpe debe releerse con Magnus en el centro.
 
 ---
@@ -1155,10 +1155,10 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 - **Que Hope sea una herramienta del arco de Seth.** Debe tener objetivo propio, relaciones aparte de Seth y una vida significativa aun en su ausencia.
 - **Romantizar el sacrificio.** Mostrar que Hope ama a Seth sin declarar que sacrificarse sea correcto. El coste no se borra porque la decisión nazca del amor.
 - **Convertir a Eloy en máquina de explicaciones.** Debe equivocarse, pagar costes y tener límites éticos.
-- **Que la política desaparezca con lo sobrenatural.** La aparición del Clérigo no borra las casas, el Barro, el golpe ni la guerra.
+- **Que la política desaparezca con lo sobrenatural.** La aparición del Mago del Cataclismo no borra las casas, el Barro, el golpe ni la guerra.
 - **Que la magia resuelva demasiado.** Cada aumento de escala exige reglas, límites y consecuencias.
 - **Que la ambigüedad de los Vigilantes sea solo falta de información.** Ofrecer patrones, contradicciones y consecuencias concretas.
-- **Una transformación malvada sin continuidad.** El Clérigo debe seguir siendo legible como deformación de Seth.
+- **Una transformación malvada sin continuidad.** El Mago del Cataclismo debe seguir siendo legible como deformación de Seth.
 - **Casas como bloques sin matices.** Cendrel, Aurelvar y Dravon necesitan divisiones internas.
 - **NUEVO — Magnus como mártir plano.** Riesgo de que Magnus solo exista para morir y pasarle la antorcha a Seth. Debe tener contradicciones: su carisma puede ser también imprudencia; su certeza moral, un germen del mismo exceso que luego destruye a Seth.
 
@@ -1175,7 +1175,7 @@ Reglas de prioridad al retomar el proyecto:
 - **Veridia** = continente; **Adoral** = capital. Nunca «Aldoria» para la capital.
 - Hope y Eloy ya son amigos antes del acto I y deben estar juntos en Adoral al comenzar el asalto.
 - **Magnus** (príncipe bastardo) ≠ **Seth**. Magnus es «Príncipe del Barro», muere y encarga a Seth liberar Adoral; de ahí «Rey del Barro».
-- El Clérigo aparece formalmente en el acto IV; nadie sabe qué ocurrió con Seth tras su captura.
+- El Mago del Cataclismo aparece formalmente en el acto IV; nadie sabe qué ocurrió con Seth tras su captura.
 - El final sugiere el reinicio sin explicar el ciclo ni revelar a los Vigilantes.
 - Criticar ideas y señalar contradicciones, sobre todo las que afecten a motivación o causalidad del final.
 
@@ -1189,12 +1189,12 @@ Reglas de prioridad al retomar el proyecto:
 | Desarrollo estructural | Cinco actos; escalada tardía al horror en IV–V. | Sustituye cualquier esquema de cuatro actos. |
 | Desarrollo de Hope | Crisis de fe; posible diosa; problema de la divinidad. | Dirección preferida, no canon. |
 | Decisión reciente | Hope y Eloy ya son amigos al inicio; juntos en Adoral al empezar el asalto. | Elimina el «encuentro inicial» del acto II. |
-| Decisión reciente | Hope conoce al Seth bueno y luego acompaña al Clérigo para que ambos se vuelvan ceniza. | Dirección vigente del final; reconciliar con la idea antigua del estrangulamiento. |
+| Decisión reciente | Hope conoce al Seth bueno y luego acompaña al Mago del Cataclismo para que ambos se vuelvan ceniza. | Dirección vigente del final; reconciliar con la idea antigua del estrangulamiento. |
 | Decisión reciente | Eloy sospecha de Seth; la muerte de Hope precipita su lucha; se une a Iliana y Aldoria. | Su motivación científica y moral debe sostenerse por sí misma. |
 | **28 oct 2026 (v0.2)** | **Magnus = quinto protagonista, príncipe bastardo («Príncipe del Barro»), distinto de Seth; muere y encarga a Seth liberar Adoral.** | **Reemplaza la v0.1 (Seth = príncipe). Releer toda la cadena del golpe con Magnus en el centro.** |
 | **28 oct 2026 (v0.2)** | **Veridia = continente; Adoral = capital. Zortash = primer humano que documentó la magia.** | **Corrige «Aldoria» como capital en el manuscrito.** |
 | **28 oct 2026 (v0.2)** | **Integrados los datos del manuscrito del acto I: Gareth, Bron, Yiel, relicario, ave, hermana superiora, rey Darius, Jerah, Edwyn/Misael/Aldair, urraca.** | **Nuevas entradas de personajes y worldbuilding.** |
-| **30 oct 2026 (v0.3)** | **Sistema de magia canonizado: la magia obedece a quien COMPRENDE; usarla consume la comprensión (precio = razones/destrezas, no recuerdos sueltos). Tomos = comprensión enlatada. Guerra Rúnica + tabú. Ciudadela = eruditos que forman maestres.** | **Define magia, caída de Seth (olvida sus razones → Clérigo) y conexión con el olvido/ciclos. §4 reescrita.** |
+| **30 oct 2026 (v0.3)** | **Sistema de magia canonizado: la magia obedece a quien COMPRENDE; usarla consume la comprensión (precio = razones/destrezas, no recuerdos sueltos). Tomos = comprensión enlatada. Guerra Rúnica + tabú. Ciudadela = eruditos que forman maestres.** | **Define magia, caída de Seth (olvida sus razones → Mago del Cataclismo) y conexión con el olvido/ciclos. §4 reescrita.** |
 | **30 oct 2026 (v0.3)** | **Molde de capítulos: 5×3 = 15 caps., ~20k c/u, ~300k total; cada cap. ≥1 POV por protagonista; POV «Adoral» (rey) separado de «Magnus»; entrelazado con cortes. Guerra civil: se cimenta en Acto I cap. 3, estalla en Acto II cap. 1.** | **§16 ampliada. La «v2» del manuscrito pasa a ser el borrador del Capítulo 1.** |
 | **30 oct 2026 (v0.3)** | **Carta de traslado de Eloy a la Ciudadela: Acto I, Capítulo 2 (no en el 1).** | **El POV de Eloy en el cap. 1 cierra solo con la anomalía del relicario.** |
 | **31 oct 2026 (v0.5)** | **Planificación del Acto I, Capítulo 2.** Escaleta de 6 POV reordenados (Eloy → Magnus → Iliana → Adoral → Seth → Hope) con cortes de tensión. | **Nuevo archivo `manuscrito/cap-2-escaleta.md`. Base para redactar la prosa.** |
@@ -1211,8 +1211,8 @@ Reglas de prioridad al retomar el proyecto:
 | **31 oct 2026 (v0.6)** | **Arco guerrero de Hope:** de «la pequeña dama» a **Santa Hope de Mildraugh** (guerrera devota, «salvar a uno más», ref. Desmond Doss + Juana de Arco; intervención divina que cura a los suyos). Con salvaguardas (coste/ambigüedad; «santa» = símbolo usable; «salvar a todos» = mismo error que Seth). | **§11 (nueva subsección).** |
 | **31 oct 2026 (v0.6)** | **Dorn, el leñador ex-caballero** (cicatriz de espada que le cruza el rostro, de otras tierras). Saca a Hope y Eloy de Mildraugh y entrena a Hope en la espada. | **§11 (nueva subsección); §16.** |
 | **31 oct 2026 (v0.6)** | **La diosa resuelta (modelo B):** entidad antigua y **mortal**, casi sin fieles; la masacre del convento la debilita; busca a Hope en sueños y le ruega difundirla; Hope se niega y le reprocha; pactan: Hope difunde la fe a cambio de **salvar** → bendición de **sanar (no al instante: asegura que no mueran)** → milagro del campo de batalla → «Santa Hope». Coste real a precisar; conexión con Vigilantes abierta. | **§11 («La diosa y el problema de la divinidad») reescrita a CANON.** |
-| **31 oct 2026 (v0.7)** | **Coste de la bendición de Hope:** carga **una fracción del dolor** de cada persona que salva; con el don consolidado obra cosas antinaturales (salva empalados, agonizantes); al volverse conducto gana **resistencia al dolor** hasta anestesiarse. **Paralelismo Hope↔Seth** (altruistas deformados: ella carga el dolor, él lucha por él; Santa vs. Clérigo, potencias equivalentes). | **§11 ampliada.** |
-| **31 oct 2026 (v0.7)** | **Principio cosmológico «la fe crea» (ref. Berserk):** hubo muchos dioses antiguos y varios murieron; la creencia colectiva intensa puede **crear** entidades. Unifica la diosa de Hope, los Vigilantes (sin cerrar) y la **semilla de un villano post-guerra civil** nacido de la fe/el dolor colectivo (distinto del Clérigo). | **§14 (nueva subsección).** |
+| **31 oct 2026 (v0.7)** | **Coste de la bendición de Hope:** carga **una fracción del dolor** de cada persona que salva; con el don consolidado obra cosas antinaturales (salva empalados, agonizantes); al volverse conducto gana **resistencia al dolor** hasta anestesiarse. **Paralelismo Hope↔Seth** (altruistas deformados: ella carga el dolor, él lucha por él; Santa vs. Mago del Cataclismo, potencias equivalentes). | **§11 ampliada.** |
+| **31 oct 2026 (v0.7)** | **Principio cosmológico «la fe crea» (ref. Berserk):** hubo muchos dioses antiguos y varios murieron; la creencia colectiva intensa puede **crear** entidades. Unifica la diosa de Hope, los Vigilantes (sin cerrar) y la **semilla de un villano post-guerra civil** nacido de la fe/el dolor colectivo (distinto del Mago del Cataclismo). | **§14 (nueva subsección).** |
 | **31 oct 2026 (v0.7)** | **La estructura de 5 actos pasa a BAJO REVISIÓN:** la obra crecerá más allá de 5 actos (salto temporal; arco santo de Hope y villano = fase tardía, «casi el clímax de la guerra»). El Acto I no cambia; nº real de actos a fijar al diseñar el Acto II/III. | **§16 (aviso) y §14 (nota estructural).** |
 | **31 oct 2026 (v0.8)** | **Las tres casas como potencias (villanos del arco):** cada una con un **as** que las vuelve temibles y se **neutralizan mutuamente** (equilibrio disuasorio). Aurelvar = **alquimia de la ceniza** + un **alquimista-anomalía** (personaje nuevo); Dravon = Corte Dorada comprada + armamento alquímico (dependencia con Aurelvar); Cendrel = información + legitimidad. El rey es el único objetivo común. | **§5 (dos subsecciones nuevas).** |
 | **31 oct 2026 (v0.8)** | **La ironía del complot:** se alían para matar al rey mientras cada una planea **destrozar a las otras dos**; la muerte del rey **desata** la guerra de las tres contra las tres. Introducido en el 2º POV «Adoral» del Cap. 2 (coral, arranca en Cendrel). | **§5; `cap-2-escaleta.md`.** |
@@ -1220,10 +1220,10 @@ Reglas de prioridad al retomar el proyecto:
 | **31 oct 2026 (v0.9)** | **La carta de Darius a Jerah:** testamento emocional (no político). Magnus la lee y se rompe; contenido completo se revela al lector con la muerte de Magnus. Tres capas: la madre, «se fue porque verlo le recordaba a ella», y la frase de las manos = palabras de la madre (flores). | **§5 (nueva subsección).** |
 | **31 oct 2026 (v0.9)** | **Magnicidio justificado:** Darius sin descendencia reconocida = trono vacío limpio. Ironía: escondió a Magnus tan bien que perdió el escudo de tener heredero. Murió desprotegido por amor. | **§5 (sucesión) ampliada.** |
 | **4 nov 2026 (v0.10)** | **Arranque del Acto II (Cap. 1):** POV de apertura `# ADORAL` desde **Aldair** (Dravon), una semana tras el magnicidio. Las tres casas gestionan el desastre y se vigilan; buscan un **regente** para un trono sin heredero → consejo de regencia paritario e impotente. Inteligencia militar: ~300 fugados, motines, el Barro **organizándose**. Darius = soldado sin cuna coronado por el viejo rey tras la **Guerra del Estrecho** (invasión del viejo continente por mar), con el juramento de **preservar la corona**. | **Nuevo `manuscrito/acto-2-cap-1-adoral.md`; §5 (Guerra del Estrecho, origen de Darius).** |
-| **4 nov 2026 (v0.10)** | **Tortura/transformación de Seth (refs. Veigar + Shockwave):** buen chico altruista al que una intervención externa convierte en el monstruo esperado. Se fusiona con el sistema de magia ya canon: la experimentación le **consume las razones** del «salvar» y le deja el impulso en bruto (= lobotomía de Shockwave + monstruo-que-se-esperaba de Veigar, con la física mágica del libro). El Clérigo = «Seth al que le extirparon el porqué y le dejaron el deber». No absuelve. | **§8 (nueva subsección «La tortura y la transformación en el Clérigo»).** |
+| **4 nov 2026 (v0.10)** | **Tortura/transformación de Seth (refs. Veigar + Shockwave):** buen chico altruista al que una intervención externa convierte en el monstruo esperado. Se fusiona con el sistema de magia ya canon: la experimentación le **consume las razones** del «salvar» y le deja el impulso en bruto (= lobotomía de Shockwave + monstruo-que-se-esperaba de Veigar, con la física mágica del libro). El Mago del Cataclismo = «Seth al que le extirparon el porqué y le dejaron el deber». No absuelve. | **§8 (nueva subsección «La tortura y la transformación en el Mago del Cataclismo»).** |
 | **4 nov 2026 (v0.10)** | **Piratas del viejo continente (ref. hermanos tipo Harald/Halfdan):** saqueadores/mercenarios, resaca de la Guerra del Estrecho. **Magnus los recluta para derrocar a las casas.** POV de dos hermanos caudillos = DIRECCIÓN PREFERIDA para más adelante; en el Cap. 1 solo se **siembra** su existencia. | **§5 bis (nueva sección).** |
 | **4 nov 2026 (v0.10)** | **El culto infiltrado en las grandes casas:** ya está dentro (consejeros, alquimistas, etc.) sin que las casas lo sepan; ellas creen usarlo y las usa a ellas. Es lo que hace posible la **captura de Seth** tras la liberación (la estructura que la victoria no desmanteló). Semilla plantada desde el Acto II. Relación con los Hijos de la Horca = PREGUNTA ABIERTA. | **§15 (nueva subsección «El culto infiltrado»).** |
-| **4 nov 2026 (v0.10)** | **Amenaza «unidos por el miedo» (ref. Halo):** cuando la guerra civil esté enconada, irrumpe una amenaza de otra escala que fuerza a cooperar a los enemigos. **Identidad PREGUNTA ABIERTA:** el propio Seth/Clérigo **o** el villano creado por la fe (§14), o ambos fundidos/escalonados. | **§15 (nueva subsección «La amenaza mayor»).** |
+| **4 nov 2026 (v0.10)** | **Amenaza «unidos por el miedo» (ref. Halo):** cuando la guerra civil esté enconada, irrumpe una amenaza de otra escala que fuerza a cooperar a los enemigos. **Identidad PREGUNTA ABIERTA:** el propio Seth→Mago del Cataclismo **o** el villano creado por la fe (§14), o ambos fundidos/escalonados. | **§15 (nueva subsección «La amenaza mayor»).** |
 
 ---
 
