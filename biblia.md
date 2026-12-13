@@ -971,12 +971,15 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 
 ### Molde de capítulos — CANON CONFIRMADO (v0.3)
 
-- **Escala objetivo:** ~300.000 palabras.
-- **5 actos × 3 capítulos = 15 capítulos.** ~20.000 palabras por capítulo (estándar de alta fantasía).
-- **Cada capítulo = varias secciones POV, con al menos un POV de cada protagonista** (Seth, Magnus, Eloy, Hope, Iliana). **Excepción:** en tramos de misterio, un protagonista puede faltar deliberadamente (p. ej. Seth tras la captura).
-- **POV diferenciados:** el POV **«Adoral»** (rey Darius, contexto de la ciudad y las casas) se maneja **separado** del POV **«Magnus»** (la cárcel, lo personal). El Capítulo 1 tiene, por tanto, 6 secciones: Seth, Adoral, Magnus, Eloy, Hope, Iliana.
+> **MOLDE ACTUALIZADO (v0.13) — vigente con la macroestructura de 4 ACTOS (§16 v0.12).** El molde viejo de abajo («5 actos × 3 caps = 15 caps, ~20k/cap») queda OBSOLETO; se conserva tachado como referencia histórica.
+
+- **Escala objetivo:** ~300.000–350.000 palabras.
+- **4 actos × 3 capítulos = 12 capítulos** (estructura v0.12). **Capítulos grandes: ~30.000–45.000 palabras** cada uno (medido sobre el Acto I narrativo ya escrito: Cap. 1 ~24.6k, Cap. 2 ~49k, Cap. 3 ~33k; promedio **~35k/cap**). No es un molde rígido: el capítulo dura lo que pide su material.
+- **Cada capítulo narrativo se divide en secciones POV**, con al menos un POV de cada protagonista implicado en ese frente. **Cada sección POV apunta a ~4–6k palabras** con densidad real (no relleno). **Excepción:** en tramos de misterio un protagonista puede faltar deliberadamente (p. ej. Seth tras la captura).
+- **POV diferenciados:** p. ej. el POV **«Adoral»** (rey/casas) se maneja **separado** del POV **«Magnus»** (lo personal). El Cap. 1 del Acto I tiene 6 secciones (Seth, Adoral, Magnus, Eloy, Hope, Iliana).
 - **Entrelazado:** se alternan los POV dentro del capítulo para mantener tensión coral; **se puede cortar un POV y retomarlo** más adelante en el mismo capítulo. Cada corte debe caer en tensión.
-- Cada sección POV apunta a ~3.5-4.5k palabras con densidad real (no relleno).
+
+> ~~**OBSOLETO (v0.3):** 5 actos × 3 capítulos = 15 capítulos, ~20.000 palabras por capítulo, ~3.5-4.5k por sección POV.~~ Reemplazado por el molde de 4 actos de arriba.
 
 **Línea de la guerra civil (reloj del libro) — CANON CONFIRMADO:**
 - Se **cimenta al final del Acto I (Capítulo 3).**
@@ -1109,8 +1112,8 @@ Principio cosmológico que unifica la divinidad de Hope, el misterio de los Vigi
 | Elemento | Estado resumido |
 |---|---|
 | Título | **Silent Ashes** (antes «Reinicio»). |
-| Estructura | 5 actos × 3 capítulos = 15 caps. ~300k palabras, ~20k/cap. Confirmado. |
-| Molde de capítulo | Cada cap. lleva ≥1 POV de cada protagonista (POV «Adoral» = rey, aparte de «Magnus»); POV entrelazados, se pueden cortar y retomar. |
+| Estructura | **4 actos × 3 capítulos = 12 caps.** ~300-350k palabras, **~30-45k/cap** (promedio ~35k). Molde v0.13 (§16 v0.12). *(El viejo «5 actos/15 caps/20k» queda obsoleto.)* |
+| Molde de capítulo | Cada cap. lleva ≥1 POV de cada protagonista del frente (POV «Adoral» = rey/casas, aparte de «Magnus»); **secciones POV de ~4-6k**; entrelazados, se pueden cortar y retomar. |
 | Magia (sistema) | La magia obedece a quien **comprende**; usarla **consume la comprensión** (razones, destrezas). Tomos = comprensión enlatada. Ciudadela = eruditos que preservan la magia y forman maestres. Tabú tras la Guerra Rúnica. |
 | Guerra civil (reloj) | Se cimenta al final del Acto I (cap. 3); estalla al inicio del Acto II (cap. 1); todos acaban en bandos distintos. |
 | Tema central | El amor puede justificar los peores crímenes. Confirmado. |
