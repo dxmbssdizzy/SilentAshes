@@ -1225,6 +1225,7 @@ Reglas de prioridad al retomar el proyecto:
 | **4 nov 2026 (v0.10)** | **El culto infiltrado en las grandes casas:** ya está dentro (consejeros, alquimistas, etc.) sin que las casas lo sepan; ellas creen usarlo y las usa a ellas. Es lo que hace posible la **captura de Seth** tras la liberación (la estructura que la victoria no desmanteló). Semilla plantada desde el Acto II. Relación con los Hijos de la Horca = PREGUNTA ABIERTA. | **§15 (nueva subsección «El culto infiltrado»).** |
 | **4 nov 2026 (v0.10)** | **Amenaza «unidos por el miedo» (ref. Halo):** cuando la guerra civil esté enconada, irrumpe una amenaza de otra escala que fuerza a cooperar a los enemigos. **Identidad PREGUNTA ABIERTA:** el propio Seth→Mago del Cataclismo **o** el villano creado por la fe (§14), o ambos fundidos/escalonados. | **§15 (nueva subsección «La amenaza mayor»).** |
 | **4 nov 2026 (v0.13)** | **La profecía del VARÛNK — el rey que no arde:** una **sola** profecía en toda la obra (texto fijo e idéntico en todos los reinos; el viejo continente añade una coletilla de boca en boca). Habla **de Seth** (secreto de autor, nunca enunciado); la ambigüedad vive en las **citas de personajes** que la malinterpretan (cero narrador). Señuelos/conejillos de indias: Magnus, el hijo de Aura, Harkon. | **§23 (nueva sección); A91.** |
+| **4 nov 2026 (v0.13)** | **Lo mágico en el mundo:** vive en los márgenes, raro; entra por el viejo continente y Veldris, normalizado pero sin escalada (wyverns en Veldris). **NO** hay residuos de ceniza ni criaturas de los ciclos (la ceniza es solo de Seth). Los cuervos del Vidente = magia suya, no fauna. Reliquias pre-Guerra Rúnica = exageradamente raras, dan poder enlatado. **La Quilla Viva:** la nave de Harkon hecha sobre una bestia marina pre-Rúnica (navega sin viento, se repara con muertos); la bestia **sigue viva** y lo tolera porque huele su sed de poder — lo usa a él. | **§24 (nueva sección); A92.** |
 
 ---
 
@@ -1283,3 +1284,36 @@ La historia será más fuerte si ninguno de estos caminos cancela a los demás: 
 2. **Cero narrador.** Prohibido que la voz narrativa diga de quién habla, por qué, o qué significa. Solo personajes interpretándola, siempre con comprensión parcial o errónea.
 3. **Sin elemento-muleta.** No apoyarse en «ceniza» como pista de la profecía ni repetir la fórmula del fuego fuera del verso. La única mención del fuego es la del texto literal.
 4. **Ambigüedad activa.** Cada vez que un personaje la cite, que sea para señalar a un candidato distinto. El lector arma la verdad por descarte, con el tiempo.
+
+---
+
+## 24. Lo mágico en el mundo: criaturas y reliquias — CANON (v0.13)
+
+> **Principio rector.** La magia casi se extinguió en la Guerra Rúnica y el mundo la teme (§4). Por tanto, lo mágico **no es un bestiario exótico de catálogo**: vive en los **márgenes**, es raro, y cuanto más cerca del centro civilizado (Adoral), más escondido y olvidado. Lo mágico **entra en escena desde el viejo continente y Veldris**, donde está más **normalizado** —pero **sin gran escalada**: fauna rara que allí es cotidiana, no un festival de hechicería. Adoral sigue siendo el sitio donde esto es imposible/olvidado.
+
+### Lo que NO existe (corrección CANON)
+
+- **No hay residuos de ceniza ni criaturas nacidas de los ciclos.** La **ceniza es exclusivamente de Seth** — el Mago del Cataclismo es **lo último y único de la ceniza**. No existe «fauna de ceniza», ni bestias petrificadas ambientales, ni monstruos de los ciclos. Cualquier idea previa de «residuos de ceniza» queda **descartada** (protege la unicidad de Seth).
+- **Los cuervos/urracas del Vidente NO son una especie reliquia.** Son **magia que el Vidente usa** (formas que crea/anima para ver, guiar, redirigir — cf. §4, §14, §17). No son animales mágicos; son una manifestación de su don. No desarrollarlos como fauna.
+
+### Categoría única viva: reliquias pre-Guerra Rúnica — EXAGERADAMENTE RARAS
+
+- **Qué son:** restos/objetos/criaturas de la época en que el mundo tenía más magia, anteriores a la Guerra Rúnica. Hoy son **casi mito** — quedan poquísimas. No son comunes ni siquiera en el viejo continente: son *el* tesoro, *la* leyenda.
+- **Cómo dan poder sin romper el sistema de magia (§4):** una reliquia contiene **poder enlatado** (como un tomo, pero vivo y terrible). Quien la porta **no paga el precio de la comprensión** —no es mago, no se vacía— porque no comprende nada: solo **usa** lo que la reliquia ya contiene. Por eso un bárbaro sin don puede blandir algo cósmico. (Mismo principio que los tomos: ejecutar sin comprender.)
+
+### Fauna normalizada del viejo continente y Veldris — CANON (sin escalada)
+
+- Allí conviven con animales que en Adoral serían imposibles, y lo tratan como **normal**. Choque cultural deliberado: Seth y Magnus se asombran; los del viejo continente se ríen de ellos.
+- **Wyverns en Veldris — CANON:** el archipiélago de Veldris tiene **wyverns** (fauna local, no monturas de ejército ni arma mágica; textura del lugar — refuerza que Veldris es «otro mundo» respecto a Veridia). Grado de domesticación/uso: PREGUNTA ABIERTA (a definir si son plaga, caza, símbolo heráldico de alguna casa, etc.).
+- **Habrá de todo**, pero siempre **dentro del worldbuilding actual** (sin romper el tabú, la Guerra Rúnica ni «la fe crea» §14). Dosificar: ambiente primero, amenaza cuando el viaje lo pida (Acto IV).
+
+### La Quilla Viva — la reliquia de Harkon — CANON (v0.13)
+
+> La reliquia pre-Guerra Rúnica que posee **Harkon** (el hermano pirata mayor, A87). Lo que lo consolida como potencia y motor de su subtrama: **está a punto de coronarse rey del viejo continente**.
+
+- **Qué es:** su **nave está construida sobre los restos de una bestia marina pre-Guerra Rúnica** — costillas por cuadernas, una «madera» que no es madera. Reliquia **exageradamente rara**, de las poquísimas que quedan.
+- **Poder (enlatado, no comprensión — §4):** la nave **navega sin viento**, **cierra sus propias heridas** (se repara sola) y **arrastra hacia sí a otros navíos**. En el mar, Harkon es **invencible** — por eso el viejo continente lo teme y por eso está a un paso de ser su rey. Harkon no es mago: solo porta la cosa.
+- **El filo (grimdark):** la quilla **tiene hambre**. Cada reparación se paga con **muertos** — repararla es ejecutar. Harkon lo ha vuelto método: **pierde hombres a propósito para alimentar a su barco**. Su poder lo va vaciando de gente y de alma. Un rey cuyo poder exige devorar a sus propios súbditos no reina: **devora**.
+- **El giro CANON (la bestia sigue viva):** Harkon **no la domó**. La bestia **no está muerta del todo** y lo **tolera** por una sola razón: huele lo que Harkon quiere —**poder**— y sabe que Harkon es la clase de hombre **capaz de conseguirlo**. No es montura: es un **segundo depredador en el mismo casco**, usando a Harkon como Harkon cree usarla a ella. (Paralelo deliberado: igual que las tres casas creen usar al culto y las usa él —§15—, y Harkon cree aliarse con el Mago del Cataclismo cuando lo sirve —A87—, **Harkon cree domar la Quilla, y la Quilla lo domó a él**.)
+- **Subtrama de Harkon (rey del viejo continente):** la Quilla es *por qué* puede aspirar al trono del mar. Pero es su trampa: su alianza con el Mago del Cataclismo (A87) entrega al monstruo mayor la única cosa de este mundo que juega en esa liga. El hombre que solo entiende el poder, montado por dos cosas que lo entienden mejor que él.
+- **PREGUNTAS ABIERTAS:** qué era exactamente la bestia; si Vortan sabe o sospecha lo que de verdad es la nave; qué pasa con la Quilla cuando Magnus salva a Vortan (A87) y el menor se vuelca del lado del Barro; si la bestia tiene un plan propio más allá de «seguir al poder».
