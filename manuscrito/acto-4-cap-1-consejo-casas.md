@@ -78,7 +78,35 @@ No había dicho una palabra en toda la noche. Ocupaba el extremo de la mesa, un 
 
 Los tres se quedaron mirándolo. Y lo raro —lo que hizo que la pulla se les muriera en la boca a los tres a la vez— fue que tenía razón, y que lo había dicho sin tomar partido por ninguno, lo cual, en aquella mesa, era casi un prodigio. El alquimista los había sacado de su propio barro y les había puesto delante, fría, la única pregunta que importaba.
 
-—El muro lo levantó el bastardo —dijo Edwyn, despacio, pensando—. Con las manos. Dicen.
+Aldair lo miró un rato largo antes de hablar. No le gustaba que una voz que no había pagado el derecho a estar en aquella sala le reordenara las prioridades, y menos que lo hiciera bien.
+
+—¿Cómo te llamas? —preguntó.
+
+—Un humilde trabajador más, general. —el alquimista inclinó la cabeza, con esa modestia que ya empezaba a sonar a burla—. Un alquimista al servicio de la casa Aurelvar. Mi nombre no le va a resolver el muro.
+
+—No —dijo Aldair, sin apartar los ojos de él—. Pero un hombre sin nombre que habla en una mesa de casas o es un criado que se ha olvidado de su sitio, o es alguien que ha venido a ofrecer algo y espera que se lo pidan. Y tú no tienes pinta de haberte olvidado de nada. —se inclinó—. Así que ahórrame el baile. Estás aquí porque tienes algo que vender. Dilo.
+
+Edwyn, que llevaba toda la noche estudiando al desconocido con la desconfianza instintiva del hombre que vive de saber quién es cada quién, entornó los ojos.
+
+—Esa es la pregunta que yo llevo haciéndome desde que entró —dijo Edwyn—. ¿Desde cuándo Aurelvar trae a sus herreros a las reuniones de regencia? Yo sé quién se sienta a esta mesa, lo sé todo de cada uno, es mi oficio. Y a este hombre no lo tengo fichado. —miró a Misael—. ¿Quién es, Misael? ¿Y por qué le dejas hablar por tu casa?
+
+Misael hizo un gesto vago, incómodo, el de quien no quiere dar explicaciones sobre un asunto que no controla del todo.
+
+—Trabaja para mí. Es bueno en lo suyo. Lo demás no os importa.
+
+—Todo lo que se sienta a esta mesa me importa —dijo Edwyn, suave, y la frase quedó flotando como una amenaza con buenos modales.
+
+El alquimista no pareció ofenderse. Al contrario: algo parecido a una sonrisa le rozó la boca, la de quien disfruta de que por fin le pregunten lo correcto.
+
+—El general tiene razón, y el señor de Cendrel también —dijo—. Con el permiso de mi patrón. —miró a Misael, una venia breve, pidiendo licencia para hablar; Misael, a regañadientes, se la concedió con un gesto—. He venido a ofrecer dos cosas. La primera, armas. No las de siempre; no acero que cualquier herrero del puerto os forja más barato. Armas que hacen lo que el acero corriente no hace, salidas del taller que la casa Aurelvar sostiene y del que, imagino, los señores prefieren no saber demasiado. —dejó eso ahí, sin detallarlo—. La segunda, y más importante para lo que nos ocupa: a sus magos puedo oponerles a alguien que entiende de qué están hechos. Un soldado no sabe pelear contra un hombre que le tuerce la espada en la mano, general, tiene usted toda la razón. Pero es que un soldado no debería pelear contra eso. Eso no es un enemigo para un soldado. Es un enemigo para mí.
+
+—«Para ti» —repitió Aldair, con sorna—. Un hombrecillo con delantal contra los que vuelven el acero polvo.
+
+—Un hombrecillo con delantal que sabe una cosa que a ustedes les cuesta aceptar —dijo el alquimista, y por primera vez endureció el tono, apenas—. Que eso que llaman magia no es un milagro ni una maldición. Es una ciencia. Una como otra cualquiera: tiene reglas, tiene precios, tiene límites. Lo que pasa es que es una ciencia que no se cuenta con números, y por eso les da miedo, porque todo lo que no se puede meter en un libro de cuentas les parece cosa de dioses o de demonios. No lo es. Es solo una contabilidad distinta. Y yo llevo media vida aprendiendo a llevarla.
+
+Aquello —lo de la contabilidad distinta— le cayó mal a Misael, y se le notó: frunció el gesto, como si le hubieran tocado algo propio. Para Misael no había más contabilidad que la de los números, el número era la medida de todas las cosas, el número era lo sagrado. Oír a un subalterno decir que había cuentas que los números no alcanzaban era casi una herejía. Pero no lo contradijo. Porque en el fondo, muy en el fondo, debajo de la molestia, Misael sabía que el hombre tenía razón; lo había visto esa misma noche, en el informe de sus propios sacos desaparecidos: había cosas que se le escurrían del libro de cuentas, y esa, precisamente, era la que acababa de arruinarle la noche.
+
+—El muro lo levantó el bastardo —dijo Edwyn al fin, despacio, volviendo al asunto, porque Edwyn nunca dejaba que una conversación se le fuera de las manos—. Con las manos. Dicen.
 
 —Con las manos —confirmó Aldair—. Otro de los que tienen marcas.
 
@@ -105,6 +133,12 @@ La palabra cayó mal en la sala. Aldair resopló. Edwyn frunció el gesto.
 —Los isleños —dijo Aldair, con el desprecio de tierra firme hacia todo lo que viene del agua—. Esos mercachifles del archipiélago. Antes muerto que pedirle nada a un Belcaro.
 
 —Nadie quiere pedirle nada a Veldris —dijo Edwyn—, y por una buena razón. Llevan una generación lamiéndonos las botas y buscando la grieta por donde meter el pie en el continente. Dale la mano a un isleño y te encuentras su brazo entero dentro de casa antes del invierno. Es exactamente lo que no necesitamos: un cuarto jugador en una mesa que ya no aguanta a tres.
+
+—No os habléis como si Veldris solo tuviera oro —dijo Misael—. Belcaro tiene barcos, y los barcos traen cosas. Grano, sí. Pero también hombres. Mercenarios de los que no se quedan en casa cuando se les paga bien. —se recostó—. Vosotros lloráis que no podemos usar enteros nuestros tres ejércitos porque estamos ocupados vigilándonos. Pues traigamos un cuarto que no tenga que vigilar a nadie, porque no juega a esta mesa. Un ejército prestado, que no sea de ninguno de los tres, para estrellarlo contra ese muro sin que ninguno de nosotros gaste su propia sangre. El que ponga la soga al cuello del Barro con tropa ajena no le debe nada a los otros dos.
+
+—Un ejército de Veldris en tierra firme —dijo Aldair, y soltó una risa seca, sin humor—. Lo que faltaba. ¿Y qué nos traen, elefantes? —miró a Misael de reojo, y la pulla le salió redonda—. Sería lo suyo. Una casa que lleva un elefante en el estandarte pidiéndole la bestia prestada a los isleños porque la suya no sabe hacer otra cosa que comer grano y cagarlo. Muy a tu altura, Misael.
+
+Edwyn disimuló apenas la sonrisa. Misael apretó los labios —el elefante dorado era el orgullo de su casa, y que lo usaran para reírse de él, la misma noche que le habían vaciado los almacenes, le escoció más de lo que dejó ver—, pero no mordió el anzuelo. Tenía la cabeza en otra parte.
 
 —Lo sé —dijo Misael—. Lo sé mejor que vosotros. —y entonces, mientras lo decía, algo se le removió por dentro. Lo que había empezado como una propuesta a regañadientes —mendigar a los isleños, humillarse ante Belcaro— se le torció de pronto en otra cosa. Porque pensar en Belcaro era pensar en una alianza, y pensar en una alianza era pensar en qué podía poner él sobre la mesa que a los isleños les resultara irresistible, y ahí, en ese punto exacto del pensamiento, se le cruzó una cara. Una cara que llevaba toda la noche maldiciendo. La prima inútil. La de las ramas bajas. La que llevaba un día sin aparecer y le tenía sin cerrar una cuenta del puerto.
 
