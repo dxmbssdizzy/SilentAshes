@@ -52,13 +52,29 @@ Estaba Aldair Dravon.
 
 Iliana se quedó clavada en el umbral medio segundo. Lo justo. Lo suficiente para entenderlo todo de golpe, de la manera en que se entienden las cosas de verdad, no con la cabeza sino con el estómago: que Jerah no estaba, que en su sitio mandaba Dravon, que los hombres de la puerta llevaban el distintivo de Dravon cosido junto al de la corona, que la Corte Dorada —*su* Corte, el templo del caballero de la espada en alto, lo único limpio que aquel reino le había ofrecido nunca— ya no servía a la corona ni a su capitán. Servía a una casa. Estaba comprada, de arriba abajo, de la puerta al mando, y ella acababa de meterse andando en la boca del lobo con un discurso ensayado para un capitán que ya no estaba allí.
 
-Uno de los oficiales la vio en el umbral.
+Un oficial la vio en el umbral y abrió la boca para echarla, pero fue otra voz la que habló primero.
 
-—¿Qué quieres? —No era una pregunta hostil todavía. Era la pregunta rutinaria de un hombre ocupado a una silueta que estorba en una puerta. Pero detrás de él, Aldair Dravon levantó un poco la cabeza del mapa, no del todo, lo justo para registrar que había alguien nuevo en la habitación, y a Iliana el instinto viejo le gritó que si aquel hombre le veía bien la cara y se la guardaba —y Aldair Dravon era de los que se guardan las caras—, estaba muerta.
+—¿Buscas algo?
 
-—Perdón —dijo, y bajó la voz y los ojos, y cambió de piel en un parpadeo: dejó de ser una soldada con un recado y se volvió lo que nadie mira, una criada, una recadera, una mujer sin importancia que se ha equivocado de puerta—. Me han mandado con un aviso para la intendencia y me he perdido. Toda la casa está cambiada. Pido disculpas, señor.
+Era Aldair. No se había vuelto del todo; seguía con medio cuerpo hacia el mapa, el mandoble viejo apoyado en la mesa, y le había hecho la pregunta por encima del hombro con el desinterés absoluto del que habla a un mueble que se ha movido solo. Para Aldair Dravon no había pasado nada: una mujer se había asomado a una puerta, y él, que llenaba cualquier habitación sin proponérselo, le había preguntado qué quería como quien espanta una mosca sin mirarla. Era lo más normal del mundo. Lo hacía cien veces al día.
 
-—La intendencia es por el otro lado. Abajo. —el oficial ya había perdido el interés—. Y no andes por aquí dando vueltas. Estos no son días para andar perdida por la Corte.
+Para Iliana, el suelo se abrió.
+
+Lo tenía a cuatro pasos. Al hombre que había segado a los suyos en la ribera al paso, sin prisa, con aquella economía que daba más miedo que la furia; al hombre cuya cara había visto desde lejos entre el humo deseando no volver a verla nunca. Y ahora le hablaba. Le había hecho una pregunta, y esperaba —a su manera distraída— una respuesta, y si la respuesta sonaba mal, o si la voz le temblaba, o si levantaba los ojos y en ellos había un gramo del odio de la ribera, aquel hombre dejaría de ver un mueble y empezaría a ver a una persona, y a las personas Aldair Dravon las recordaba.
+
+El corazón le golpeaba en la garganta. Por fuera no se le movió un músculo.
+
+—La intendencia, señor —dijo, y la voz le salió plana, aburrida, con el deje cansado de la sirvienta a la que mandan de un lado a otro—. Traigo un vale de grano para la intendencia y me he perdido con tanto cambio. Disculpe que haya entrado donde no debía.
+
+Aldair ya había vuelto al mapa antes de que ella terminara la frase. La mujer había dado una respuesta de mujer sin importancia, y por tanto era una mujer sin importancia, y Aldair Dravon no tenía tiempo ni memoria que gastar en lo que no importaba.
+
+—Abajo —dijo, sin mirarla, moviendo ya un dedo sobre el río dibujado en la pared—. Y cierra al salir.
+
+—Sí, señor.
+
+Fue el oficial quien añadió, por pura rutina:
+
+—Y no andes dando vueltas por aquí. Estos no son días para perderse en la Corte.
 
 —No, señor. Gracias, señor.
 
@@ -68,13 +84,15 @@ Fue al salir, en el patio de armas, cuando oyó lo otro.
 
 Dos oficiales jóvenes, apoyados en una columna, matando el tiempo con la lengua suelta de quien se cree a salvo entre los suyos. No le hablaban a ella; no la veían, era otra vez la recadera invisible, agachada fingiendo que se ataba una sandalia junto al abrevadero. Hablaban entre ellos, y uno se reía.
 
-—...pues que que se vayan, digo yo. Que crucen el mar y no vuelvan. Menos trabajo para nosotros.
+—...¿y sabes lo último que se cuenta? —uno se reía ya antes de contarlo—. Que los del barro andan preguntando por barcos. Por barcos, fíjate. ¿Tú te imaginas? ¿Te imaginas a esos muertos de hambre cruzando el Estrecho a pedirles ayuda a los del viejo continente?
 
-—No es tan sencillo. Dicen que el cabecilla ese, el del barro, anda mandando gente a los puertos. Preguntando por barcos. Por los del otro lado.
+—Anda ya.
 
-—¿Los salvajes? ¿Los del viejo continente? —el primero se rió más fuerte—. Están más locos de lo que creía. Antes de que esa gentuza les dé un solo barco, se comen al mensajero. En el Estrecho les partimos la cara hace treinta años, no lo han olvidado. Que vayan a mendigarles. Ojalá vayan. Ojalá crucen todos y se los trague el mar.
+—Te lo juro, es lo que se dice. Preguntando en los puertos por los salvajes de la otra orilla. —soltó una carcajada—. Pobres diablos. Les partimos la cara en el Estrecho hace treinta años y todavía se acuerdan; antes de que esos les presten un solo remo, se comen al que mandan a pedirlo. Me gustaría verlo, te lo digo. Me gustaría verlos subirse a un barco y cruzar, a ver si el mar nos ahorra el trabajo.
 
-—Yo solo digo lo que se dice. Que buscan aliados al otro lado del agua. El general no se ríe tanto como tú cuando lo oye.
+—El barro no tiene con qué pagarse una barca de pesca, cómo va a cruzar el mar. Habladurías.
+
+—Ya, ya. Si no digo que sea verdad. Digo que tiene gracia imaginárselo. Pobres diablos.
 
 Iliana se ató la sandalia muy despacio.
 
@@ -97,3 +115,25 @@ Llegó a la plazuela.
 La fuente seca seguía seca. El soportal seguía en sombra. La mujer que se quejaba de las naranjas se había ido, y en su sitio no había nadie, y en el escalón donde había dejado a Hope —*no te muevas, no hables con nadie, no vengas a buscarme*— tampoco había nadie.
 
 Hope no estaba.
+
+Iliana se quedó un segundo mirando el escalón vacío, con esa quietud helada del que ha perdido a alguien a su cargo y todavía no se permite el pánico. Después el pánico vino igual, por debajo, y lo convirtió en lo único que sabía hacer con el miedo: en movimiento.
+
+La buscó. La buscó como se busca a un crío en una feria, con el estómago en la boca y la cara de piedra, porque mostrar que buscas a alguien es decirle a la ciudad que ese alguien te importa, y en Adoral lo que te importa es lo que te pueden quitar. Recorrió las bocacalles de la plazuela una por una, metódica, preguntándose a cada paso por qué, por qué se habría movido, Hope no era tonta, Hope había dicho *no me muevo*; y a cada paso se contestaba lo mismo, con una certeza que le encogía el estómago: se había movido porque había visto algo. Porque la muchacha que lo llevaba todo en la cara, la que no sabía mirar para otro lado, la que había preguntado cómo podía la gente regatear naranjas mientras el mundo se moría al otro lado del río, había visto algo que no podía dejar pasar. Y eso, en una ciudad como aquella, no podía terminar bien.
+
+Siguió el rastro sin saber que lo seguía: una tendera que señalaba calle abajo con la boca torcida, un corrillo que se deshacía murmurando, el hilo de gente que en vez de huir de algo se acercaba, que es lo que hace la gente cuando ha pasado una desgracia buena de contar. Iliana fue contra esa corriente, hacia donde la corriente iba, apretando el paso, con la mano ya buscándose por instinto el pomo de la espada envuelta en los sacos.
+
+Desembocó en una plaza pequeña, de las de vecindario, con un pozo en el centro y ropa tendida de balcón a balcón. Y allí estaba el gentío, un anillo de curiosos apretados que miraban hacia dentro sin atreverse a entrar, con esa mezcla de horror y de apetito con que la gente rodea lo que no debería mirar. Iliana se abrió paso a codazos, el corazón otra vez en la garganta, y llegó al borde del círculo, y vio.
+
+En el centro del anillo había un hombre en el suelo. Boca arriba, en una postura que ningún cuerpo vivo elige, con un charco oscuro extendiéndosele despacio por debajo, entre las junturas de los adoquines. Era un hombre grande, bien vestido, de los de arriba; y sobre el pecho de la buena tela, bordado en hilo de oro que todavía brillaba a pesar de la sangre, Iliana reconoció al instante lo que no quería reconocer: un elefante. El elefante dorado. Aurelvar.
+
+Y de pie junto al muerto, sola dentro del círculo que nadie se atrevía a cruzar, estaba Hope.
+
+Tenía la espada de Dorn en la mano —la espada del leñador muerto, demasiado grande para ella, la que apenas sabía sostener— y la hoja goteaba. Le habían saltado gotas a la cara, una raya en la mejilla, un punteado en la frente, y no se las había limpiado, puede que ni lo supiera. No temblaba. Esa fue la parte que a Iliana se le clavó más hondo, la que no esperaba: que Hope no temblaba. Estaba muy quieta, muy derecha, mirando al hombre que acababa de matar con una cara que Iliana no le había visto nunca —ni en la masacre, ni en la huida, ni en la ribera—, una cara sin lágrimas y sin pánico, una cara que todavía estaba decidiendo qué sentir y que, mientras tanto, no sentía nada. La muchacha que lo llevaba todo en el rostro tenía, por primera vez, el rostro vacío.
+
+Alrededor, el murmullo del gentío: *ha sido ella, esa, la de la espada, lo ha matado ella, a un señor de Aurelvar, esa cría, ¿habéis visto?* Y detrás de Hope, medio ocultas contra la pared, agarradas unas a otras, había unas niñas —tres, cuatro, flacas, con los ojos enormes— que miraban a Hope como se mira lo imposible.
+
+Iliana lo entendió todo sin que nadie se lo contara. Lo entendió en el elefante del muerto, en las niñas contra la pared, en la espada que goteaba. Y lo primero que sintió —antes que el miedo de que las colgaran a las dos, antes que la urgencia de sacarla de allí— fue un reconocimiento viejo y terrible que le subió desde un sitio que llevaba años tapiado: *yo conozco esa cara. Esa cara vacía. Esa la he puesto yo.*
+
+—Hope —dijo, bajando al círculo, con la voz muy baja y muy firme, la voz con que se le habla a quien está al borde de algo—. Hope. Mírame. Soy yo.
+
+Y Hope, despacio, como quien vuelve de muy lejos, levantó los ojos del muerto y la miró.
