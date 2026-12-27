@@ -158,17 +158,17 @@ Se quedaron los dos de cara al muro, bebiendo agua mientras a su espalda el arra
 
 —¿A quién?
 
-—A un rey —dijo Jerah—. Uno al que serví treinta años.
+—A un rey —dijo Jerah—. Uno al que serví más de veinte años.
 
 Magnus se quedó muy quieto. Jerah no lo miraba a él, miraba el muro, pero había puesto las palabras ahí, en el aire, a propósito, como quien deja una carta sobre la mesa sin decir de quién es.
 
-—Entré en la Corte Dorada cuando tú ni habías nacido —siguió el viejo—, cuando Darius todavía olía a soldado de frontera y no a monarca. Y me quedé treinta años porque era el único hombre de arriba que trataba a los de abajo como si fueran gente. No era perfecto. Era lento, era cansado, se tragaba demasiadas cosas que no debería haberse tragado. Pero no mentía, y no robaba, y cuando hace veinte años un crío de las minas le llevó una queja por escrito, la leyó. Un rey que lee la queja de un minero. —negó con la cabeza—. En este reino eso es casi un milagro.
+—Entré en la Corte Dorada siendo un crío, cuando Darius todavía olía a soldado de frontera y no a monarca —siguió el viejo—. Y me quedé todo su reinado, veinte años largos, porque era el único hombre de arriba que trataba a los de abajo como si fueran gente. No era perfecto. Era lento, era cansado, se tragaba demasiadas cosas que no debería haberse tragado. Pero no mentía, y no robaba, y cuando hace veinte años un crío de las minas le llevó una queja por escrito, la leyó. Un rey que lee la queja de un minero. —negó con la cabeza—. En este reino eso es casi un milagro.
 
 —Lo sé —dijo Magnus, muy bajo.
 
 Jerah lo oyó. Y por el modo en que lo oyó —por cómo se le quedó la palabra colgada un instante antes de seguir—, Magnus supo que el viejo había entendido más de lo que ninguno de los dos iba a decir en voz alta. Pero Jerah no preguntó. Era un hombre de la vieja escuela: había cosas que uno no preguntaba, y la razón por la que el cabecilla del Barro bajaba la voz al hablar del rey muerto era una de ellas.
 
-—Lo mataron —dijo Jerah—. Las tres casas. No fue una caída por la escalera, eso es lo que dicen arriba y lo que repetirán hasta que se lo crean ellos mismos. Lo mataron entre los tres, con sus propias manos, para no poder traicionarse después. Y yo estaba en el castillo esa noche, y salí peleando, y lo único que pude hacer por el hombre al que serví treinta años fue no morirme, para poder contarlo. —tragó—. No es gran cosa, contarlo. Pero es lo que me dejaron.
+—Lo mataron —dijo Jerah—. Las tres casas. No fue una caída por la escalera, eso es lo que dicen arriba y lo que repetirán hasta que se lo crean ellos mismos. Lo mataron entre los tres, con sus propias manos, para no poder traicionarse después. Y yo estaba en el castillo esa noche, y salí peleando, y lo único que pude hacer por el hombre al que serví media vida fue no morirme, para poder contarlo. —tragó—. No es gran cosa, contarlo. Pero es lo que me dejaron.
 
 A su espalda, alguien empezó una canción que los demás no se sabían y que fue muriendo risa a risa.
 

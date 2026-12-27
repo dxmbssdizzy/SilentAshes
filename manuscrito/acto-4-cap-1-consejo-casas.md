@@ -48,7 +48,7 @@ Edwyn se quedó muy quieto.
 
 —¿Jerah Burdoun? ¿Tu capitán?
 
-—Mi capitán. —Aldair lo dijo con una inflexión nueva, más baja, y por eso mismo pesó más. Era la primera grieta que se le veía en la noche; hasta entonces había hablado de la ribera con la frialdad del que informa, y de pronto había algo personal debajo—. El mejor acero que ha tenido la Corte Dorada en treinta años. Leal al viejo rey hasta la náusea. Salió peleando de palacio la noche que... —una pausa mínima, la que se deja sobre un cadáver compartido— la noche del accidente del rey. Lo dimos por huido. Y esta noche me lo encontré al otro lado de mi propia espada.
+—Mi capitán. —Aldair lo dijo con una inflexión nueva, más baja, y por eso mismo pesó más. Era la primera grieta que se le veía en la noche; hasta entonces había hablado de la ribera con la frialdad del que informa, y de pronto había algo personal debajo—. El mejor acero que ha tenido la Corte Dorada en veinte años. Leal al viejo rey hasta la náusea. Salió peleando de palacio la noche que... —una pausa mínima, la que se deja sobre un cadáver compartido— la noche del accidente del rey. Lo dimos por huido. Y esta noche me lo encontré al otro lado de mi propia espada.
 
 —¿Te batiste con él? —preguntó Edwyn.
 
