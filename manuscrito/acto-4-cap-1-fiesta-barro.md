@@ -130,6 +130,12 @@ Algo se le cerró en la garganta, frío. No miedo de la gente: miedo de sí mism
 
 —...a todos —dijo, y le salió más ronco, y solo él supo por qué—. A todos los que no están en esta ribera y que deberían estar comiendo con nosotros. —levantó el cuenco, el del agua, y nadie supo que era agua ni importó—. No bebo por la victoria. La victoria es de ellos, no nuestra. Bebo por ellos. Que no se nos olvide ni uno. —y la frase, que otras noches habría dicho entera y limpia, esta noche se le quedó torcida en la boca, porque acababa de olvidar a uno delante de todos y era el único que lo sabía—. Que sepamos sus nombres. Porque el día que el Barro empiece a contar a sus muertos como números, ese día ya habremos perdido, aunque ganemos.
 
+Bajó el cuenco. Y antes de beber, añadió algo que no era suyo, algo viejo, de los que se dicen en los velatorios del arrabal cuando se entierra a alguien que murió mal; lo dijo bajo, casi para sí, pero en el silencio de la ribera lo oyeron todos, y muchos movieron los labios repitiéndolo, porque era de los dichos que todo el mundo del Barro mama de niño sin saber de dónde salió:
+
+—Que a los nuestros se los llevara la cierva —murmuró—, y no el astado.
+
+Y por toda la ribera, de boca en boca, bajito, la gente lo repitió con él —*la cierva y no el astado*—, una vieja oración de pobres por los que mueren de mala manera, el deseo de que a los suyos los recogiera la muerte mansa, la que lleva de la mano, y no la otra, la de las astas y el hambre, la que caza a los que caen con miedo. Nadie en aquella ribera habría sabido decir si la cierva y el astado eran dioses, o cuentos para que los niños no preguntaran dónde iban los muertos, o algo que de verdad esperaba al final del último camino. Pero todos, hasta los que no creían en nada, bebieron por que a sus muertos se los hubiera llevado la buena.
+
 Y el Barro entero, borracho y lleno y vivo, bebió en silencio por sus muertos, mil cuencos alzados a la vez contra el fuego, y durante ese silencio no hubo príncipe ni santo ni leyenda, solo un pueblo acordándose de los suyos. Solo Magnus, de pie en la barca, con el cuenco en alto y la sensación nueva y helada de que entre él y sus muertos acababa de abrirse una grieta por la que ya se le había caído uno, y de no saber cuántos más faltaban, ni cómo comprobarlo, ni a quién preguntárselo.
 
 Cuando el silencio se rompió, se rompió en abrazos, y Magnus bajó de la barca, y buscó con los ojos el fondo en sombra donde estaba Aura, y echó a andar hacia allí.
