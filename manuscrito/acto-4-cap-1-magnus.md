@@ -96,6 +96,20 @@ Nadie dijo nada. Jerah bajó los ojos, incómodo de estar presente en algo tan d
 
 Y se fue, con el frío de la noche colándose un instante por la puerta abierta, dejando el cuartucho más vacío de lo que debería dejarlo una sola persona al salir.
 
-Magnus se quedó mirando la puerta cerrada. Jerah carraspeó, recogió su cuenco de caldo frío, y dijo lo que los tres estaban pensando:
+Magnus se quedó mirando la puerta cerrada más tiempo del que hacía falta.
 
-—Bueno. Pues ya no es «déjame pensarlo». —miró el dedo de Corm, todavía apoyado en la madera desnuda del plano—. Ahora es «cuándo zarpamos».
+Un cuarto de hora antes, la idea de Corm era eso: una idea. Buena, desesperada, del tamaño de una locura, pero una idea, de las que un hombre prudente deja reposar una noche antes de decidir. Magnus había dicho «déjame pensarlo» y lo había dicho en serio: quería pensarlo. Quería hacer las cuentas otra vez, medir el riesgo de dejar el Barro sin cabezas, sopesar si valía la pena jugarse un pueblo entero a una travesía con los dados de un desertor. Eso quería, hacía un cuarto de hora. Lo militar se sopesa. Lo militar espera.
+
+Pero Aura había dicho una cosa más, al final, deprisa, «pequeña, que no os afecta», y esa cosa no era militar, y esa cosa no esperaba. *Me mira como se mira una moneda antes de gastarla.* Magnus había oído muchas malas noticias aquella tarde —doscientos hombres contra tres ejércitos, nueve magos con jaqueca, un reloj corriendo hacia Veldris— y todas las había encajado con la frialdad del que lleva meses encajando malas noticias. Esa no. Esa se le había quedado atravesada, debajo de todo lo demás, en el sitio nuevo y peligroso que aquella mujer le había abierto sin permiso: *van a venderla. Van a cogerla a ella, a la única persona de este mundo con la que no tengo que fingir, y la van a poner sobre una mesa como una ficha para cerrar el trato que nos mata a todos. Y lo van a hacer mientras yo estoy aquí, haciendo cuentas.*
+
+Y ahí, sin ruido, sin que se le notara en la cara, a Magnus se le acabó de decidir lo que las cuentas no le habían decidido.
+
+Porque las cuentas le decían que cruzar el agua era una apuesta demasiado grande. Pero las cuentas no sabían lo de Aura. Y Magnus, que era un hombre de cuentas los días buenos, acababa de descubrir que había dejado de ser solo eso: que ahora, por debajo del líder que calculaba, había un hombre que no estaba dispuesto a quedarse de brazos cruzados viendo cómo el mismo poder que mató a su padre convertía a Aura en moneda de cambio. Si se quedaba, el reloj corría y, cuando se cerrara la ventana, no solo caería el Barro: la habrían vendido a ella, lejos, a una casa de islas, atada a un desconocido, y él lo habría permitido por prudencia. Y había cosas que Magnus podía permitir por prudencia, pero esa, descubrió, no era una de ellas.
+
+Cruzar el agua no cambiaba solo la guerra. Movía el tablero entero. Y un tablero en movimiento era un tablero en el que todavía se podía impedir que la vendieran.
+
+—¿Magnus? —Jerah lo miraba, extrañado del silencio—. ¿En qué estás?
+
+Magnus apartó los ojos de la puerta. Cuando habló, la voz le salió serena, resuelta, sin rastro del «déjame pensarlo» de hacía un cuarto de hora, y ni Jerah ni Corm supieron —no podían saberlo— que lo que acababa de inclinar al Príncipe del Barro no había sido ninguna de las razones buenas que habían puesto sobre la mesa, sino la peor, la más humana, la que ningún consejero habría firmado: una mujer con el embozo subido que acababa de decir que iban a gastarla.
+
+—En que ya no hay nada que pensar —dijo Magnus—. Zarpamos. En cuanto esté todo atado, zarpamos. —miró el dedo de Corm, todavía apoyado en la madera desnuda del plano, y lo apartó él mismo, despacio, poniendo el suyo en su lugar, como quien reclama una ruta—. Que empiecen a preparar las provisiones mañana. Y que nadie, fuera de esta habitación, sepa todavía adónde vamos.
