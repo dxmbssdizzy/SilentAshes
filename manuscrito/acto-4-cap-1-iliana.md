@@ -124,38 +124,76 @@ Esperaron al pie del muro un rato largo, bajo el amanecer gris, con las niñas t
 
 Y cuando le vio la cara, el suelo se le movió.
 
-Porque Iliana conocía esa cara. La había tenido delante, firme, por última vez el día que un capitán de la Corte Dorada le encomendó en persona escoltar un «activo valioso» desde Mildraugh, con un sello raro que ni él entendía del todo, y le dijo que aquella misión era su puerta a la Corte. El hombre que podía haberla hecho entrar en lo único que de niña quiso ser. El mismo. Más viejo, más gastado, vestido de arrabal en vez de oro, pero el mismo.
+Porque Iliana conocía esa cara. La había tenido delante, firme, por última vez el día que un capitán de la Corte Dorada le encomendó en persona escoltar un «activo valioso» desde Mildraugh, con un sello raro que ni él entendía del todo, y le dijo que aquella misión era su puerta a la Corte. El hombre que podía haberla hecho entrar en lo único que de niña quiso ser. El mismo, vestido de arrabal en vez de oro, pero el mismo.
 
 —¿Capitán? —dijo, y la palabra le salió de un sitio muy antiguo, de la soldada que había querido ser antes de que el mundo le enseñara lo que de verdad era la Corte.
 
-Jerah se detuvo. La miró. Miró la armadura robada, el pelo suelto, las once crías, y en su cara dura fue armándose el reconocimiento como se arma un rompecabezas que uno había dado por perdido.
+Jerah se detuvo. La miró. Miró la armadura robada, el pelo suelto, las once crías, y en su cara dura fue armándose el reconocimiento como se arma un rompecabezas que uno había dado por perdido. No tardó en reírse en voz baja.
 
-—Valebrand —dijo al fin, y no era una pregunta—. Iliana Valebrand. Te mandé a Mildraugh y no volviste. Te di por muerta en el camino, como a todo lo que mandé aquel año. —negó despacio, con algo que en un hombre menos seco habría sido emoción—. Y aquí estás. Con media Corte Dorada robada a la espalda y un carro lleno de crías. Los dioses tienen un humor que no les perdono.
+—Valebrand —dijo al fin, y no era una pregunta—. Iliana Valebrand. Te mandé a Mildraugh y no volviste. Te di por muerta en el camino, como a todo lo que mandé en tantos años. —negó despacio, con algo que en un hombre menos seco habría sido emoción—. Y aquí estás. Con media Corte Dorada robada a la espalda y un carro lleno de crías. Los dioses tienen un humor que no les perdono.
 
 —Capitán —repitió Iliana, porque no le salía otra cosa—. Creí que estaba sola en esto.
 
-—Ya no hay capitán —dijo Jerah—. Hay un viejo que cuida un muro. Pero el nombre todavía responde, veo. —miró a las niñas, y algo se le ablandó en la cara—. Traéis once bocas más a un sitio que no llega a alimentar las que tiene. Y aun así, bienvenidas sean. Aquí nunca sobró la gente; solo faltó siempre el pan. Ya veremos cómo. —y entonces volvió a Iliana, y fue él quien, sabiendo lo que ella venía a preguntar sin que lo preguntara, soltó el nombre que lo cambiaba todo—. Si has llegado hasta aquí preguntando por el Barro, hay algo que querrás saber antes que nada. Un chico. Se pasó tres días preguntando por ti antes de irse. Alta, el pelo recogido, se mueve como una soldada, decía. Daba tu descripción a todo el que cruzaba la ribera. Seth. ¿Lo conoces?
+—Ya no hay capitán —dijo Jerah—. Hay un viejo que cuida un muro. Pero el nombre todavía responde, veo. —miró a las niñas, y algo se le ablandó en la cara—. Traéis once bocas más a un sitio que no llega a alimentar las que tiene. Y aun así, bienvenidas sean. Aquí nunca sobró la gente; solo faltó siempre el pan.
 
-—Lo conozco —dijo Iliana, y la voz le salió rara—. Lo saqué yo de una emboscada. Lo perdí en el río, en la Guerra del Grano. Lo di por... —no terminó—. ¿Está vivo? ¿Está aquí?
+A medida que ingresaron al Barro, la poca gente que estaba despierta a aquellas horas observaba de cierta forma, incrédulos. El mismo uniforme que trataba de asesinarlos alguna vez, ahora caminaba con libertad entre las calles teniendo una fila de niñas detrás. Pero el rostro de Iliana no concretaba, y era exactamente el motivo por el cual la gente terminaba de ignorarla. El Barro siempre recordaba, e Iliana había sido uno de ellos. Hacía mucho tiempo, pero lo suficiente.
 
-Y Jerah, que llevaba toda la conversación sabiendo lo que iba a tener que decir y a quién, bajó la cabeza un momento, porque aunque fuera un viejo duro no le gustaba ser el que apaga una esperanza recién encendida.
+—Es… un alivio verlo con vida, Capitán. Aldair asumió el control de la Corte, lo vi con mis propios ojos cuando me infiltré, y pensé que eso significaba que usted habría—
 
-—Está vivo —dijo—. Vivo y entero, o lo estaba esta madrugada. —hizo una pausa—. Pero no está aquí. Zarpó al alba. Hoy. Con Magnus y con otro, al otro lado del agua, a buscarnos un ejército que no tenemos. —miró el sol que apenas despuntaba sobre el paso por el que ellas acababan de bajar—. Os habéis cruzado con ellos por unas horas. Si hubierais llegado anoche... —no terminó tampoco—. Pero no llegasteis anoche. Llegasteis hoy. Y hoy ya no están.
+—Lo sé. Pero sobreviví, Iliana. —interrumpió, suspirando con pesadez mientras veía la larga fila de niñas detrás—. Ya no soy más Capitán, deja esa formalidad. No podría serlo. No de esa Corte Dorada.
 
-Iliana se quedó mirando el río, el muro, el arrabal que despertaba, con las once niñas a su espalda y la armadura prestada pesándole de pronto como pesa lo inútil. Un día. Habían llegado un día tarde. Y en algún sitio de su pecho, el nombre de Seth —vivo, vivo después de todo, vivo y a unas horas de mar de distancia— le dolió más vivo que muerto, porque a un muerto se le llora y se acaba, pero a un vivo que se te acaba de escapar por un día se le persigue con el alma el resto de la vida.
+—Es… una pena.
 
-Y entonces se acordó del mensaje. Del otro. Del que le había dado la mujer del almacén, la del elefante, la que se iba al otro lado del agua.
+—¿Pena? —Jerah soltó un sonido que no era del todo risa—. Pena es la palabra bonita.
 
-—Hay un mensaje —dijo, despacio, atando cosas que todavía no sabía que encajaban—. Para el que manda. Para... el Príncipe, dijo ella. Una mujer del almacén nos dejó salir a cambio de que lo trajéramos. —miró a Jerah—. Dijo: *decidle a Magnus que Aura no vuelve. Que se la llevan al otro lado del agua. Que no la busque, que no la espere.* —vio la cara del viejo cambiar, endurecerse, entender—. ¿Quién es Aura?
+—La vi por dentro —dijo Iliana, bajando la voz—. Lo que es ahora. Lo que vende. A las niñas que traigo las sacamos de un almacén con el elefante de Aurelvar en el dintel, y los que vigilaban la puerta llevaban el mismo oro que yo soñé con llevar de cría. —se rió sin ganas—. Me pasé la vida queriendo entrar en algo que, por dentro, era eso.
 
-Jerah cerró los ojos un segundo.
+—Todos queríamos entrar en algo que no existía —dijo Jerah—. La Corte que yo juré servir se murió con el rey. Lo que mandó Aldair a por mí no era una Corte. Era una jauría con las mismas correas. —se tocó, sin pensarlo, un punto del costado, como quien comprueba una herida vieja—. Tú te infiltraste y saliste. Yo tardé treinta años en salir, y salí corriendo. No sé cuál de las dos es más vergüenza.
 
-Porque él sí sabía quién era Aura. Él había estado en la mesa coja cuando Magnus dijo *cuídala* escondido en un plural. Él sabía que el muchacho se había echado al mar, en parte, para mover un tablero en el que todavía se podía impedir que la vendieran. Y ahora tenía delante a dos mujeres que traían, un día tarde, el mensaje de que ya la habían vendido, de que ya estaba hecho, de que Magnus había zarpado hacia un peligro mortal para salvar algo que, mientras él cruzaba el agua, se perdía a su espalda sin remedio. Un mensaje que no había manera de hacerle llegar. Un *no vuelve* lanzado a un hombre que ya no estaba para oírlo.
+—Usted salió con algo que proteger —dijo ella—. Yo salí con las manos vacías.
 
-—Es la mujer por la que ese muchacho acaba de echarse al mar —dijo Jerah al fin, muy bajo—. Y vosotras acabáis de traerme la noticia de que se echó al mar para nada, un día después de que ya no pueda hacer nada con ella. —negó, despacio, con la amargura del que colecciona las cosas que llegan tarde—. Cartas. Siempre llegan tarde las cartas en esta historia. Las de los muertos y las de los vivos. Todas tarde.
+—Saliste con once crías. —Jerah miró la carretilla—. No me parecen las manos vacías.
 
-Se quedaron los tres en silencio al pie del muro, en la primera luz, con once niñas rescatadas temblando de frío y de alivio a su espalda —una victoria, una victoria de verdad, pequeña y entera—, y con el sabor amargo de haber ganado algo el mismo día en que, sin saberlo, se había perdido otra cosa más grande al otro lado del agua.
+Y en ese «no me parecen las manos vacías» había más consuelo del que un hombre así solía repartir, y los dos lo supieron, y ninguno lo dijo.
 
-—Entrad —dijo Jerah por fin, recogiéndose, volviendo al oficio, que era su manera de seguir en pie—. Hace frío, y esas crías llevan toda la noche en una carretilla. Ya lloraremos lo que haya que llorar cuando estén calientes. En el Barro se hace así: primero se mete a la gente bajo techo, y después, si queda tiempo, se llora. Casi nunca queda tiempo. —echó a andar hacia el arrabal, y por encima del hombro, a Iliana, con algo que casi era bienvenida—: Valebrand. Tu chico volverá. Esa clase de tonto siempre vuelve. Y cuando vuelva, estarás aquí, y será mejor noticia que la que yo acabo de darte. Agárrate a eso mientras tanto. Yo me agarro a menos.
+Jerah se volvió entonces hacia el muro y repartió órdenes con la soltura de quien lleva toda la vida mandando aunque ya no mande nada: que bajaran mantas, que encendieran el fuego grande del refugio de la plaza, que a las crías se les diera de comer antes que a nadie, caliente, aunque hubiera que raspar la olla de la ronda. La gente del Barro obedeció sin rechistar, porque al viejo se le obedecía no por rango sino por costumbre, y en un momento las once niñas descalzas pasaron de ser una carga que nadie podía alimentar a once pares de manos frías que un arrabal entero se puso a calentar.
 
-Iliana empujó la carretilla hacia el Barro, bajo el muro que un hombre había levantado con las manos, hacia el arrabal pobre asentado sobre sus propias minas muertas, y pensó —mirando aquel sitio derrotado y vivo— que de todos los lugares del mundo donde podía haber ido a parar la cría vendida que fue una vez, había acabado llegando, un día tarde y con once crías robadas, al único que se parecía a ella: pobre, terco, construido sobre lo que le habían quitado, y todavía, contra todo, de pie.
+Fue entonces cuando Iliana buscó a Hope con la mirada y la llamó con un gesto.
+
+—Esta es Hope —dijo, y hubo en su voz algo que no era costumbre poner, casi un orgullo—. Viene conmigo. Me salvó la vida más de una vez en el camino, y no exagero para que la trate bien. La trata bien porque se lo ha ganado.
+
+Jerah miró a la muchacha de arriba abajo, pero no como había mirado el guardia del muro; la miró como se mira a alguien a quien se le va a confiar algo. Y lo que hizo fue inclinar la cabeza, despacio, con una cortesía rara en un sitio como aquel, una cortesía de otro tiempo.
+
+—Bienvenida, Hope —dijo, y la dureza se le ablandó entera—. Si cuidaste de esta terca, cuidaste de lo mejor que pisó la Corte Dorada, aunque la Corte no lo supiera. En el Barro estarás bien. Aquí todos cuidamos de todos; es lo único que nos ha quedado y no pensamos perderlo.
+
+Hope, que venía de una Corte que la había querido muerta y de una plaza que casi la cuelga, no supo bien qué hacer con que un viejo armado le hablara con ternura, y se limitó a asentir.
+
+—Ve con ellas —le dijo Iliana, más suave de lo que solía—. Que no se asusten con la gente nueva. Tú sabes cómo. Yo tengo que hablar con él.
+
+Hope fue con las novicias. E Iliana se quedó a solas con Jerah, al abrigo del muro, con el arrabal despertando alrededor, y solo entonces, sin niñas delante, sacó lo que traía atravesado desde el almacén.
+
+—Hay un mensaje —dijo—. Para el que manda. Para el Príncipe, lo llamó ella. Una mujer del almacén nos dejó salir a cambio de que lo trajéramos. —midió las palabras, porque algo le decía que pesaban—. Dijo: *decidle a Magnus que Aura no vuelve. Que se la llevan al otro lado del agua. Que no la busque, que no la espere, que haga lo que tenga que hacer como si ella no existiera.*
+
+Vio la cara del viejo cambiar. Endurecerse. Entender.
+
+—¿Quién es Aura? —preguntó Iliana.
+
+—Es por quien ese muchacho se echó al mar esta madrugada —dijo Jerah, muy bajo—. Magnus. El Príncipe, como lo llaman ahora los del arrabal, aunque él escupiría la palabra. Zarpó al alba, a buscarnos un ejército al otro lado del agua. —cerró los ojos un segundo—. Y zarpó con el corazón hecho pedazos, Iliana. Movió cielo y tierra por sacarla de donde la tenían. Se fue creyendo que todavía había tiempo. Esperándola. —abrió los ojos, y había en ellos la amargura del que colecciona las cosas que llegan tarde—. Y tú me traes, un día después, la noticia de que ya no lo había. Que mientras él cruzaba el mar por ella, a ella ya se la habían llevado por el otro lado.
+
+—¿No hay manera de hacérselo llegar?
+
+—Ninguna. Está en el agua. —Jerah negó, despacio—. Cartas. Siempre llegan tarde las cartas en esta historia. Las de los vivos y las de los muertos. Todas tarde.
+
+Iliana se quedó mirando el río, el muro, el arrabal que despertaba. Un día. Habían llegado un día tarde a todo. Y sin embargo había una pregunta que no se le iba de la garganta, que había cargado desde la ribera, desde el nombre que el guardia soltó, desde antes de saber que este viejo sería quien se lo confirmara.
+
+Jerah la vio con la pregunta en la cara y, porque la conocía, se adelantó a ella.
+
+—Antes de que preguntes —dijo—. Hubo un chico que se pasó tres días dando tu descripción a todo el que cruzaba la ribera. Alta, el pelo recogido, se mueve como una soldada, decía. Que la perdió en un río y que no se lo perdonaba. —la miró—. Que si aparecía una mujer así, que la cuidaran, que le dijeran que él la buscó. Se llamaba Seth. Y me contó cómo llegó al Barro medio ahogado, y cómo alguien lo había sacado de una emboscada antes de eso jugándose el cuello. —hizo una pausa—. Supongo que ese alguien eras tú.
+
+A Iliana se le movió el suelo por segunda vez aquella mañana. Porque lo había dado por ahogado en la Guerra del Grano. Porque lo había llorado como se llora a los muertos, en seco, sin tiempo, y había seguido andando. Y ahora un viejo le decía que había vivido, que había preguntado por ella, que había dejado su nombre en manos ajenas por si ella aparecía.
+
+—¿Está vivo? —dijo, y la voz le salió de muy abajo.
+
+—Vivo y entero —dijo Jerah—. O lo estaba esta madrugada.
+
+—¿Dónde está?
