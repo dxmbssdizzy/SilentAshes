@@ -76,7 +76,11 @@ Iliana la miró un momento más, grabándose la cara por si acaso —era su ofic
 
 —Si llegamos, se lo decimos.
 
-—Llegad —dijo Aura, y les abrió la puerta a la noche.
+Aura se llevó la mano al cuello, se soltó algo de debajo del manto —una insignia de oro, pequeña, un elefante en relieve que colgaba de una cadena fina— y se lo puso a Iliana en la palma, cerrándole los dedos encima.
+
+—Entonces llevaos también esto —dijo—. En el paso de montaña os pararán los de Dravon. Enseñadlo, no digáis nada, y mirad a quien pregunte como si pudierais hacer que lo degollaran mañana. Esto abre fronteras que una espada no abre. —apretó, un instante, la mano cerrada de Iliana entre las suyas—. Es lo último que me queda de la casa. Que al menos sirva para sacar a alguien, y no para meterlo.
+
+—Llegad —dijo después, y les abrió la puerta a la noche.
 
 ---
 
@@ -90,15 +94,15 @@ En el control del paso —la única salida que un carro podía tomar sin despeñ
 
 —Alto. ¿Qué llevas?
 
-Y aquí fue donde el regalo de Aura valió su peso en oro. Porque Iliana no dijo la verdad, ni dijo una mentira que pudiera comprobarse. Dijo la frase. La frase exacta que Aura le había susurrado al oído en la puerta del almacén, antes de soltarlas, con la advertencia de usarla solo en el paso y solo ante soldados: *«Género de la casa del elefante. Cuentas viejas que se saldan lejos.»*
+Y aquí fue donde el regalo de Aura valió su peso en oro. Porque Iliana no dijo la verdad, ni dijo una mentira que pudiera comprobarse. No tardó en enseñarles la insignia de oro, aquel elefante que relucía aún más que la pobre luz de las antorchas.
 
-Los dos soldados se miraron. Y algo cambió en sus caras: el aburrimiento se volvió incomodidad, y la incomodidad, deprisa, en esa ceguera deliberada del que acaba de entender que está delante de un asunto de los que es más sano no ver. «Género de la casa del elefante.» Trata. Negocio sucio de una casa grande, de los que se mueven de noche y se saldan lejos, de los que un soldado raso que quiere seguir siendo soldado raso y respirando no mira debajo de la lona. Uno de ellos hizo ademán de levantar una esquina del saco; el otro le puso la mano en el brazo y negó, apenas, con la cabeza. *No preguntes. No con el elefante de por medio.*
+Los dos soldados se miraron. Y algo cambió en sus caras: el aburrimiento se volvió incomodidad, y la incomodidad, deprisa, en esa ceguera deliberada del que acaba de entender que está delante de un asunto de los que es más sano no ver. Negocio sucio de una casa grande, de los que se mueven de noche y se saldan lejos, de los que un soldado raso que quiere seguir siendo soldado raso y respirando no mira debajo de la lona. Uno de ellos hizo ademán de levantar una esquina del saco; el otro le puso la mano en el brazo y negó, apenas, con la cabeza. *No preguntes. No con el elefante de por medio.*
 
 —Pasa —dijo el primero, apartando la vista—. Y la próxima vez, saca esto cuando no sea mi turno.
 
 —No depende de mí cuándo es tu turno —dijo Iliana, con el desprecio exacto, medido, de una delegada de Dravon ante dos rasos; porque había aprendido hacía mucho que el que se disculpa levanta sospechas y el que desprecia las apaga—. Aparta.
 
-Y pasaron. Once niñas robadas, una carretilla, una falsa delegada de la Corte Dorada y una lavandera, cruzando la única frontera del mundo que las dejaba pasar, amparadas por una contraseña de tratantes que una mujer condenada les había regalado para burlar al sistema que la condenaba a ella. El paso de montaña se abrió, y al otro lado, abajo, en la primera luz gris del alba, apareció el Barro: el arrabal pobre al pie del río, el muro imposible, las primeras hogueras de los que madrugaban.
+Y pasaron. Once niñas robadas, una carretilla, una falsa delegada de la Corte Dorada y una lavandera, cruzando la única frontera del mundo que las dejaba pasar, amparadas por una insignia de tratantes que una mujer condenada les había regalado para burlar al sistema que la condenaba a ella. El paso de montaña se abrió, y al otro lado, abajo, en la primera luz gris del alba, apareció el Barro: el arrabal pobre al pie del río, el muro imposible, las primeras hogueras de los que madrugaban.
 
 Hope, que miraba el arrabal crecer con cada paso, pensó que por fin llegaban. Que por fin, después de la Corte podrida y la plaza y el astado y el almacén, llegaban a algo parecido a casa, con once crías vivas a cuestas y un mensaje que entregar.
 
@@ -106,19 +110,31 @@ No sabía que llegaban un día tarde.
 
 ---
 
-Los vieron desde el paso, y de los que cuidaban la frontera —gente del Barro apostada en las alturas, porque un arrabal sitiado aprende a vigilar sus espaldas— salió corriendo un crío a avisar, y para cuando la carretilla llegó al pie del muro, ya había alguien esperándolas. Un hombre mayor, de pelo blanco, con una espada vieja al cinto y una manera de estar de pie que a Iliana —que llevaba toda la vida midiendo a los hombres por cómo se plantaban— le dijo *soldado* antes de que abriera la boca.
+Los vieron desde el paso, y de los que cuidaban la frontera —gente del Barro apostada en las alturas, porque un arrabal sitiado aprende a vigilar sus espaldas— salió corriendo un crío a avisar, y para cuando la carretilla llegó al pie del muro, ya había un hombre esperándolas con la mano en la empuñadura. Joven, mal dormido, con esa tensión del que lleva de guardia demasiadas noches seguidas y espera que cada sombra sea la que al fin reviente el muro. Miró la armadura de la Corte Dorada que llevaba Iliana —el distintivo de Dravon cosido al hombro— y se le descompuso la cara de miedo y de odio a partes iguales.
 
-Las miró llegar. Miró la armadura de la Corte Dorada que llevaba Iliana, y por un segundo la cosa estuvo a punto de torcerse —un hombre del Barro y una Corte Dorada no se miran con amor—, pero Iliana ya se estaba quitando el yelmo, soltándose el pelo, dejando de ser la delegada para volver a ser lo que era, y algo en su cara, o en las once crías que empezaban a asomar de debajo de las lonas, le dijo al viejo que aquello no era lo que parecía.
+—Dame un motivo para no alertar al mago que hace turno, sucia caballera. —la miraba de arriba abajo; después de todo, la armadura era lo que más atención llevaba ahora—. Uno bueno, y rápido.
 
-—Venimos del otro lado —dijo Iliana—. Del convento de Mildraugh, algunas. Las sacamos de un almacén de Aurelvar. Buscamos a los del Barro. A quien mande. —y, porque el oficio tira, lo midió entero en una ojeada: el porte, la espada, los años—. Y tú mandas algo aquí, o yo no sé leer a un hombre.
+Iliana no se movió hacia el arma. Se llevó las manos al yelmo, despacio, para que él viera que no era un gesto de pelea, y se lo quitó, y se soltó el pelo, y dejó de ser la delegada de Dravon para volver a ser una mujer cansada con once crías a la espalda.
 
-—Mando lo que queda —dijo el viejo, y había un cansancio enorme en cómo lo dijo—. Jerah Burdoun. Capitán, antes. Niñera de un arrabal, ahora. —miró a las niñas saliendo de la carretilla, a Hope ayudándolas, a la pequeña que no hablaba, y algo se le ablandó en la cara dura—. Traéis once bocas más a un sitio que no llega a alimentar las que tiene. Y aun así, bienvenidas sean. Aquí nunca sobró la gente; solo faltó siempre el pan. Ya veremos cómo. —se volvió a Iliana—. ¿Valebrand?
+—Venimos del otro lado —dijo—. Soy Iliana Valebrand. No soy de la Corte Dorada; la armadura es robada, y nos ha servido para cruzar a estas niñas por el paso. Las sacamos de un almacén de Aurelvar. —hizo un gesto hacia la carretilla, donde las crías empezaban a asomar de debajo de las lonas, descalzas, muertas de frío—. He oído que Sir Jerah Burdoun está aquí. Él me conoce. Y traigo un mensaje para el Príncipe del Barro. —lo midió entero en una ojeada, el oficio tirando de ella aun agotada: la juventud, el miedo bien llevado, la empuñadura que no acababa de soltar—. Llévame con él. O avisa a quien tengas que avisar, pero que no sea al mago. Mira a las niñas. Mira si eso es una amenaza para tu muro.
 
-Iliana se quedó parada.
+El guardia miró a las niñas. Miró el elefante de Aurelvar que ninguna llevaba pero que todas traían encima, la marca del sitio del que venían, y algo en él, muy joven todavía bajo la dureza aprendida, entendió lo que estaba viendo. No bajó la mano del arma —no era tan tonto—, pero gritó por encima del hombro, hacia el muro, un nombre y una orden, y uno de los chicos de las alturas salió corriendo hacia el arrabal.
 
-—¿Cómo sabes mi nombre?
+Esperaron al pie del muro un rato largo, bajo el amanecer gris, con las niñas temblando y el guardia vigilándolas en silencio, hasta que por la puerta baja del muro —esa puerta imposible levantada por un solo hombre— apareció otro, mayor, de pelo blanco, con una espada vieja al cinto y una manera de plantarse que a Iliana, que llevaba toda la vida midiendo a los hombres por cómo se tenían de pie, le dijo *soldado* desde lejos, antes de verle la cara.
 
-—Porque un chico se pasó tres días preguntando por ti antes de irse —dijo Jerah—. Alta, el pelo recogido, se mueve como una soldada. Iliana Valebrand. Daba tu descripción a todo el que cruzaba la ribera. —y Iliana sintió que el suelo se le movía, porque solo había un chico que pudiera estar preguntando por ella así, y lo había dado por ahogado en un río—. Seth. Se llamaba Seth. ¿Lo conoces?
+Y cuando le vio la cara, el suelo se le movió.
+
+Porque Iliana conocía esa cara. La había tenido delante, firme, por última vez el día que un capitán de la Corte Dorada le encomendó en persona escoltar un «activo valioso» desde Mildraugh, con un sello raro que ni él entendía del todo, y le dijo que aquella misión era su puerta a la Corte. El hombre que podía haberla hecho entrar en lo único que de niña quiso ser. El mismo. Más viejo, más gastado, vestido de arrabal en vez de oro, pero el mismo.
+
+—¿Capitán? —dijo, y la palabra le salió de un sitio muy antiguo, de la soldada que había querido ser antes de que el mundo le enseñara lo que de verdad era la Corte.
+
+Jerah se detuvo. La miró. Miró la armadura robada, el pelo suelto, las once crías, y en su cara dura fue armándose el reconocimiento como se arma un rompecabezas que uno había dado por perdido.
+
+—Valebrand —dijo al fin, y no era una pregunta—. Iliana Valebrand. Te mandé a Mildraugh y no volviste. Te di por muerta en el camino, como a todo lo que mandé aquel año. —negó despacio, con algo que en un hombre menos seco habría sido emoción—. Y aquí estás. Con media Corte Dorada robada a la espalda y un carro lleno de crías. Los dioses tienen un humor que no les perdono.
+
+—Capitán —repitió Iliana, porque no le salía otra cosa—. Creí que estaba sola en esto.
+
+—Ya no hay capitán —dijo Jerah—. Hay un viejo que cuida un muro. Pero el nombre todavía responde, veo. —miró a las niñas, y algo se le ablandó en la cara—. Traéis once bocas más a un sitio que no llega a alimentar las que tiene. Y aun así, bienvenidas sean. Aquí nunca sobró la gente; solo faltó siempre el pan. Ya veremos cómo. —y entonces volvió a Iliana, y fue él quien, sabiendo lo que ella venía a preguntar sin que lo preguntara, soltó el nombre que lo cambiaba todo—. Si has llegado hasta aquí preguntando por el Barro, hay algo que querrás saber antes que nada. Un chico. Se pasó tres días preguntando por ti antes de irse. Alta, el pelo recogido, se mueve como una soldada, decía. Daba tu descripción a todo el que cruzaba la ribera. Seth. ¿Lo conoces?
 
 —Lo conozco —dijo Iliana, y la voz le salió rara—. Lo saqué yo de una emboscada. Lo perdí en el río, en la Guerra del Grano. Lo di por... —no terminó—. ¿Está vivo? ¿Está aquí?
 
