@@ -40,25 +40,9 @@ Fue entonces cuando el aire cambió.
 
 ---
 
-Lo primero fue el frío.
+Se le puso la carne de gallina antes de entender por qué. Un frío repentino, de pozo, impropio del día de mercado tibio de hacía un instante; el aliento se le volvió blanco delante de la cara, y la sangre del muerto, que se extendía por las junturas de los adoquines, empezó a humear y a escarcharse a la vez. La luz no cambió. El ruido del mercado siguió. Las niñas seguían contra la pared. Para todos ellos no pasaba nada: solo una chica de pie junto a un cadáver.
 
-Vino de golpe, impropio del día de mercado tibio que hacía un instante, un frío que le subió por los pies desde los adoquines, que le escarchó el aliento en una nube blanca delante de la cara, que hizo que la sangre del hombre —que se extendía despacio por las junturas de las piedras— empezara a humear y a la vez, imposiblemente, a cuajarse de escarcha en los bordes. La luz no cambió. El ruido del mercado seguía, lejano, al otro lado de la calleja. Las muchachas seguían contra la pared, agarradas unas a otras, mirándola a ella. Para todos ellos no pasaba nada raro, solo una chica de pie junto a un muerto.
-
-Solo Hope lo vio.
-
-Estaba al otro lado del cuerpo. No lo había visto llegar —no había llegado, sencillamente estaba, como si siempre hubiera estado y solo ahora Hope tuviera los ojos para verlo—, y era alto. Alto de una manera que no cabía en la calleja y sin embargo cabía, alto como no son altas las cosas vivas, encorvado hacia delante porque el cielo le quedaba bajo. Y flaco. Flaco hasta lo obsceno, hasta el insulto: la piel tirante y grisácea pegada a unas costillas que se le contaban una a una, los brazos larguísimos colgando, las manos de dedos de más que casi rozaban el suelo. El hambre. Era el hambre hecha un cuerpo, un hambre tan vieja y tan sin fondo que daba la impresión de que ni devorando el mundo entero se saciaría, de que llevaba devorando desde antes del mundo y seguiría después.
-
-Donde debía estar la cara, había un cráneo. Largo, de bestia, de algo que en otro tiempo tuvo hocico; blanqueado, pelado, viejo como un hueso que lleva siglos a la intemperie. Y de la frente del cráneo subían las astas: una cornamenta enorme, ramificada, de ciervo o de alce o de algo que ya no existe, pero rota, descascarillada, con las puntas partidas y renegridas, astas de una criatura que ha corrido demasiados inviernos. No tenía ojos en las cuencas del cráneo. Y sin embargo Hope supo, con una certeza que le heló más que el frío, que la cosa *veía*.
-
-No la miraba a ella. Todavía no. Estaba inclinada sobre el muerto, sobre el hombre del elefante, con una atención absoluta, paciente, antiquísima, como se inclina un comensal sobre un plato que ha esperado mucho; y Hope entendió —sin palabras, con el estómago— que había venido a por eso. A por el muerto. A por lo que ella acababa de hacer. Que aquella cosa de astas rotas y hambre sin fondo no estaba allí por casualidad: estaba allí **porque ella lo había llamado**, porque había una muerte nueva en el mundo, una muerte fea, violenta, de las que se mueren con sorpresa y con miedo, y a esas muertes —lo supo así, de golpe, como se saben las cosas en las pesadillas— venía *esto*.
-
-Y entonces la cosa levantó la cabeza del muerto. Despacio. Y el cráneo sin ojos se volvió hacia Hope.
-
-La miró. No hubo amenaza en la mirada que no era una mirada —no se abalanzó, no gruñó, no hizo ademán de ir a por ella—, y eso fue lo peor, porque lo que hubo fue **reconocimiento**. La cosa la miró como se mira a alguien conocido. Como se mira a alguien con quien uno sabe que va a tratar mucho. Hubo, en aquella quietud de hueso y hambre, algo casi parecido a un saludo, a una cortesía entre dos que acaban de ser presentados y saben que van a verse las caras durante mucho tiempo; y Hope, clavada al suelo, incapaz de moverse, incapaz de gritar, sintió que aquella cosa la conocía a ella mejor de lo que ella se conocía, que sabía algo de Hope que Hope todavía no sabía, y que el saludo quería decir: *tú y yo. Nos vamos a ver mucho, tú y yo.*
-
-Y se quedó así, mirándola, inclinándose otra vez muy despacio sobre el muerto sin dejar de mirarla, con el frío subiéndole a Hope por las piernas y el aliento blanco colgándole de la boca y el corazón golpeándole en la garganta, mientras el mundo de mercado seguía, indiferente, a tres pasos, al otro lado de una calleja, sin ver nada de lo que para Hope lo era todo.
-
-No supo cuánto duró. Un instante. Una vida.
+Solo Hope lo vio, y solo un instante, pero le bastó para no olvidarlo nunca: al otro lado del cuerpo, inclinado sobre el muerto, había algo. Alto, imposible, flaco hasta el hueso, con una cornamenta rota alzándose sobre un cráneo de bestia donde debía haber una cara. Inclinado sobre el aurelvar con un hambre antiquísima y paciente, como quien se sienta por fin a un plato largamente esperado. No la amenazó. Fue peor que eso: levantó aquella cabeza sin ojos, se volvió hacia ella, y la *reconoció* —no como se mira a una desconocida, sino como se saluda a alguien con quien se sabe que uno va a tratar mucho—. Y Hope, clavada al suelo, el corazón en la garganta, entendió con el estómago, antes que con la cabeza, que la cosa había venido por lo que ella acababa de hacer. Que una muerte fea, con miedo y con rabia, llamaba a algo. Y que ese algo, ahora, la conocía.
 
 —¡Hope!
 
